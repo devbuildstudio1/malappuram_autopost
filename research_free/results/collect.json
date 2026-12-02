@@ -2,22 +2,24 @@
  "log": [
   "earlier stories still waiting for images: []",
   "instagram check: 100 recent posts read from all pages",
-  "write round: 5 news waiting in the queue (written in priority order)",
-  "candidate filter: collected=4, checked earlier=1",
+  "write round: 4 news waiting in the queue (written in priority order)",
+  "candidate filter: collected=4",
   "to write: 0 Manjeri + 0 Kondotty + 4 other district candidates (max 200 + 200 + 200 stories)",
   "candidates waiting: 0 Manjeri, 0 Kondotty, 4 Malappuram; time left 29 min",
   "try (N) manual=False: റീലുകൾ കണ്ട് വാങ്ങല്ലേ; ഫൈസ, ലൂക്ക, ഖൽത്തയിലെല്ലാം വിഷക്കൂട്",
   "try (N) manual=False: ഇ കെ സമസ്ത വിഭാഗത്തിൻ്റെ SYS ജില്ലാ നേതൃ സംഗമത്തിനിടെ സംഘർഷം",
   "try (N) manual=False: ഇ.കെ സമസ്ത വിഭാഗത്തിൻറെ എസ്.വൈ.എസ് ജില്ലാ നേതൃ സംഗമത്തിൽ കൈയ",
-  "NOT filed (N) റീലുകൾ കണ്ട് വാങ്ങല്ലേ; ഫൈസ, ലൂക്ക, ഖൽത്തയിലെല്ലാം: all free models failed: no usable answer from the models",
+  "NOT filed (N) ഇ.കെ സമസ്ത വിഭാഗത്തിൻറെ എസ്.വൈ.എസ് ജില്ലാ നേതൃ സംഗ: all free models failed: no usable answer from the models",
   "try (N) manual=False: ആട്ടീരി പത്തൂർ മണി: വൃക്കരോഗികൾക്ക് താങ്ങായ പൊതുപ്രവർത്തകൻ",
   "NOT filed (N) ആട്ടീരി പത്തൂർ മണി: വൃക്കരോഗികൾക്ക് താങ്ങായ പൊതുപ്: all free models failed: no usable answer from the models",
-  "NOT filed (N) ഇ.കെ സമസ്ത വിഭാഗത്തിൻറെ എസ്.വൈ.എസ് ജില്ലാ നേതൃ സംഗ: all free models failed: no usable answer from the models",
   "NOT filed (N) ഇ കെ സമസ്ത വിഭാഗത്തിൻ്റെ SYS ജില്ലാ നേതൃ സംഗമത്തിന: all free models failed: no usable answer from the models",
-  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 4, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min",
-  "carousel for 0 of 0 stories, the rest reel only",
-  "filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)",
-  "queue: 4 news waiting to be written",
+  "auto images: 1 of 1 stories ({'pollinations': 4})",
+  "posting job started at once",
+  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 4, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 25 min",
+  "carousel for 0 of 1 stories, the rest reel only",
+  "filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)",
+  "queue: 3 news waiting to be written",
+  "write_stories.yml started",
   "All News sheet: {\"ok\":true,\"added\":0,\"updated\":4}"
  ],
  "llm": [
@@ -27,8 +29,14 @@
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.8-flash",
+  "fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.8-flash",
   "fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.7-flash",
+  "fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.7-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -39,7 +47,6 @@
   "not available on this plan: gemini/gemini-2.5-flash",
   "fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
   "dead for this round: gemini/gemini-omni-1.2-flash",
-  "fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
   "dead for this round: gemini/gemini-omni-1.1-flash",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
@@ -51,11 +58,73 @@
   "dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct",
   "fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"bill",
   "not available on this plan: mistral/mistral-small-latest",
-  "fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.8-flash",
+  "ok gemini/gemini-3.5-flash (38s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_"
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "malayalam_headline": "ബ്യൂട്ടി ക്രീമുകളിൽ അനുവദനീയമായതിലും 21,000 മടങ്ങ് മെർക്കുറി: മുന്നറിയിപ്പുമായി പഠനം",
+   "english_headline": "Study warns against fairness creams as lab tests find dangerous levels of mercury and lead",
+   "category": "Health",
+   "location": "Malappuram district, Kerala",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Malappuram 360 (collab: Manjeri 360)",
+   "slides_spec": {
+    "v": 3,
+    "cat": "ആരോഗ്യ മുന്നറിയിപ്പ്",
+    "loc": "മലപ്പുറം",
+    "hl1": "ഫെയർനെസ് ക്രീമുകളിൽ വിഷക്കൂട്ടുകൾ",
+    "hl2": "മെർക്കുറി 21,000 മടങ്ങ്",
+    "slides": [
+     {
+      "title": "പഠന റിപ്പോർട്ട്",
+      "lines": [
+       "സൗന്ദര്യവർധക ക്രീമുകളിൽ മാരക <b>മെർക്കുറി</b> കണ്ടെത്തി",
+       "അനുവദനീയമായതിലും <b>10,000</b> മടങ്ങിലധികം സാന്നിധ്യം",
+       "വൃക്കരോഗികളിൽ നടത്തിയ പഠനത്തിലാണ് വെളിപ്പെടുത്തൽ"
+      ]
+     },
+     {
+      "title": "കണ്ടെത്തിയ അളവ്",
+      "lines": [
+       "ഫൈസ ക്രീമിൽ <b>21,900</b> മടങ്ങ് മെർക്കുറി",
+       "യൂത്ത് ഫേസിൽ <b>13,200</b>, ലൂക്കയിൽ <b>13,000</b> മടങ്ങ്",
+       "ഖൽത്ത ക്രീമിൽ ലെഡ്, കാഡ്മിയം <b>113</b> മടങ്ങ് അധികം"
+      ]
+     },
+     {
+      "title": "ശ്രദ്ധിക്കുക",
+      "lines": [
+       "എഫ് ട്യൂൺ, ഐന ക്രീമുകളിലും മാരക രാസവസ്തുക്കൾ",
+       "ഇൻസ്റ്റഗ്രാം റീലുകൾ കണ്ട് വാങ്ങരുതെന്ന് മുന്നറിയിപ്പ്",
+       "വ്യാജ മേൽവിലാസത്തിൽ കൊറിയർ വഴിയാണ് വിൽപന"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "ഫെയർനെസ് ക്രീമുകളിൽ മാരക അളവിൽ മെർക്കുറി കണ്ടെത്തി. ഫൈസ, ലൂക്ക, യൂത്ത് ഫേസ്, ഖൽത്ത, എഫ് ട്യൂൺ, ഐന എന്നീ ക്രീമുകളിലാണ് വിഷക്കൂട്ടുകൾ ഉള്ളത്. പഠനവിധേയരായ 15 വൃക്കരോഗികളിൽ 13 പേരും ഇത്തരം ക്രീമുകൾ ഉപയോഗിച്ചവരാണ്. ഫൈസ ക്രീമിൽ അനുവദനീയമായതിലും 21,900 മടങ്ങ് മെർക്കുറി ലാബ് പരിശോധനയിൽ തെളിഞ്ഞു. ഇൻസ്റ്റഗ്രാം റീലുകൾ കണ്ട് മേൽവിലാസമില്ലാത്ത ബ്യൂട്ടി പ്രൊഡക്റ്റുകൾ വാങ്ങരുതെന്ന് പഠനം മുന്നറിയിപ്പ് നൽകുന്നു. കൂട്ടുകാർക്കും വീട്ടുകാർക്കും ഈ വിവരങ്ങൾ ഷെയർ ചെയ്യണേ. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
+   "caption": "🚨 ബ്യൂട്ടി ക്രീമുകളിൽ അനുവദനീയമായതിലും 21,000 മടങ്ങ് മെർക്കുറി: മുന്നറിയിപ്പുമായി പഠനം\n\n📰 പൂർണ വിവരം:\nസൗന്ദര്യവർധക ക്രീമുകളിൽ അനുവദനീയമായതിലും പതിനായിരം മടങ്ങിലധികം മെർക്കുറിയുടെ അമിത സാന്നിധ്യം കണ്ടെത്തിയതായി പഠന റിപ്പോർട്ട്. എഫ് ട്യൂൺ, ഫൈസ, യൂത്ത് ഫേസ്, ലൂക്ക, ഖൽത്ത അൽ നസീം, ഐന എന്നീ ക്രീമുകളിലാണ് മാരക രാസപദാർഥങ്ങൾ അടങ്ങിയിരിക്കുന്നതെന്ന് വ്യക്തമായത്. 2021 മുതൽ ആസ്റ്റർ മിംസ് ആശുപത്രിയിൽ ചികിത്സതേടിയ വൃക്കരോഗികളിൽ നടത്തിയ പഠനം കിഡ്നി ഇന്റർനാഷണൽ ജേണലിൽ പ്രസിദ്ധീകരിച്ചു. പഠനവിധേയരായ 15 വൃക്കരോഗികളിൽ 13 പേരും ഇത്തരം ഫെയർനെസ് ക്രീം സ്ഥിരമായി ഉപയോഗിച്ചവരാണ്. ലബോറട്ടറി പരിശോധനയിൽ ഫൈസയിൽ 21,900 മടങ്ങും യൂത്ത് ഫേസിൽ 13,200 മടങ്ങും ലൂക്കയിൽ 13,000 മടങ്ങും മെർക്കുറി കണ്ടെത്തി. ഖൽത്ത അൽ നസീമിൽ ലെഡ്, കാഡ്മിയം എന്നിവ 113 മടങ്ങിലധികം അടങ്ങിയിട്ടുണ്ട്. സോഷ്യൽ മീഡിയ റീലുകൾ വഴിയാണ് ഇവയുടെ വിൽപന നടക്കുന്നത്.\n📍 വിഷയം: വിഷാംശമുള്ള ഫെയർനെസ് ക്രീമുകൾ\n⚠️ മുന്നറിയിപ്പ്: റീലുകൾ കണ്ട് സോഷ്യൽ മീഡിയ വഴി വാങ്ങരുതെന്ന് നിർദേശം\nആവശ്യമുള്ളവർക്ക് Share ചെയ്യൂ\n\nFairness creams contain dangerous mercury levels study warns | Malappuram news\n📍 മലപ്പുറം | 02 ഡിസംബർ 2026\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #HealthAlert #FairnessCream #MalappuramNews",
+   "prompts": "Cosmetic fairness cream jars and unbranded glass containers placed on a plain table in a clinical setting in Kerala, indoor lighting, warning concept with subtle medical gloved hands in background, professional aesthetic. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a modern laboratory testing station in Malappuram, Kerala with glass pipettes and test tubes, scientific equipment under bright white laboratory light, clean neutral setup. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA smartphone screen showing social media beauty reels and short videos held by a person indoors in Kerala, warm domestic lighting, background softly blurred. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA brown cardboard courier delivery box with shipping label resting on a wooden tabletop near a doorway in Kerala, daylight entering from side, simple natural framing. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.mathrubhumi.com/news/kerala/mercury-found-in-fairness-creams-study-malappuram-l7wzk8x2",
+   "published": "2026-12-02T09:53:51+05:30",
+   "verification": "FREE-MODEL DRAFT (gemini/gemini-3.5-flash) - not checked by Claude yet; validator problems: numbers not found in the article: 02, 10, 10000",
+   "note": "free-model draft gemini/gemini-3.5-flash, 1 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 5.0,
+   "images": [
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796205597/news360/gq3f8utegx9c4ztqkxu3.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796205738/news360/pmb2vqnwjpsckw0sibl6.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796205692/news360/k7pp68prsk9rn174hnd3.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796205833/news360/nqocnwyxc8maqlpyuz8d.jpg"
+   ]
+  }
+ ]
 }
