@@ -1,4 +1,4 @@
-writing [N]: റീലുകൾ കണ്ട് വാങ്ങല്ലേ; ഫൈസ, ലൂക്ക, ഖൽത്തയിലെല്ലാം വിഷക്കൂട്
+writing [N]: ആട്ടീരി പത്തൂർ മണി: വൃക്കരോഗികൾക്ക് താങ്ങായ പൊതുപ്രവർത്തകൻ
 writing [N]: ഇ.കെ സമസ്ത വിഭാഗത്തിൻറെ എസ്.വൈ.എസ് ജില്ലാ നേതൃ സംഗമത്തിൽ കൈയ
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
@@ -39,6 +39,11 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -59,7 +64,10 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+writing [N]: ഇ കെ സമസ്ത വിഭാഗത്തിൻ്റെ SYS ജില്ലാ നേതൃ സംഗമത്തിനിടെ സംഘർഷം
+free models unavailable: free models not efficient (12 failures in a row): using Claude
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chci9SYbX24fHBmb8hYu7"}
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
@@ -69,17 +77,11 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chchj3oCeudHYLCV5gd6z"}
-writing [N]: ആട്ടീരി പത്തൂർ മണി: വൃക്കരോഗികൾക്ക് താങ്ങായ പൊതുപ്രവർത്തകൻ
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chchj4bKmSy8sf2heajpk"}
-writing [N]: ഇ കെ സമസ്ത വിഭാഗത്തിൻ്റെ SYS ജില്ലാ നേതൃ സംഗമത്തിനിടെ സംഘർഷം
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChchjqGAo9aeQLGo61JCA"}
-ok gemini/gemini-3.5-flash (38s)
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  numbers not found in the article: 02, 10, 10000
+free models unavailable: free models not efficient (18 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chci9YrcQmudFg4S7WFCj"}
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  numbers not found in the article: 02, 7
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
@@ -87,7 +89,7 @@ fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Requ
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
 free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChchmoUKrTiUH8XTRF3mB"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChciALGMHYXu5o1bPXYYV"}
 proofread skipped: free models not efficient (3 failures in a row): using Claude
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
@@ -97,29 +99,27 @@ image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requ
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 4 for 'Study warns against fairness creams as l'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1533","first":"MP-596"}
+images made: 4 for 'Clash at SYS District Leadership Meet in'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1538","first":"MP-597"}
 posting job started at once
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 4 news waiting in the queue (written in priority order)
-candidate filter: collected=4
-to write: 0 Manjeri + 0 Kondotty + 4 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 4 Malappuram; time left 29 min
-try (N) manual=False: റീലുകൾ കണ്ട് വാങ്ങല്ലേ; ഫൈസ, ലൂക്ക, ഖൽത്തയിലെല്ലാം വിഷക്കൂട്
+write round: 3 news waiting in the queue (written in priority order)
+candidate filter: collected=3
+to write: 0 Manjeri + 0 Kondotty + 3 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 3 Malappuram; time left 29 min
 try (N) manual=False: ഇ കെ സമസ്ത വിഭാഗത്തിൻ്റെ SYS ജില്ലാ നേതൃ സംഗമത്തിനിടെ സംഘർഷം
 try (N) manual=False: ഇ.കെ സമസ്ത വിഭാഗത്തിൻറെ എസ്.വൈ.എസ് ജില്ലാ നേതൃ സംഗമത്തിൽ കൈയ
-NOT filed (N) ഇ.കെ സമസ്ത വിഭാഗത്തിൻറെ എസ്.വൈ.എസ് ജില്ലാ നേതൃ സംഗ: all free models failed: no usable answer from the models
 try (N) manual=False: ആട്ടീരി പത്തൂർ മണി: വൃക്കരോഗികൾക്ക് താങ്ങായ പൊതുപ്രവർത്തകൻ
-NOT filed (N) ആട്ടീരി പത്തൂർ മണി: വൃക്കരോഗികൾക്ക് താങ്ങായ പൊതുപ്: all free models failed: no usable answer from the models
 NOT filed (N) ഇ കെ സമസ്ത വിഭാഗത്തിൻ്റെ SYS ജില്ലാ നേതൃ സംഗമത്തിന: all free models failed: no usable answer from the models
+NOT filed (N) ആട്ടീരി പത്തൂർ മണി: വൃക്കരോഗികൾക്ക് താങ്ങായ പൊതുപ്: all free models failed: no usable answer from the models
 auto images: 1 of 1 stories ({'pollinations': 4})
 posting job started at once
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 4, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 25 min
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 3, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 26 min
 carousel for 0 of 1 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
-queue: 3 news waiting to be written
+queue: 2 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":4} 
+All News sheet: {"ok":true,"added":0,"updated":3} 
 stories: 1
