@@ -1,76 +1,202 @@
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 638, in getresponse
-    httplib_response = super().getresponse()
-                       ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1443, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 337, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 298, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 718, in readinto
-    return self._sock.recv_into(b)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1327, in recv_into
-    return self.read(nbytes, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1179, in read
-    return self._sslobj.read(len, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 510, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 1209, in <module>
-    main()
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 891, in main
-    rr = bridge("recent")
-         ^^^^^^^^^^^^^^^^
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 121, in bridge
-    r = requests.get(BRIDGE_URL, params={"action": action, "key": BRIDGE_KEY, **kw}, timeout=120)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 87, in get
-    return request("get", url, params=params, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
-exit 1
+writing [N]: Gold Rate Today: നിരക്കിൽ വീണ്ടും ട്വിസ്റ്റോ ? ; അറിയാം ഇന്ന
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: പഴയ പട്ടിക പിൻവലിച്ചു; പുതിയതിലും ചട്ടലംഘനം
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+writing [R]: ഹോട്ടലിൽനിന്നു കഴിച്ചതിനെത്തുടർന്ന്മഞ്ഞപ്പിത്തം; യുവാവ് മരി
+free models unavailable: free models not efficient (3 failures in a row): using Claude
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkEyCLtqfUdcPcC5Ue"}
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+writing [N]: സ്വർണവില ഇന്ന് (3 ഡിസംബർ 2026): പവന് ₹2,360 കൂടി; ഒരു പവന് ₹
+free models unavailable: free models not efficient (13 failures in a row): using Claude
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkK4GEuVgLVPbMA2x3"}
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+writing [N]: പഞ്ചായത്ത് ഫണ്ടുപയോഗിച്ചുള്ള റോഡ് നിർമാണത്തിനെതിരേ സി.പി.എം.
+free models unavailable: free models not efficient (17 failures in a row): using Claude
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkLU6cgWtWGDrirNEm"}
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+writing [N]: സ്വർണം ശക്തമാകുമ്പോൾ നിക്ഷേപവും കൂടും, സ്വർണ വില ഉയരാനുളള കാ
+free models unavailable: free models not efficient (21 failures in a row): using Claude
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkNQRvYQAFWYnSdtUY"}
+writing [N]: പിടിവിട്ട് സ്വർണവില, വീണ്ടും ഒരുലക്ഷത്തിലേക്കോ? ഡിസംബർ 3-ലെ 
+free models unavailable: free models not efficient (23 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkPknSrCCoLofAFnXM"}
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+writing [N]: സ്വർണവില കുത്തനെ കൂടി; പവന് 95,000 കടന്നു
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkRyF4b9QCp3rgA6jp"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+free models unavailable: no free model answered: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiE
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkScRsEpsnpRVLprVC"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkSp5zhaQmDyN6wJ8b"}
+writing [N]: വില കുറഞ്ഞു: നിങ്ങളുടെ പണയ സ്വർണം ലേലം ചെയ്തേക്കാം, ശ്രദ്ധിക
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkTew5E4eV2nFLnyYE"}
+writing [N]: സ്വർണ വില കുതിക്കുന്നു: ഇന്ന് വൈകീട്ടും കൂടി | Madhyamam
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+writing [N]: തിരൂർ-പൊന്നാനി പുഴയും വാലില്ലാപ്പുഴയും ഉപയോഗക്ഷമമാക്കും -മോൻ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkUKPDvztYfkpsxfxH"}
+writing [N]: സ്വർണവിലയിൽ വൻ കുതിപ്പ്; രാവിലെയും വൈകിട്ടുമായി വില ഉയർന്നത്
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkUfDLSVfQbzgnpvKP"}
+writing [N]: സഹോദയ സി.ബി.എസ്.ഇ. ത്രോബോൾ: വാണിയമ്പലം സെയ്ന്റ് ഫ്രാൻസിസ് ഓവ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkV6zxQTVDT7ZyoYHC"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkVKejNeBDmSowx8TN"}
+writing [N]: ഓർമകളിൽ ഇന്നും 'ചിമിഴ്'; ആലത്തിയൂരിന്റെ അക്ഷരവിപ്ലവത്തിന് മു
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+writing [N]: സി.ബിഎസ്.ഇ ജില്ലാ അത്ലറ്റിക് മീറ്റിൽ ഗുഡ്വിൽ ഇംഗ്ലീഷ് സ്കൂളി
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkVzqPh6jy1QEe3hzD"}
+claude rewrite failed: writing [N]: മാനവേദൻ സ്കൂളിൽ ബോധവത്കരണ പരിപാടി നടത്തി
+anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkWPPjznNF1abP3UTt"}
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+writing [R]: കപ്പിന്  കട്ടയ്ക്ക്
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed:writing [N]: പരിമിതികളെ തോൽപ്പിച്ച് കാരുണ്യത്തിന്റെ പോരാളിയായി ഫർഹാൻ ലോക 
+ anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkWw9JjRMfCPeAMc32"}
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkX5aCu8aDm6RJU2j8"}
+writing [N]: ‘സ്വർഗീയാരാമ’ത്തിനു വേണം ഉയിർത്തെഴുന്നേൽപ്പ്
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkXUPPjBGjy4F3evRw"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChfhkXuvbNAkMkonBHwbv"}
+earlier stories still waiting for images: []
+instagram check: 100 recent posts read from all pages
+write round: 20 news waiting in the queue (written in priority order)
+candidate filter: collected=19, checked earlier=1
+to write: 2 Manjeri + 0 Kondotty + 17 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 2 Manjeri, 0 Kondotty, 17 Malappuram; time left 29 min
+try (R) manual=False: ഹോട്ടലിൽനിന്നു കഴിച്ചതിനെത്തുടർന്ന്മഞ്ഞപ്പിത്തം; യുവാവ് മരി
+try (N) manual=False: പഴയ പട്ടിക പിൻവലിച്ചു; പുതിയതിലും ചട്ടലംഘനം
+try (N) manual=False: Gold Rate Today: നിരക്കിൽ വീണ്ടും ട്വിസ്റ്റോ ? ; അറിയാം ഇന്ന
+NOT filed (R) ഹോട്ടലിൽനിന്നു കഴിച്ചതിനെത്തുടർന്ന്മഞ്ഞപ്പിത്തം; : all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണവില ഇന്ന് (3 ഡിസംബർ 2026): പവന് ₹2,360 കൂടി; ഒരു പവന് ₹
+NOT filed (N) സ്വർണവില ഇന്ന് (3 ഡിസംബർ 2026): പവന് ₹2,360 കൂടി; : all free models failed: no usable answer from the models
+try (N) manual=False: പഞ്ചായത്ത് ഫണ്ടുപയോഗിച്ചുള്ള റോഡ് നിർമാണത്തിനെതിരേ സി.പി.എം.
+NOT filed (N) പഞ്ചായത്ത് ഫണ്ടുപയോഗിച്ചുള്ള റോഡ് നിർമാണത്തിനെതിരേ: all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണം ശക്തമാകുമ്പോൾ നിക്ഷേപവും കൂടും, സ്വർണ വില ഉയരാനുളള കാ
+NOT filed (N) സ്വർണം ശക്തമാകുമ്പോൾ നിക്ഷേപവും കൂടും, സ്വർണ വില ഉ: all free models failed: no usable answer from the models
+try (N) manual=False: പിടിവിട്ട് സ്വർണവില, വീണ്ടും ഒരുലക്ഷത്തിലേക്കോ? ഡിസംബർ 3-ലെ 
+NOT filed (N) പിടിവിട്ട് സ്വർണവില, വീണ്ടും ഒരുലക്ഷത്തിലേക്കോ? ഡി: all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണവില കുത്തനെ കൂടി; പവന് 95,000 കടന്നു
+NOT filed (N) സ്വർണവില കുത്തനെ കൂടി; പവന് 95,000 കടന്നു: all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണവിലയിൽ വൻ കുതിപ്പ്; രാവിലെയും വൈകിട്ടുമായി വില ഉയർന്നത്
+NOT filed (N) Gold Rate Today: നിരക്കിൽ വീണ്ടും ട്വിസ്റ്റോ ? ; അ: all free models failed: no usable answer from the models
+try (N) manual=False: വില കുറഞ്ഞു: നിങ്ങളുടെ പണയ സ്വർണം ലേലം ചെയ്തേക്കാം, ശ്രദ്ധിക
+NOT filed (N) പഴയ പട്ടിക പിൻവലിച്ചു; പുതിയതിലും ചട്ടലംഘനം: all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണ വില കുതിക്കുന്നു: ഇന്ന് വൈകീട്ടും കൂടി | Madhyamam
+NOT filed (N) വില കുറഞ്ഞു: നിങ്ങളുടെ പണയ സ്വർണം ലേലം ചെയ്തേക്കാം: all free models failed: no usable answer from the models
+try (N) manual=False: തിരൂർ-പൊന്നാനി പുഴയും വാലില്ലാപ്പുഴയും ഉപയോഗക്ഷമമാക്കും -മോൻ
+NOT filed (N) സ്വർണ വില കുതിക്കുന്നു: ഇന്ന് വൈകീട്ടും കൂടി | Mad: all free models failed: no usable answer from the models
+try (N) manual=False: സഹോദയ സി.ബി.എസ്.ഇ. ത്രോബോൾ: വാണിയമ്പലം സെയ്ന്റ് ഫ്രാൻസിസ് ഓവ
+NOT filed (N) തിരൂർ-പൊന്നാനി പുഴയും വാലില്ലാപ്പുഴയും ഉപയോഗക്ഷമമാ: all free models failed: no usable answer from the models
+try (R) manual=False: കപ്പിന്  കട്ടയ്ക്ക്
+NOT filed (N) സ്വർണവിലയിൽ വൻ കുതിപ്പ്; രാവിലെയും വൈകിട്ടുമായി വി: all free models failed: no usable answer from the models
+try (N) manual=False: ഓർമകളിൽ ഇന്നും 'ചിമിഴ്'; ആലത്തിയൂരിന്റെ അക്ഷരവിപ്ലവത്തിന് മു
+NOT filed (N) സഹോദയ സി.ബി.എസ്.ഇ. ത്രോബോൾ: വാണിയമ്പലം സെയ്ന്റ് ഫ്: all free models failed: no usable answer from the models
+try (N) manual=False: സി.ബിഎസ്.ഇ ജില്ലാ അത്ലറ്റിക് മീറ്റിൽ ഗുഡ്വിൽ ഇംഗ്ലീഷ് സ്കൂളി
+NOT filed (N) ഓർമകളിൽ ഇന്നും 'ചിമിഴ്'; ആലത്തിയൂരിന്റെ അക്ഷരവിപ്ല: all free models failed: no usable answer from the models
+try (N) manual=False: മാനവേദൻ സ്കൂളിൽ ബോധവത്കരണ പരിപാടി നടത്തി
+NOT filed (N) സി.ബിഎസ്.ഇ ജില്ലാ അത്ലറ്റിക് മീറ്റിൽ ഗുഡ്വിൽ ഇംഗ്ല: all free models failed: no usable answer from the models
+try (N) manual=False: പരിമിതികളെ തോൽപ്പിച്ച് കാരുണ്യത്തിന്റെ പോരാളിയായി ഫർഹാൻ ലോക 
+NOT filed (N) മാനവേദൻ സ്കൂളിൽ ബോധവത്കരണ പരിപാടി നടത്തി: all free models failed: no usable answer from the models
+try (N) manual=False: ‘സ്വർഗീയാരാമ’ത്തിനു വേണം ഉയിർത്തെഴുന്നേൽപ്പ്
+NOT filed (R) കപ്പിന്  കട്ടയ്ക്ക്: all free models failed: no usable answer from the models
+NOT filed (N) പരിമിതികളെ തോൽപ്പിച്ച് കാരുണ്യത്തിന്റെ പോരാളിയായി : all free models failed: no usable answer from the models
+NOT filed (N) ‘സ്വർഗീയാരാമ’ത്തിനു വേണം ഉയിർത്തെഴുന്നേൽപ്പ്: all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 2, 'N': 17, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+carousel for 0 of 0 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
+queue: 19 news waiting to be written
+All News sheet not updated: HTTPSConnectionPool(host='script.googleusercontent.com', port=443): Read timed out. (read timeout=180) 
+stories: 0
