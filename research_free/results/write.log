@@ -1,19 +1,24 @@
 writing [N]: മണ്ഡലപുനർനിർണയ ബിൽ: പാർട്ടികളെ പിളർത്തിയും എം.പി.മാരെ വിലകൊട
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: കൂട്ടംവിട്ട കുട്ടിക്കൊമ്പൻ അഭയാരണ്യത്തിൽ
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-writing [N]: സ്വർണവില ഇടിഞ്ഞാലും ഇന്ത്യയ്ക്ക് ആശങ്കയില്ലെന്ന് നിർമല; ഗോൾഡ
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -59,126 +64,133 @@ fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
 writing [N]: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ കുതിപ്പ്: പവന് ഇന്ന് ഒറ്റയടിക്ക് 
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-free models unavailable: free models not efficient (12 failures in a row): using Claude
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjdn5qtB1umMqZRoLei8"}
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
+free models unavailable: free models not efficient (15 failures in a row): using Claude
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeRVgwXuPANuSpe9R5"}
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+writing [N]: സ്വർണവില ഇടിഞ്ഞാലും ഇന്ത്യയ്ക്ക് ആശങ്കയില്ലെന്ന് നിർമല; ഗോൾഡ
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeVRprbjr5vKxRXA3M"}
 writing [N]: തൊട്ടാൽ പൊള്ളും…സ്വർണ വില കുത്തനെ ഉയർന്നു
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjdn71a2NdhqdQT7meiD"}
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeWKuCphsB4QaYfF35"}
 writing [N]: വഴിമുടക്കിയ മരാവശിഷ്ടങ്ങൾ നീക്കി
-free models unavailable: free models not efficient (21 failures in a row): using Claude
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjdn7vtPTDWoVNurPBu6"}
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjdn9NT4beqCiRczB8FV"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeX6nc1Mynru115nr1"}
 writing [N]: ഫിൻടെക് കമ്പനി എംപോക്കറ്റ് സ്ട്രാറ്റജി വിഭാഗം വൈസ് പ്രസിഡന്റ
 free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeZJVggSxCPAVH7LxY"}
 writing [R]: സൂപ്പർ ലീഗ് കേരള: ഫോഴ്സ ഫൈനലിൽ
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnAAaJKw4khiP23hi4"}
 free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnAfbiW1QPcQg9ZXfE"}
-writing [N]: ഇഞ്ചുറി ടൈമിൽ പെനാൽറ്റിയിലൂടെ സമനില ഗോൾ; ഇരുപാദങ്ങളിലുമായി മ
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-writing [N]: മലപ്പുറത്തെ സമനിലയിൽ പിടിച്ചുകെട്ടി; ഫോഴ്സ കൊച്ചി സൂപ്പർ ലീഗ
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnBWCURh2aP4eVopB2"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnBrH5HVebCDHZmPAG"}
-writing [N]: നയിചേതന ജെൻഡർ കാംപെയിൻ: ബോധവത്കരണവും പുസ്തക പ്രകാശനവും നടത്ത
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnCnLJp6FCPxanacNR"}
-writing [N]: ഫോഴ്സ കൊച്ചി ഫൈനലിൽ; ഇരുപാദങ്ങളിലുമായി മലപ്പുറം എഫ്.സിയെ വീഴ
-writing [N]: സർക്കാർ മേൽനോട്ടത്തിൽ നദികളിലെ മണൽ വാരൽ ഉടൻ | Madhyamam
-free models unavailable:free models unavailable: free models not efficient (25 failures in a row): using Claude
- free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnDvJ2t5tw8o4KquZV"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnDxHvLFL13NG6FVPj"}
-writing [N]: ജില്ലാ സ്വർണ്ണോത്സവം 2026 മെഗാ സമ്മാനദാന ചടങ്ങ്
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed:writing [N]: തിരൂർ റെയിൽവേസ്റ്റേഷനിൽ പ്രീപെയ്ഡ് ടാക്സി സംവിധാനം ഉടൻ-റെയിൽ
- anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnEmuE7gqBpXJ1sNPF"}
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnFKdbtVZymaJmvoBR"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeaJmTQpkQPZYhc5Kd"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjdnGECcTKwRgeCyvqpj"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjgec4gjJYuDSrgRFhy7"}
+writing [N]: ഇഞ്ചുറി ടൈമിൽ പെനാൽറ്റിയിലൂടെ സമനില ഗോൾ; ഇരുപാദങ്ങളിലുമായി മ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgecsJNhQETHxvieseK"}
+writing [N]: സർക്കാർ മേൽനോട്ടത്തിൽ നദികളിലെ മണൽ വാരൽ ഉടൻ | Madhyamam
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeeFQTe1tAW6ADYucS"}
+writing [N]: നയിചേതന ജെൻഡർ കാംപെയിൻ: ബോധവത്കരണവും പുസ്തക പ്രകാശനവും നടത്ത
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjgef6kNJhYmYu4hGHTm"}
+writing [N]: ഫോഴ്സ കൊച്ചി ഫൈനലിൽ; ഇരുപാദങ്ങളിലുമായി മലപ്പുറം എഫ്.സിയെ വീഴ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjgefy67hPoLATaG8z5Z"}
+writing [N]: ജില്ലാ സ്വർണ്ണോത്സവം 2026 മെഗാ സമ്മാനദാന ചടങ്ങ്
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjgegnx9vMdARgDSmdCm"}
+writing [R]: ഫോഴ്സ ഫൈനലിൽ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjgekk5cPP26ev2bWXMG"}
+writing [N]: തിരൂർ റെയിൽവേസ്റ്റേഷനിൽ പ്രീപെയ്ഡ് ടാക്സി സംവിധാനം ഉടൻ-റെയിൽ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgemdQTk5774HS3X1a6"}
+writing [N]: ലോഗോ പ്രകാശിപ്പിച്ചു
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgeocUJQVWuFaafHpZm"}
+writing [N]: മലപ്പുറത്തെ സമനിലയിൽ പിടിച്ചുകെട്ടി; ഫോഴ്സ കൊച്ചി സൂപ്പർ ലീഗ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjgesE1ddCJ9rPJnmJnh"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chjgewht5wqLWH9qY1eAF"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 25 news waiting in the queue (written in priority order)
-candidate filter: collected=19, not written=2, not written=1, not written=1, not written=1, already filed=1
-to write: 4 Manjeri + 0 Kondotty + 15 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 4 Manjeri, 0 Kondotty, 15 Malappuram; time left 29 min
-try (N) manual=False: കൂട്ടംവിട്ട കുട്ടിക്കൊമ്പൻ അഭയാരണ്യത്തിൽ
+write round: 18 news waiting in the queue (written in priority order)
+candidate filter: collected=18
+to write: 3 Manjeri + 0 Kondotty + 15 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 3 Manjeri, 0 Kondotty, 15 Malappuram; time left 29 min
 try (N) manual=False: മണ്ഡലപുനർനിർണയ ബിൽ: പാർട്ടികളെ പിളർത്തിയും എം.പി.മാരെ വിലകൊട
-try (R) manual=False: 40,000 രൂപയുടെ ഐഫോൺ മാലിന്യക്കൂമ്പാരത്തിൽ; ഉടമസ്ഥന് തിരിച്ചു
-skip (N) could not open: കൂട്ടംവിട്ട കുട്ടിക്കൊമ്പൻ അഭയാരണ്യത്തിൽ [https://www.deshabhimani.com/News/kerala/abandoned-baby-elep] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/News/kerala/ab
+try (N) manual=False: കൂട്ടംവിട്ട കുട്ടിക്കൊമ്പൻ അഭയാരണ്യത്തിൽ
 try (R) manual=False: ഒട്ടുപാൽ മോഷണം: രണ്ടുപേർ അറസ്റ്റിൽ    | Deepika | The Larges
-skip (R) similar to a filed story: 40,000 രൂപയുടെ ഐഫോൺ മാലിന്യക്കൂമ്പാരത്തിൽ; ഉടമസ്ഥന
+skip (R) similar to a filed story: ഒട്ടുപാൽ മോഷണം: രണ്ടുപേർ അറസ്റ്റിൽ    | Deepika | 
 try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ കുതിപ്പ്: പവന് ഇന്ന് ഒറ്റയടിക്ക് 
-skip (R) could not open: ഒട്ടുപാൽ മോഷണം: രണ്ടുപേർ അറസ്റ്റിൽ    | Deepika |  [https://www.deepika.com/district-news/malappuram/theft-of-ra] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
-try (N) manual=False: സ്വർണവില ഇടിഞ്ഞാലും ഇന്ത്യയ്ക്ക് ആശങ്കയില്ലെന്ന് നിർമല; ഗോൾഡ
 NOT filed (N) സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ കുതിപ്പ്: പവന് ഇന്ന് ഒറ: all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണവില ഇടിഞ്ഞാലും ഇന്ത്യയ്ക്ക് ആശങ്കയില്ലെന്ന് നിർമല; ഗോൾഡ
+NOT filed (N) സ്വർണവില ഇടിഞ്ഞാലും ഇന്ത്യയ്ക്ക് ആശങ്കയില്ലെന്ന് ന: all free models failed: no usable answer from the models
 try (N) manual=False: തൊട്ടാൽ പൊള്ളും…സ്വർണ വില കുത്തനെ ഉയർന്നു
 NOT filed (N) തൊട്ടാൽ പൊള്ളും…സ്വർണ വില കുത്തനെ ഉയർന്നു: all free models failed: no usable answer from the models
 try (N) manual=False: വഴിമുടക്കിയ മരാവശിഷ്ടങ്ങൾ നീക്കി
 NOT filed (N) വഴിമുടക്കിയ മരാവശിഷ്ടങ്ങൾ നീക്കി: all free models failed: no usable answer from the models
 try (N) manual=False: ഫിൻടെക് കമ്പനി എംപോക്കറ്റ് സ്ട്രാറ്റജി വിഭാഗം വൈസ് പ്രസിഡന്റ
-NOT filed (N) സ്വർണവില ഇടിഞ്ഞാലും ഇന്ത്യയ്ക്ക് ആശങ്കയില്ലെന്ന് ന: all free models failed: no usable answer from the models
-try (R) manual=False: സൂപ്പർ ലീഗ് കേരള: ഫോഴ്സ ഫൈനലിൽ
 NOT filed (N) ഫിൻടെക് കമ്പനി എംപോക്കറ്റ് സ്ട്രാറ്റജി വിഭാഗം വൈസ്: all free models failed: no usable answer from the models
-try (N) manual=False: മലപ്പുറത്തെ സമനിലയിൽ പിടിച്ചുകെട്ടി; ഫോഴ്സ കൊച്ചി സൂപ്പർ ലീഗ
+try (R) manual=False: സൂപ്പർ ലീഗ് കേരള: ഫോഴ്സ ഫൈനലിൽ
 NOT filed (R) സൂപ്പർ ലീഗ് കേരള: ഫോഴ്സ ഫൈനലിൽ: all free models failed: no usable answer from the models
+try (N) manual=False: മലപ്പുറത്തെ സമനിലയിൽ പിടിച്ചുകെട്ടി; ഫോഴ്സ കൊച്ചി സൂപ്പർ ലീഗ
+NOT filed (N) മണ്ഡലപുനർനിർണയ ബിൽ: പാർട്ടികളെ പിളർത്തിയും എം.പി.മ: all free models failed: no usable answer from the models
 try (N) manual=False: ഇഞ്ചുറി ടൈമിൽ പെനാൽറ്റിയിലൂടെ സമനില ഗോൾ; ഇരുപാദങ്ങളിലുമായി മ
 NOT filed (N) ഇഞ്ചുറി ടൈമിൽ പെനാൽറ്റിയിലൂടെ സമനില ഗോൾ; ഇരുപാദങ്ങ: all free models failed: no usable answer from the models
 try (N) manual=False: സർക്കാർ മേൽനോട്ടത്തിൽ നദികളിലെ മണൽ വാരൽ ഉടൻ | Madhyamam
-NOT filed (N) മലപ്പുറത്തെ സമനിലയിൽ പിടിച്ചുകെട്ടി; ഫോഴ്സ കൊച്ചി : all free models failed: no usable answer from the models
+NOT filed (N) സർക്കാർ മേൽനോട്ടത്തിൽ നദികളിലെ മണൽ വാരൽ ഉടൻ | Madh: all free models failed: no usable answer from the models
 try (N) manual=False: നയിചേതന ജെൻഡർ കാംപെയിൻ: ബോധവത്കരണവും പുസ്തക പ്രകാശനവും നടത്ത
 NOT filed (N) നയിചേതന ജെൻഡർ കാംപെയിൻ: ബോധവത്കരണവും പുസ്തക പ്രകാശ: all free models failed: no usable answer from the models
 try (N) manual=False: ഫോഴ്സ കൊച്ചി ഫൈനലിൽ; ഇരുപാദങ്ങളിലുമായി മലപ്പുറം എഫ്.സിയെ വീഴ
 NOT filed (N) ഫോഴ്സ കൊച്ചി ഫൈനലിൽ; ഇരുപാദങ്ങളിലുമായി മലപ്പുറം എഫ: all free models failed: no usable answer from the models
 try (N) manual=False: ജില്ലാ സ്വർണ്ണോത്സവം 2026 മെഗാ സമ്മാനദാന ചടങ്ങ്
-NOT filed (N) സർക്കാർ മേൽനോട്ടത്തിൽ നദികളിലെ മണൽ വാരൽ ഉടൻ | Madh: all free models failed: no usable answer from the models
-try (R) manual=False: ഫോഴ്സ ഫൈനലിൽ
-skip (R) could not open: ഫോഴ്സ ഫൈനലിൽ [https://www.mangalam.com/news/detail/885568-sports-news-news] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/885568
-try (N) manual=False: തിരൂർ റെയിൽവേസ്റ്റേഷനിൽ പ്രീപെയ്ഡ് ടാക്സി സംവിധാനം ഉടൻ-റെയിൽ
 NOT filed (N) ജില്ലാ സ്വർണ്ണോത്സവം 2026 മെഗാ സമ്മാനദാന ചടങ്ങ്: all free models failed: no usable answer from the models
-try (N) manual=False: ലോഗോ പ്രകാശിപ്പിച്ചു
-skip (N) could not open: ലോഗോ പ്രകാശിപ്പിച്ചു [https://www.deshabhimani.com/district-news/-73594/the-logo-f] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/district-news/
+try (R) manual=False: ഫോഴ്സ ഫൈനലിൽ
+NOT filed (R) ഫോഴ്സ ഫൈനലിൽ: all free models failed: no usable answer from the models
+try (N) manual=False: തിരൂർ റെയിൽവേസ്റ്റേഷനിൽ പ്രീപെയ്ഡ് ടാക്സി സംവിധാനം ഉടൻ-റെയിൽ
 NOT filed (N) തിരൂർ റെയിൽവേസ്റ്റേഷനിൽ പ്രീപെയ്ഡ് ടാക്സി സംവിധാനം: all free models failed: no usable answer from the models
-NOT filed (N) മണ്ഡലപുനർനിർണയ ബിൽ: പാർട്ടികളെ പിളർത്തിയും എം.പി.മ: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 4, 'N': 15, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+try (N) manual=False: ലോഗോ പ്രകാശിപ്പിച്ചു
+NOT filed (N) ലോഗോ പ്രകാശിപ്പിച്ചു: all free models failed: no usable answer from the models
+NOT filed (N) മലപ്പുറത്തെ സമനിലയിൽ പിടിച്ചുകെട്ടി; ഫോഴ്സ കൊച്ചി : all free models failed: no usable answer from the models
+NOT filed (N) കൂട്ടംവിട്ട കുട്ടിക്കൊമ്പൻ അഭയാരണ്യത്തിൽ: all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 3, 'N': 15, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 18 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":23} 
+queue: 17 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":17} 
 stories: 0
