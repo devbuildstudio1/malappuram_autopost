@@ -1,6 +1,6 @@
-writing [N]: ബാബരിയുടെ മണ്ണിൽ നീതിയുടെ ബാങ്കൊലി ഉയരും : തൗഫീഖ് മമ്പാട്
-writing [N]: ലഹരി വിരുദ്ധ സംവാദ സദസ്സ്
 writing [N]: ടി.വി. രാഘവൻ അനുസ്മരണം
+writing [N]: ലഹരി വിരുദ്ധ സംവാദ സദസ്സ്
+writing [N]: ബാബരിയുടെ മണ്ണിൽ നീതിയുടെ ബാങ്കൊലി ഉയരും : തൗഫീഖ് മമ്പാട്
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
@@ -92,6 +92,11 @@ fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
     "code": 404,
     "message": "This model models/gemini-2.5-flash is no lo
 not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
   "error": {
     "code": 404,
@@ -102,16 +107,6 @@ fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.2-flash
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
@@ -130,9 +125,9 @@ dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
@@ -151,40 +146,40 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (40 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcLkUf2S8bq7KLmBML"}
+free models unavailable: free models not efficient (39 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXMwWTuBShxzNhU22cL"}
 writing [N]: സീഡ് ക്ലബ് വിളവെടുത്ത പയർ കുട്ടികളുടെ ഉച്ചഭക്ഷണത്തിന്
-free models unavailable: free models not efficient (40 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcMnVnjKxTJorfNzaP"}
+free models unavailable: free models not efficient (39 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXMxU1PnZECxUAd2Erm"}
 writing [N]: മുസാബഖയിൽ മലപ്പുറം മഹിമ; ഓവറോൾ ഈസ്റ്റിന്, മുഅല്ലിംകളിൽ വെസ്റ
-free models unavailable: free models not efficient (40 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcQRk5sLSSmgiNaEgN"}
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcTRKrAztjHmKQiYwp"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcTX2xuWd6fbAov2dp"}
+free models unavailable: free models not efficient (39 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN15mnQart29YvW6gS"}
 writing [N]: പൊന്നാനി ഓർഗനൈസേഷൻ ഓഫ് സലാലക്ക് പുതിയ നേതൃത്വം | Madhyamam
-free models unavailable: free models not efficient (42 failures in a row): using Claude
+free models unavailable: free models not efficient (39 failures in a row): using Claude
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN3pjZ7g5wrBT4E8CS"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN46LvENiwiV5iehfk"}
 writing [N]: ഗാന്ധിയെ അറിയാൻ സംവാദസദസ്സ്
-free models unavailable: free models not efficient (42 failures in a row): using Claude
+free models unavailable: free models not efficient (41 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN4E33S98ZVaeSXdbi"}
 writing [N]: അന്തേവാസികൾക്ക് സ്നേഹവിരുന്ന്
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcUR73SrUZVBrCf53B"}
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcUfyRMUnvAteHL7nr"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcV2KS2rLagwwp7wnU"}
+free models unavailable: free models not efficient (41 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN4uU7bY83ayPfW8dQ"}
 writing [N]: ബിന്ദുവിന് കൈത്താങ്ങായി ലാപ്ടോപ്പ്
-free models unavailable: free models not efficient (42 failures in a row): using Claude
+free models unavailable: free models not efficient (41 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN5M1FN4E6By7R5dP5"}
 writing [N]: ചങ്ങരംകുളത്ത് അഴുക്കുചാലുകൾ വൃത്തിയാക്കിത്തുടങ്ങി
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcVnTEwZ2HXmei41fZ"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcVxNfwgWHXFDiHzSt"}
+free models unavailable: free models not efficient (41 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN5esFZjHMVcRf1Z52"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXN64AxFkaFwGyAw36J"}
 writing [N]: കതിരുകളല്ല, കോൾപടവിൽ കണ്ണീർ
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnWcXtiDQj6Rnc6djmHr"}
+free models unavailable: free models not efficient (41 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnXNB15MRLsyWBdqoBQy"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 11 news waiting in the queue (written in priority order)
@@ -194,17 +189,17 @@ candidates waiting: 0 Manjeri, 0 Kondotty, 11 Malappuram; time left 29 min
 try (N) manual=False: ബാബരിയുടെ മണ്ണിൽ നീതിയുടെ ബാങ്കൊലി ഉയരും : തൗഫീഖ് മമ്പാട്
 try (N) manual=False: ലഹരി വിരുദ്ധ സംവാദ സദസ്സ്
 try (N) manual=False: ടി.വി. രാഘവൻ അനുസ്മരണം
-NOT filed (N) ബാബരിയുടെ മണ്ണിൽ നീതിയുടെ ബാങ്കൊലി ഉയരും : തൗഫീഖ് : all free models failed: no usable answer from the models
+NOT filed (N) ലഹരി വിരുദ്ധ സംവാദ സദസ്സ്: all free models failed: no usable answer from the models
 try (N) manual=False: സീഡ് ക്ലബ് വിളവെടുത്ത പയർ കുട്ടികളുടെ ഉച്ചഭക്ഷണത്തിന്
 NOT filed (N) സീഡ് ക്ലബ് വിളവെടുത്ത പയർ കുട്ടികളുടെ ഉച്ചഭക്ഷണത്ത: all free models failed: no usable answer from the models
 try (N) manual=False: മുസാബഖയിൽ മലപ്പുറം മഹിമ; ഓവറോൾ ഈസ്റ്റിന്, മുഅല്ലിംകളിൽ വെസ്റ
 NOT filed (N) മുസാബഖയിൽ മലപ്പുറം മഹിമ; ഓവറോൾ ഈസ്റ്റിന്, മുഅല്ലിം: all free models failed: no usable answer from the models
 try (N) manual=False: പൊന്നാനി ഓർഗനൈസേഷൻ ഓഫ് സലാലക്ക് പുതിയ നേതൃത്വം | Madhyamam
-NOT filed (N) ലഹരി വിരുദ്ധ സംവാദ സദസ്സ്: all free models failed: no usable answer from the models
-try (N) manual=False: ഗാന്ധിയെ അറിയാൻ സംവാദസദസ്സ്
-NOT filed (N) ടി.വി. രാഘവൻ അനുസ്മരണം: all free models failed: no usable answer from the models
-try (N) manual=False: അന്തേവാസികൾക്ക് സ്നേഹവിരുന്ന്
 NOT filed (N) പൊന്നാനി ഓർഗനൈസേഷൻ ഓഫ് സലാലക്ക് പുതിയ നേതൃത്വം | M: all free models failed: no usable answer from the models
+try (N) manual=False: ഗാന്ധിയെ അറിയാൻ സംവാദസദസ്സ്
+NOT filed (N) ബാബരിയുടെ മണ്ണിൽ നീതിയുടെ ബാങ്കൊലി ഉയരും : തൗഫീഖ് : all free models failed: no usable answer from the models
+try (N) manual=False: അന്തേവാസികൾക്ക് സ്നേഹവിരുന്ന്
+NOT filed (N) ടി.വി. രാഘവൻ അനുസ്മരണം: all free models failed: no usable answer from the models
 try (N) manual=False: ബിന്ദുവിന് കൈത്താങ്ങായി ലാപ്ടോപ്പ്
 NOT filed (N) ഗാന്ധിയെ അറിയാൻ സംവാദസദസ്സ്: all free models failed: no usable answer from the models
 try (N) manual=False: ചങ്ങരംകുളത്ത് അഴുക്കുചാലുകൾ വൃത്തിയാക്കിത്തുടങ്ങി
