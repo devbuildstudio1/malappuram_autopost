@@ -1,50 +1,42 @@
-writing [N]: തിരൂരിൽ ബിആർസിക്ക് കെട്ടിടമില്ല
+writing [N]: മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ ശിവരഞ്ജിനി
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: 18-ാമത് മുസാബഖ കൊടിയിറങ്ങി; ഓവറോളിൽ മലപ്പുറം ഈസ്റ്റ്, മുഅല
-writing [N]: ബീച്ചിലിറങ്ങിയും  തിരകളെ തൊട്ടറിഞ്ഞും കാടിൻറെ മക്കൾ | Deepik
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.8-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+fail gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.7-flash
+ok gemini/gemini-3.6-flash (35s)
+attempt 1 gemini/gemini-3.6-flash: 3 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 08
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): തവനൂർ ('മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ ശിവരഞ്ജിനി')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (20s)
+attempt 2 gemini/gemini-3.6-flash: 2 problems
+  numbers not found in the article: 08
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): തവനൂർ ('മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ ശിവരഞ്ജിനി')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (24s)
+attempt 3 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): തവനൂർ ('മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ ശിവരഞ്ജിനി')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.8-flash
-ok gemini/gemini-3.5-flash (41s)
-attempt 1 gemini/gemini-3.5-flash: 6 problems
-  reel_script has 53 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+ok gemini/gemini-3.5-flash (19s)
+attempt 4 gemini/gemini-3.5-flash: 3 problems
+  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
   numbers not found in the article: 08
-  stray Malayalam sign 'ാ' after '-' in «18-ാമത്»
-  stray Malayalam sign 'ാ' after '-' in «്ന 18-ാമത്»
-  stray Malayalam sign 'ാ' after '-' in «🏆 18-ാമത്»
-  stray Malayalam sign 'ാ' after '-' in «്ന 18-ാമത്»
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): തവനൂർ ('മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ ശിവരഞ്ജിനി')
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
@@ -52,8 +44,6 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -84,76 +74,39 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (12 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChowPkFQC6MsGPakiXApr"}
-writing [N]: മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ ശിവരഞ്ജിനി
-free models unavailable: free models not efficient (12 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChowPmqtiha9VFnuSRv4S"}
-writing [N]: സ്വാഗതസംഘം ഓഫീസ് തുറന്നു
-free models unavailable: free models not efficient (12 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChowPqZtoV84agtYhepKz"}
-ok gemini/gemini-3.5-flash (32s)
-attempt 1 gemini/gemini-3.5-flash: 3 problems
-  reel_script has 47 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
-  numbers not found in the article: 08, 100, 50
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): തിരൂർ ('വിദ്യാഭ്യാസ മന്ത്രിയുടെ ജന്മനാടായ തിരൂരിലെ ബിആർസിയുടെ ദുരവസ്'); തിരൂർ ('പെട്രോളിലെ എഥനോൾ; പരിശോധന പൂർത്തിയായി, ഫലം ഇന്ന് സർക്കാരിന് ')
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChowQrxzeDn3GbSqz9aU6"}
-proofread skipped: free models not efficient (3 failures in a row): using Claude
+free models unavailable: free models not efficient (11 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chox6gqQneY8dEbCDqmcr"}
+proofread skipped: free models not efficient (11 failures in a row): using Claude
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (7 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChowTGQTWMiBgUUewNoub"}
-proofread skipped: free models not efficient (7 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match: False The image shows an AI-generated digital artwork of a metallic golden female figure, not a photograph or news image of So
+image match: False The image shows a 3D digital artwork or golden sculpture of a mythological figure, not a photograph or profile of actres
 image match check unavailable: gemini-3.7-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-imagegen: pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per IP. Retry after 45s, or get unlimited images with a Pollinations API key at https
-imagegen: black-forest-labs/flux.1-schnell 404: {"status":404,"title":"Not Found","detail":"Function id '105fe02c-924b-4dfa-9797-92d89c3936ad' version 'null': Specified function in account '4CeoLH8NZjzv0_DoAtyaAz8xtVyBMr-9pkAHZpPJ
-imagegen: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","detail":"Function id '0c474133-6fd2-42f6-be29-8ebbbaeaaeb2' version 'null': Specified function in account '4CeoLH8NZjzv0_DoAtyaAz8xtVyBMr-9pkAHZpPJS8A'
-imagegen: pollinations 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
-images NOT made for 'Tirur BRC operates without its own build': all image models failed: all image models failed: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","detail":"Function id '0c474133-6fd2-42f6-be29-8ebbbaeaaeb2' version 'null': Speci
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261208-1359","first":"MP-713"}
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 4 for 'Profile of South Indian actress Shivaran'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1407","first":"MP-715"}
 posting job started at once
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261208-1359","first":"MP-714"}
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 5 news waiting in the queue (written in priority order)
-candidate filter: collected=5
-to write: 0 Manjeri + 0 Kondotty + 5 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 5 Malappuram; time left 29 min
-try (N) manual=False: 18-ാമത് മുസാബഖ കൊടിയിറങ്ങി; ഓവറോളിൽ മലപ്പുറം ഈസ്റ്റ്, മുഅല
+write round: 3 news waiting in the queue (written in priority order)
+candidate filter: collected=3
+to write: 0 Manjeri + 0 Kondotty + 3 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 3 Malappuram; time left 29 min
 try (N) manual=False: ബീച്ചിലിറങ്ങിയും  തിരകളെ തൊട്ടറിഞ്ഞും കാടിൻറെ മക്കൾ | Deepik
-try (N) manual=False: തിരൂരിൽ ബിആർസിക്ക് കെട്ടിടമില്ല
-NOT filed (N) ബീച്ചിലിറങ്ങിയും  തിരകളെ തൊട്ടറിഞ്ഞും കാടിൻറെ മക്ക: all free models failed: no usable answer from the models
 try (N) manual=False: മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ ശിവരഞ്ജിനി
-NOT filed (N) മലപ്പുറം തവനൂരിൽ നിന്ന് സിനിമയിലേക്ക്, മലയാളത്തിൽ : all free models failed: no usable answer from the models
 try (N) manual=False: സ്വാഗതസംഘം ഓഫീസ് തുറന്നു
-NOT filed (N) സ്വാഗതസംഘം ഓഫീസ് തുറന്നു: all free models failed: no usable answer from the models
-auto images failed for 'Tirur BRC operates without its own build': all image models failed: all image models failed: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","d -> images-needed email
-auto images: 0 of 1 stories ({'pollinations': 2})
+skip (N) could not open: ബീച്ചിലിറങ്ങിയും  തിരകളെ തൊട്ടറിഞ്ഞും കാടിൻറെ മക്ക [https://www.deepika.com/district-news/malappuram/stepping-on] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
+skip (N) could not open: സ്വാഗതസംഘം ഓഫീസ് തുറന്നു [https://www.deshabhimani.com/district-news/-73594/ccczzc-fy0] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/district-news/
+auto images: 1 of 1 stories ({'pollinations': 5})
 posting job started at once
-auto images: 0 of 1 stories ({'pollinations': 2})
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 5, 'K': 0}, done={'R': 0, 'N': 2, 'K': 0}, time left 23 min
-carousel for 0 of 2 stories, the rest reel only
-filed: 0 Manjeri + 0 Kondotty + 2 Malappuram (targets 200 + 200 + 200)
-queue: 3 news waiting to be written
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 3, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 22 min
+carousel for 0 of 1 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
+queue: 2 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":5} 
-stories: 2
+All News sheet: {"ok":true,"added":0,"updated":3} 
+stories: 1
