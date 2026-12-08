@@ -3,19 +3,119 @@
   "earlier stories still waiting for images: []",
   "instagram check: 100 recent posts read from all pages",
   "write round: 2 news waiting in the queue (written in priority order)",
-  "candidate filter: collected=2",
-  "to write: 0 Manjeri + 0 Kondotty + 2 other district candidates (max 200 + 200 + 200 stories)",
-  "candidates waiting: 0 Manjeri, 0 Kondotty, 2 Malappuram; time left 29 min",
+  "candidate filter: collected=1, checked earlier=1",
+  "to write: 0 Manjeri + 0 Kondotty + 1 other district candidates (max 200 + 200 + 200 stories)",
+  "candidates waiting: 0 Manjeri, 0 Kondotty, 1 Malappuram; time left 29 min",
   "try (N) manual=False: ബീച്ചിലിറങ്ങിയും  തിരകളെ തൊട്ടറിഞ്ഞും കാടിൻറെ മക്കൾ | Deepik",
-  "try (N) manual=False: സ്വാഗതസംഘം ഓഫീസ് തുറന്നു",
-  "skip (N) could not open: സ്വാഗതസംഘം ഓഫീസ് തുറന്നു [https://www.deshabhimani.com/district-news/-73594/ccczzc-fy0] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/district-news/",
-  "skip (N) could not open: ബീച്ചിലിറങ്ങിയും  തിരകളെ തൊട്ടറിഞ്ഞും കാടിൻറെ മക്ക [https://www.deepika.com/district-news/malappuram/stepping-on] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap",
-  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 2, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min",
-  "carousel for 0 of 0 stories, the rest reel only",
-  "filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)",
-  "queue: 2 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":2}"
+  "auto images: 1 of 1 stories ({'pollinations': 5})",
+  "posting job started at once",
+  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 1, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 25 min",
+  "carousel for 0 of 1 stories, the rest reel only",
+  "filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)",
+  "queue: 0 news waiting to be written",
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.8-flash",
+  "fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.7-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (27s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no lo",
+  "not available on this plan: gemini/gemini-2.5-flash",
+  "fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
+  "dead for this round: gemini/gemini-omni-1.2-flash",
+  "fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
+  "dead for this round: gemini/gemini-omni-1.1-flash",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your ",
+  "dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up y",
+  "dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"bill",
+  "not available on this plan: mistral/mistral-small-latest",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "malayalam_headline": "മുണ്ടേരിയിലെ ഗോത്രവിഭാഗം വിദ്യാർഥികൾ ആദ്യമായി കടൽ കണ്ടു",
+   "english_headline": "Tribal students from Mundery forest visit Beypore beach and port for the first time",
+   "category": "Education & Events",
+   "location": "Mundery, Edakkara, Malappuram district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Malappuram 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "പഠനയാത്ര",
+    "loc": "മുണ്ടേരി, എടക്കര",
+    "hl1": "മുണ്ടേരിയിലെ കുട്ടികൾ ആദ്യമായി കടൽ കണ്ടു",
+    "hl2": "ബേപ്പൂർ ബീച്ചിലെത്തി",
+    "slides": [
+     {
+      "title": "ആദ്യ കടൽയാത്ര",
+      "lines": [
+       "മുണ്ടേരി ഉൾവനത്തിലെ കുട്ടികൾ കടൽ കണ്ടു",
+       "മുണ്ടേരി ഗവൺമെന്റ് ഹൈസ്കൂളിലെ വിദ്യാർഥികൾ",
+       "കോഴിക്കോട് <b>ബേപ്പൂരിലാണ്</b> എത്തിയത്"
+      ]
+     },
+     {
+      "title": "എവിടെയെല്ലാം?",
+      "lines": [
+       "ബേപ്പൂർ തുറമുഖവും ബീച്ചും സന്ദർശിച്ചു",
+       "പുലിമുട്ടും ഉരു നിർമാണ കേന്ദ്രവും കണ്ടു",
+       "ഭൂരിഭാഗം പേരും ആദ്യമായാണ് കടൽ കാണുന്നത്"
+      ]
+     },
+     {
+      "title": "കപ്പൽ കണ്ടു",
+      "lines": [
+       "<b>സാഗർ സാമ്രാജ്</b> ചരക്കുകപ്പൽ സന്ദർശിച്ചു",
+       "കപ്പലിന്റെ ഉൾഭാഗവും പ്രവർത്തനവും കണ്ടു",
+       "ക്യാപ്റ്റന്റെ കാബിനും നേരിട്ട് മനസ്സിലാക്കി"
+      ]
+     },
+     {
+      "title": "മറ്റ് സ്ഥലങ്ങൾ",
+      "lines": [
+       "ചാലിയാർ അഴിമുഖവും ചാലിയം തീരവും കണ്ടു",
+       "കടലുണ്ടി പക്ഷിസങ്കേതവും സന്ദർശിച്ചു",
+       "പ്രത്യേക പഠന പദ്ധതിയുടെ ഭാഗമായാണ് യാത്ര"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "മുണ്ടേരി ഉൾവനത്തിലെ കുട്ടികൾ ആദ്യമായി കടൽ കണ്ടു. എടക്കര മുണ്ടേരി ഗവൺമെന്റ് ഹൈസ്കൂളിലെ ഗോത്രവിഭാഗം വിദ്യാർഥികളാണ് കോഴിക്കോട് ബേപ്പൂരിലെത്തിയത്. വനത്തിനുള്ളിൽ കഴിഞ്ഞ് ശീലിച്ച ഇവരിലെ ഭൂരിഭാഗം പേരും ആദ്യമായാണ് കടൽ കാണുന്നത്. ബേപ്പൂർ ബീച്ചിലും പുലിമുട്ടിലും കുട്ടികൾ സമയം ചിലവഴിച്ചു. തുറമുഖത്തെ സാഗർ സാമ്രാജ് എന്ന ചരക്കുകപ്പലും ഇവർ സന്ദർശിച്ചു. കപ്പലിന്റെ ഉൾഭാഗവും ക്യാപ്റ്റന്റെ മുറിയുമെല്ലാം കുട്ടികൾക്ക് പുതിയ അനുഭവമായി. ചാലിയാർ അഴിമുഖവും പക്ഷിസങ്കേതവും ഇവർ കണ്ടു. പ്രത്യേക പഠന പദ്ധതിയുടെ ഭാഗമായാണ് സ്കൂൾ ഈ യാത്ര ഒരുക്കിയത്. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
+   "caption": "🌊 മുണ്ടേരി ഉൾവനത്തിലെ ഗോത്രവിഭാഗം വിദ്യാർഥികൾ ആദ്യമായി കടൽ കണ്ടു\n\n📰 പൂർണ വിവരം:\nഎടക്കര മുണ്ടേരി ഗവൺമെന്റ് ഹൈസ്കൂളിലെ വിദ്യാർഥികൾക്കായാണ് കോഴിക്കോട് ബേപ്പൂരിലേക്ക് പഠനയാത്ര സംഘടിപ്പിച്ചത്. പ്രത്യേക പഠന പരിപോഷണ പദ്ധതിയുടെ ഭാഗമായിരുന്നു ഈ യാത്ര. വനത്തിനുള്ളിൽ കഴിഞ്ഞ് ശീലിച്ച ഇവരിലെ ഭൂരിഭാഗം പേരും ആദ്യമായാണ് കടൽ കാണുന്നത്. ബേപ്പൂർ തുറമുഖം, കടൽത്തീരം, പുലിമുട്ട് എന്നിവിടങ്ങൾ കുട്ടികൾ സന്ദർശിച്ചു. തുറമുഖത്ത് നങ്കൂരമിട്ടിരുന്ന സാഗർ സാമ്രാജ് എന്ന ചരക്കുകപ്പലും ഇവർ കണ്ടു. കപ്പലിന്റെ നിയന്ത്രണ സംവിധാനങ്ങൾ, ക്യാപ്റ്റന്റെ കാബിൻ, നാവികരുടെ പ്രവർത്തനങ്ങൾ എന്നിവ കുട്ടികൾ നേരിട്ട് മനസ്സിലാക്കി. ചാലിയാർ പുഴയും അറബിക്കടലും സംഗമിക്കുന്ന അഴിമുഖം, ചാലിയം തീരം, കടലുണ്ടി പക്ഷിസങ്കേതത്തിന്റെ തീരപ്രദേശങ്ങൾ, പരമ്പരാഗത ഉരു നിർമാണ കേന്ദ്രങ്ങൾ എന്നിവയും സംഘം സന്ദർശിച്ചു. പ്രഥമാധ്യാപകൻ കെ. അബ്ദുൽ അസീസ്, കോ-ഓർഡിനേറ്റർ കെ.എസ്. രാജേഷ്, അധ്യാപകരായ ശാന്തികൃഷ്ണ, റംസീന, തസ്ലീം, പി. വിപിൻ, അഖിൽ, മെന്റർ ജി. ഗോപിക എന്നിവർ യാത്രയ്ക്ക് നേതൃത്വം നൽകി.\n\n📍 സ്ഥലം: മുണ്ടേരി, എടക്കര\n🚢 സന്ദർശനം: ബേപ്പൂർ തുറമുഖം, ബീച്ച്\n🏫 സ്കൂൾ: മുണ്ടേരി ഗവൺമെന്റ് ഹൈസ്കൂൾ\nസന്തോഷം പങ്കുവെക്കാൻ Share ചെയ്യൂ\n\nMundery tribal students visit Beypore beach | Malappuram news\n📍 മുണ്ടേരി, എടക്കര, മലപ്പുറം | 08 ഡിസംബർ 2026\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #Edakkara #Mundery #MalappuramNews",
+   "prompts": "A group of tribal school children from Mundery forest standing on the sandy Beypore beach in Kozhikode, looking at the blue Arabian sea waves, bright daylight, coconut trees in the distance. Same bright coastal light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nThe children walking along the long stone pier (Pulimuttu) at Beypore, with the sea on both sides and a lighthouse visible far away. Same bright coastal light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nStudents standing on the deck of a large cargo ship named Sagar Samrat at Beypore port, looking at the ship's machinery and the captain's bridge. Same bright coastal light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide view of the Beypore estuary where the Chaliyar river meets the sea, with traditional wooden boats (Uru) being built on the shore. Same bright coastal light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nThe school children and their teachers posing for a group photo near the Beypore beach entrance, with a sign in Malayalam, everyone looking happy. Same bright coastal light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.deepika.com/district-news/malappuram/stepping-onto-the-beach-and-reaching-out-to-touch-the-waves/stepping-onto-the-beach-and-reaching-out-to-touch-the-waves-the-children-of-the-forest-226559",
+   "published": "2026-12-07T21:30:00+05:30",
+   "verification": "FREE-MODEL DRAFT (gemini/gemini-3-flash-preview) - not checked by Claude yet; validator problems: numbers not found in the article: 08",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 4.0,
+   "images": [
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796721055/news360/g7drm0rxnorw3ilmzlwm.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796721119/news360/ioaneglvzmmmm5xxtlvs.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796721072/news360/a52aqy7nfvzewy2yyqlk.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796721214/news360/ruxgnmmu1zdkobklwrtp.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796721167/news360/mmrrdrskbunwvauiemv8.jpg"
+   ]
+  }
+ ]
 }
