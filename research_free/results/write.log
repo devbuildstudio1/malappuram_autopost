@@ -6,41 +6,36 @@ fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-writing [R]: സോക്കർ കപ്പിന് ഒരുങ്ങി മങ്കട; ടീം ലോഞ്ചിങ്ങും ജേഴ്സി പ്രകാശന
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (22s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  numbers not found in the article: 09
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (26s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  numbers not found in the article: 09
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: കാക്കഞ്ചേരി കിൻഫ്ര ടെക്നോ പാർക്ക് മാലിന്യ പ്രശ്നം: സബ് കലക്
-free models unavailable: free models not efficient (7 failures in a row): using Claude
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
   "error": {
     "code": 404,
@@ -51,7 +46,6 @@ fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.2-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqxoDZEy5riZ1wyRCk6i"}
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
@@ -62,80 +56,53 @@ fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Requ
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-writing [N]: കളിസ്ഥലം വേണമെന്ന് ചതിരൂർ ഊരിലെ കുട്ടികൾ; ഒരാഴ്ച കൊണ്ട് വോ
-free models unavailable: free models not efficient (14 failures in a row): using Claude
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqxoHWcouKZurV51mGRT"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqxoKRDWQhaoBwRbKLmF"}
-writing [N]: വോട്ടർ പട്ടിക പുതുക്കൽ: ഇലക്ടറൽ റോൾ ഒബ്സർവർ ടി.വി. അനുപമ ജ
-free models unavailable: free models not efficient (16 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqxoMWyAW4ozMfeZ8TYF"}
-writing [N]: ജില്ലാതല വിജിലൻസ് സമിതി യോഗം ചേർന്നു; പരാതികളിൽ സമയബന്ധിത ന
-free models unavailable: free models not efficient (16 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqxoPgwDSCmXFFHoyXbn"}
-writing [N]: വാർധക്യം വിശ്രമത്തിനല്ല, പ്രകൃതിയെ സ്നേഹിക്കാനുള്ള  കാലം; ഓർ
-free models unavailable: free models not efficient (16 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqxoS1b4MT7RXoQbgjqe"}
-writing [N]: ഭിന്നശേഷി പരിചരണത്തിന്   തണലായി
-free models unavailable: free models not efficient (16 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqxoTkGiQEvEvCo73LcP"}
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  numbers not found in the article: 09
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): മൂർക്കനാട് ('ഫൈസലിയയിലെ കപാമില്ല്യ റെസ്റ്റോറന്റിൽ മങ്കട മണ്ഡലം കെഎംസിസി പ'); അങ്ങാടിപ്പുറം ('ജിദ്ദയിലെ കലാ-കായിക രംഗത്തെ പ്രമുഖരായ ഇക്ബാൽ പനങ്ങാങ്ങര, ആഷി')
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chqxoyj4WEVrSKVN38Qv4"}
-proofread skipped: free models not efficient (3 failures in a row): using Claude
+free models unavailable: free models not efficient (10 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqyCweSLqtZdjXcotuvo"}
+proofread skipped: free models not efficient (10 failures in a row): using Claude
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match: False The image is an AI-generated generic scene of a misty track and building, which does not depict the specific location, o
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 5 for 'Jeddah Mankada KMCC football team launch'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-1538","first":"MP-733"}
+images made: 5 for 'Thalassery-Mysuru and Nilambur-Nanchanco'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-1544","first":"MP-734"}
 posting job started at once
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 8 news waiting in the queue (written in priority order)
-candidate filter: collected=8
-to write: 1 Manjeri + 0 Kondotty + 7 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 7 Malappuram; time left 29 min
+write round: 7 news waiting in the queue (written in priority order)
+candidate filter: collected=7
+to write: 0 Manjeri + 0 Kondotty + 7 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 7 Malappuram; time left 29 min
 try (N) manual=False: കാക്കഞ്ചേരി കിൻഫ്ര ടെക്നോ പാർക്ക് മാലിന്യ പ്രശ്നം: സബ് കലക്
-try (R) manual=False: സോക്കർ കപ്പിന് ഒരുങ്ങി മങ്കട; ടീം ലോഞ്ചിങ്ങും ജേഴ്സി പ്രകാശന
 try (N) manual=False: മലബാറിൻ്റെ തലവര മാറ്റുന്ന വമ്പൻ നീക്കം; തലശേരി-മൈസൂരു, നിലമ്
-NOT filed (N) കാക്കഞ്ചേരി കിൻഫ്ര ടെക്നോ പാർക്ക് മാലിന്യ പ്രശ്നം: all free models failed: no usable answer from the models
 try (N) manual=False: കളിസ്ഥലം വേണമെന്ന് ചതിരൂർ ഊരിലെ കുട്ടികൾ; ഒരാഴ്ച കൊണ്ട് വോ
-NOT filed (N) കളിസ്ഥലം വേണമെന്ന് ചതിരൂർ ഊരിലെ കുട്ടികൾ; ഒരാഴ്ച ക: all free models failed: no usable answer from the models
+skip (N) could not open: കളിസ്ഥലം വേണമെന്ന് ചതിരൂർ ഊരിലെ കുട്ടികൾ; ഒരാഴ്ച ക [https://www.mangalam.com/news/detail/885984-chathiroor-hamle] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/885984
 try (N) manual=False: വോട്ടർ പട്ടിക പുതുക്കൽ: ഇലക്ടറൽ റോൾ ഒബ്സർവർ ടി.വി. അനുപമ ജ
-NOT filed (N) മലബാറിൻ്റെ തലവര മാറ്റുന്ന വമ്പൻ നീക്കം; തലശേരി-മൈസ: all free models failed: no usable answer from the models
+skip (N) could not open: കാക്കഞ്ചേരി കിൻഫ്ര ടെക്നോ പാർക്ക് മാലിന്യ പ്രശ്നം [https://mangalam.com/news/detail/886195-details.html] 403 Client Error: Forbidden for url: https://mangalam.com/news/detail/886195-det
 try (N) manual=False: ജില്ലാതല വിജിലൻസ് സമിതി യോഗം ചേർന്നു; പരാതികളിൽ സമയബന്ധിത ന
-NOT filed (N) വോട്ടർ പട്ടിക പുതുക്കൽ: ഇലക്ടറൽ റോൾ ഒബ്സർവർ ടി.വ: all free models failed: no usable answer from the models
+skip (N) could not open: വോട്ടർ പട്ടിക പുതുക്കൽ: ഇലക്ടറൽ റോൾ ഒബ്സർവർ ടി.വ [https://www.mangalam.com/news/detail/886198-voter-list-revis] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/886198
 try (N) manual=False: വാർധക്യം വിശ്രമത്തിനല്ല, പ്രകൃതിയെ സ്നേഹിക്കാനുള്ള  കാലം; ഓർ
-NOT filed (N) ജില്ലാതല വിജിലൻസ് സമിതി യോഗം ചേർന്നു; പരാതികളിൽ സ: all free models failed: no usable answer from the models
+skip (N) could not open: ജില്ലാതല വിജിലൻസ് സമിതി യോഗം ചേർന്നു; പരാതികളിൽ സ [https://www.mangalam.com/news/detail/886192-news-details.htm] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/886192
 try (N) manual=False: ഭിന്നശേഷി പരിചരണത്തിന്   തണലായി
-NOT filed (N) വാർധക്യം വിശ്രമത്തിനല്ല, പ്രകൃതിയെ സ്നേഹിക്കാനുള്ള: all free models failed: no usable answer from the models
-NOT filed (N) ഭിന്നശേഷി പരിചരണത്തിന്   തണലായി: all free models failed: no usable answer from the models
-auto images: 1 of 1 stories ({'pollinations': 5})
+skip (N) could not open: ഭിന്നശേഷി പരിചരണത്തിന്   തണലായി [https://www.deepika.com/district-news/malappuram/all/anpu-ve] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
+skip (N) could not open: വാർധക്യം വിശ്രമത്തിനല്ല, പ്രകൃതിയെ സ്നേഹിക്കാനുള്ള [https://www.deepika.com/district-news/malappuram/old-age/old] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
+auto images: 1 of 1 stories ({'pollinations': 6})
 posting job started at once
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 7, 'K': 0}, done={'R': 1, 'N': 0, 'K': 0}, time left 26 min
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 7, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 24 min
 carousel for 0 of 1 stories, the rest reel only
-filed: 1 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 7 news waiting to be written
+filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
+queue: 6 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":8} 
+All News sheet: {"ok":true,"added":0,"updated":7} 
 stories: 1
