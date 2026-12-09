@@ -1,19 +1,11 @@
 writing [N]: പാങ്ങ് ഐ.ടി.സി. നിരപ്പിൽ കുമ്മായ കടന്നൽക്കൂട് നീക്കം ചെയ്തു 
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: നാളികേര മേഖലയ്ക്ക് പ്രത്യേക പാക്കേജ് വേണം: കോക്കനട്ട് ഡീലേഴ്
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
@@ -24,14 +16,30 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+writing [N]: യു.പി.ഐ ഇടപാടിൽ 50,000 രൂപ നഷ്ടപ്പെട്ടു; പലിശയടക്കം 75,000 ര
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: യു.പി.ഐ ഇടപാടിൽ 50,000 രൂപ നഷ്ടപ്പെട്ടു; പലിശയടക്കം 75,000 ര
-free models unavailable: free models not efficient (5 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrCAspTfQwK5j7fznnqv"}
+free models unavailable: free models not efficient (4 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrCZeq1Bbnh92izkPqPb"}
+writing [N]: Topic : Nehru Stadium | Deepika.com | Largest Malayalam Inte
+free models unavailable: free models not efficient (4 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrCZfoJ9oMUMUGLNv3FP"}
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  numbers not found in the article: 09
+  stray Malayalam sign 'ാ' after '-' in «ലെ 12-ാം വ»
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (10s)
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  numbers not found in the article: 09
+  stray Malayalam sign 'ാ' after '2' in «ിലെ 12ാം വ»
+  stray Malayalam sign 'ാ' after '2' in «്ത് 12ാം വ»
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -62,24 +70,9 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (15 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrCAxobeZse46fQFm2bu"}
-writing [N]: Topic : Nehru Stadium | Deepika.com | Largest Malayalam Inte
-free models unavailable: free models not efficient (15 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrCAyNLNMVGnVt2wMZEW"}
-ok gemini/gemini-3.6-flash (21s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  numbers not found in the article: 08
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): പരപ്പനങ്ങാടി ('പുതിയ ഭാരവാഹികളായി സിദ്ധാർഥൻ പോവാടി നിലമ്പൂർ-പ്രസിഡൻറ്, ഗിരി'); കാടാമ്പുഴ ('പുതിയ ഭാരവാഹികളായി സിദ്ധാർഥൻ പോവാടി നിലമ്പൂർ-പ്രസിഡൻറ്, ഗിരി')
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrCCUPcMpQRv9Tsyu6v1"}
-proofread skipped: free models not efficient (3 failures in a row): using Claude
+free models unavailable: free models not efficient (10 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrCbL4hgQpfk8B7escPR"}
+proofread skipped: free models not efficient (10 failures in a row): using Claude
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
@@ -88,32 +81,30 @@ image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requ
 imagegen: pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per IP. Retry after 45s, or get unlimited images with a Pollinations API key at https
 imagegen: black-forest-labs/flux.1-schnell 404: {"status":404,"title":"Not Found","detail":"Function id '105fe02c-924b-4dfa-9797-92d89c3936ad' version 'null': Specified function in account '4CeoLH8NZjzv0_DoAtyaAz8xtVyBMr-9pkAHZpPJ
 imagegen: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","detail":"Function id '0c474133-6fd2-42f6-be29-8ebbbaeaaeb2' version 'null': Specified function in account '4CeoLH8NZjzv0_DoAtyaAz8xtVyBMr-9pkAHZpPJS8A'
-imagegen: pollinations 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images NOT made for 'Coconut Dealers Association demands spec': all image models failed: pollinations 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261209-1834","first":"MP-739"}
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images NOT made for 'Large hornet's nest removed at Pang ITC ': all image models failed: all image models failed: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","detail":"Function id '0c474133-6fd2-42f6-be29-8ebbbaeaaeb2' version 'null': Speci
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261209-1838","first":"MP-740"}
 posting job started at once
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 4 news waiting in the queue (written in priority order)
-candidate filter: collected=4
-to write: 0 Manjeri + 0 Kondotty + 4 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 4 Malappuram; time left 29 min
+write round: 3 news waiting in the queue (written in priority order)
+candidate filter: collected=3
+to write: 0 Manjeri + 0 Kondotty + 3 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 3 Malappuram; time left 29 min
 try (N) manual=False: യു.പി.ഐ ഇടപാടിൽ 50,000 രൂപ നഷ്ടപ്പെട്ടു; പലിശയടക്കം 75,000 ര
-try (N) manual=False: നാളികേര മേഖലയ്ക്ക് പ്രത്യേക പാക്കേജ് വേണം: കോക്കനട്ട് ഡീലേഴ്
 try (N) manual=False: പാങ്ങ് ഐ.ടി.സി. നിരപ്പിൽ കുമ്മായ കടന്നൽക്കൂട് നീക്കം ചെയ്തു 
-NOT filed (N) യു.പി.ഐ ഇടപാടിൽ 50,000 രൂപ നഷ്ടപ്പെട്ടു; പലിശയടക്ക: all free models failed: no usable answer from the models
 try (N) manual=False: Topic : Nehru Stadium | Deepika.com | Largest Malayalam Inte
-NOT filed (N) പാങ്ങ് ഐ.ടി.സി. നിരപ്പിൽ കുമ്മായ കടന്നൽക്കൂട് നീക്: all free models failed: no usable answer from the models
+NOT filed (N) യു.പി.ഐ ഇടപാടിൽ 50,000 രൂപ നഷ്ടപ്പെട്ടു; പലിശയടക്ക: all free models failed: no usable answer from the models
 NOT filed (N) Topic : Nehru Stadium | Deepika.com | Largest Mala: all free models failed: no usable answer from the models
-auto images failed for 'Coconut Dealers Association demands spec': all image models failed: pollinations 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message" -> images-needed email
-auto images: 0 of 1 stories ({'pollinations': 2})
+auto images failed for 'Large hornet's nest removed at Pang ITC ': all image models failed: all image models failed: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","d -> images-needed email
+auto images: 0 of 1 stories ({'pollinations': 3})
 posting job started at once
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 4, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 25 min
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 3, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 26 min
 carousel for 0 of 1 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
-queue: 3 news waiting to be written
+queue: 2 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":4} 
+All News sheet: {"ok":true,"added":0,"updated":3} 
 stories: 1
