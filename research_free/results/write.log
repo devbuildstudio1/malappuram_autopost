@@ -1,6 +1,14 @@
-writing [N]: മണിക്കൂറിൽ 160 കി.മീ. വേഗത്തിൽ ട്രെയിൻ ഓടിക്കാവുന്ന വിധത്തിൽ
+writing [N]: ഒതുക്കുങ്ങൽ ചെറുകുന്നിൽ കാറും ഓട്ടോയും കൂട്ടിയിടിച്ച് എട്ടുവ
+writing [N]: ഒരു ലക്ഷത്തേക്ക് കുതിച്ച് പൊന്ന് ; സ്വർണവിലയിൽ ഇന്ന് വർദ്ധന
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
@@ -11,6 +19,16 @@ fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -21,6 +39,16 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -31,6 +59,16 @@ fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
     "code": 404,
     "message": "This model models/gemini-2.5-flash is no lo
 not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
 fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
   "error": {
     "code": 429,
@@ -41,34 +79,164 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-writing [N]: വോട്ടർപട്ടിക പുതുക്കൽ സമയബന്ധിതമായി പൂർത്തിയാക്കണം: നിരീക്ഷക
-free models unavailable: free models not efficient (8 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chscbu2da2qZjD2XqK1JD"}
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+writing [N]: കുറ്റിപ്പുറം ചെങ്ങണക്കടവിൽ യുവാവിനെ മരിച്ച നിലയിൽ കണ്ടെത്തി
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgU87gWJjhwGPoeHdZ8"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chscc5pWwp8BEREJ4WzQ4"}
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUAMNfJwxaFsx1o4ND"}
+writing [N]: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വർധന; പവന് 120 രൂപ കൂടി
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUCFxqy6kSjpKRizPF"}
+writing [N]: യുഎസ് കേന്ദ്ര ബാങ്ക് പലിശനിരക്ക് ഉയർത്തിയത് ബാധിച്ചില്ല; സ്വ
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUCw9QPr5LjkBjdnhK"}
+writing [N]: ആവോലിക്കൂട്ടം തീരത്തണഞ്ഞു; പരപ്പനങ്ങാടിയിൽ ആഹ്ളാദത്തിര
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUDaM6VfdsqXovwCa6"}
+writing [N]: സ്വർണവില ഇന്ന് (10 ഡിസംബർ 2026): പവന് ₹120 കൂടി; ഒരു പവന് ₹9
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUGumKrrEhHunrpqhW"}
+writing [N]: തലചായ്ക്കാനിടമില്ല; ലൈഫ് മിഷൻ വന്നിട്ടും വീടില്ലാതെ 7.30 ലക്
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUKtM93yEy5W7Uf7L4"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgULS68KjWhwXmECq2A"}
+writing [N]: മതസൗഹാർദത്തിന്റെ കൽപ്പവൃക്ഷം:അയ്യപ്പന്മാർക്ക് നെയ്ത്തേങ്ങയൊര
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUQPUcFtS4kjitEv9N"}
+writing [N]: ചതിച്ചാശാനേ ... അമേരിക്കൻ പ്രതീക്ഷ തെറ്റി;ആഭരണ പ്രേമികൾക്ക് 
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUV8yahMr9hmmi5nwz"}
+writing [N]: വിപണിയിൽ നേരിയ മുന്നേറ്റം; സംസ്ഥാനത്ത് സ്വർണവില 96,200 രൂപയി
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUZRgkAumt5zULH61A"}
+writing [N]: ഇന്ന് സ്വർണ്ണം ഒരു ലക്ഷം തൊടുമോ? നിരക്ക് അറിയാം | Kerala Gol
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUaSwxzefGfad2pj8W"}
+writing [N]: സീഡ് യൂണിറ്റ് മാലിന്യങ്ങൾ ഹരിതകർമ സേനയ്ക്ക് നൽകി | മലപ്പുറം 
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUbjLvJqYbHTBXSjVW"}
+writing [N]: മണിക്കൂറിൽ 160 കി.മീ. വേഗത്തിൽ ട്രെയിൻ ഓടിക്കാവുന്ന വിധത്തിൽ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUdfw9uyTtjPixvQJz"}
+writing [N]: യു.പി.ഐ. വഴി അയച്ച തുക നഷ്ടപ്പെട്ടു; ബാങ്ക് 75,000 രൂപയും പല
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUeYkyE8Z7jTMtGqxG"}
+writing [N]: ബ്ലോക്ക് പഞ്ചായത്ത് കാർഷിക മേള: ലോഗോ പ്രകാശനം ചെയ്തു | മലപ്പ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUfYYTsuNVUenERNWy"}
+writing [N]: മലപ്പുറം സഹോദയ ജില്ലാ തല ഖോഖോ ചാമ്പ്യൻഷിപ് ഭവൻസ് നടക്കാവിൽ സ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUgSsD7iaWRQkjRUVf"}
+writing [N]: UPI Payment: അയച്ച പണം എത്തേണ്ടിടത്ത് എത്തിയില്ല; കൊണ്ടോട്ടി
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUhi1bSyp81yGgaYM8"}
+writing [N]: 'ഞങ്ങൾക്കു നല്ല നഷ്ടപരിഹാരം കിട്ടിയിട്ടുണ്ട്', പക്ഷേ, ഗ്രീൻഫ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+writing [N]: കാക്കഞ്ചേരി കിൻഫ്ര മാലിന്യ പ്രശ്നം: വിദഗ്ധ സംഘം പരിശോധന നടത
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUj7MdjLv3arG2yPRA"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUjBa4kz5SrtbAYBkx"}
+writing [N]: പ്ലാന്റേഷനുകളിൽ ആശങ്ക,  പണി പോകുമോ?
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUmFatVQz7cBBMvVjE"}
+writing [N]: ഫണ്ട് വിവാദത്തിന് പിന്നാലെ , ഐഎൻഎൽ പൊട്ടിത്തെറിയിലേക്ക്? ;  
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUofSUd8ppPhpQcPoz"}
+writing [N]: അർഹിച്ച വിജയം അട്ടിമറിക്കപ്പെട്ടു, അപ്പീൽ  നിഷേധിക്കപ്പെട്ട്
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgUpgi5paktgqzANkgG"}
+writing [N]: സംസ്ഥാനത്തെ സ്വർണവില മുകളിലേക്ക് തന്നെ: പവന് ഇന്ന് 120 രൂപ വ
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsgVmitRD6Hvv8iDwA46"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 5 news waiting in the queue (written in priority order)
-candidate filter: checked earlier=3, collected=2
-to write: 0 Manjeri + 0 Kondotty + 2 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 2 Malappuram; time left 29 min
+write round: 45 news waiting in the queue (written in priority order)
+candidate filter: collected=30, not written=4, not written=3, already filed=2, not written=2, not written=1, not written=1, not written=1, not written=1
+to write: 0 Manjeri + 0 Kondotty + 30 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 30 Malappuram; time left 29 min
+try (N) manual=False: ഒതുക്കുങ്ങൽ ചെറുകുന്നിൽ കാറും ഓട്ടോയും കൂട്ടിയിടിച്ച് എട്ടുവ
+try (N) manual=False: കുറ്റിപ്പുറം ചെങ്ങണക്കടവിൽ യുവാവിനെ മരിച്ച നിലയിൽ കണ്ടെത്തി
+try (N) manual=False: ഒരു ലക്ഷത്തേക്ക് കുതിച്ച് പൊന്ന് ; സ്വർണവിലയിൽ ഇന്ന് വർദ്ധന
+NOT filed (N) കുറ്റിപ്പുറം ചെങ്ങണക്കടവിൽ യുവാവിനെ മരിച്ച നിലയിൽ : all free models failed: no usable answer from the models
+try (N) manual=False: കേരളത്തിൽ സ്വർണവില വീണ്ടും ഉയർന്നു, വെള്ളി വിലയും കൂടി; ഇന്ന
+skip (N) similar to a filed story: കേരളത്തിൽ സ്വർണവില വീണ്ടും ഉയർന്നു, വെള്ളി വിലയും 
+try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വർധന; പവന് 120 രൂപ കൂടി
+NOT filed (N) ഒരു ലക്ഷത്തേക്ക് കുതിച്ച് പൊന്ന് ; സ്വർണവിലയിൽ ഇന: all free models failed: no usable answer from the models
+try (N) manual=False: യുഎസ് കേന്ദ്ര ബാങ്ക് പലിശനിരക്ക് ഉയർത്തിയത് ബാധിച്ചില്ല; സ്വ
+NOT filed (N) സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വർധന; പവന് 120 രൂപ കൂടി: all free models failed: no usable answer from the models
+try (N) manual=False: ആവോലിക്കൂട്ടം തീരത്തണഞ്ഞു; പരപ്പനങ്ങാടിയിൽ ആഹ്ളാദത്തിര
+NOT filed (N) യുഎസ് കേന്ദ്ര ബാങ്ക് പലിശനിരക്ക് ഉയർത്തിയത് ബാധിച്: all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണവില ഇന്ന് (10 ഡിസംബർ 2026): പവന് ₹120 കൂടി; ഒരു പവന് ₹9
+NOT filed (N) ആവോലിക്കൂട്ടം തീരത്തണഞ്ഞു; പരപ്പനങ്ങാടിയിൽ ആഹ്ളാദത: all free models failed: no usable answer from the models
+try (N) manual=False: സംസ്ഥാനത്തെ സ്വർണവില മുകളിലേക്ക് തന്നെ: പവന് ഇന്ന് 120 രൂപ വ
+NOT filed (N) സ്വർണവില ഇന്ന് (10 ഡിസംബർ 2026): പവന് ₹120 കൂടി; ഒ: all free models failed: no usable answer from the models
+try (N) manual=False: തലചായ്ക്കാനിടമില്ല; ലൈഫ് മിഷൻ വന്നിട്ടും വീടില്ലാതെ 7.30 ലക്
+NOT filed (N) തലചായ്ക്കാനിടമില്ല; ലൈഫ് മിഷൻ വന്നിട്ടും വീടില്ലാത: all free models failed: no usable answer from the models
+try (N) manual=False: മതസൗഹാർദത്തിന്റെ കൽപ്പവൃക്ഷം:അയ്യപ്പന്മാർക്ക് നെയ്ത്തേങ്ങയൊര
+NOT filed (N) ഒതുക്കുങ്ങൽ ചെറുകുന്നിൽ കാറും ഓട്ടോയും കൂട്ടിയിടിച: all free models failed: no usable answer from the models
+try (N) manual=False: യു.എസ് ഫെഡ് പലിശനിരക്ക് ഉയർത്തി; കേരളത്തിലെ ഇന്നത്തെ സ്വർണവി
+skip (N) similar to a filed story: യു.എസ് ഫെഡ് പലിശനിരക്ക് ഉയർത്തി; കേരളത്തിലെ ഇന്നത്
+try (N) manual=False: പ്രതീക്ഷ തെറ്റി; കേരളത്തിൽ സ്വർണവില ഉയർന്നു, യുഎസ് പണനയം ഫലി
+skip (N) similar to a filed story: പ്രതീക്ഷ തെറ്റി; കേരളത്തിൽ സ്വർണവില ഉയർന്നു, യുഎസ്
+try (N) manual=False: വിപണിയിൽ നേരിയ മുന്നേറ്റം; സംസ്ഥാനത്ത് സ്വർണവില 96,200 രൂപയി
+NOT filed (N) മതസൗഹാർദത്തിന്റെ കൽപ്പവൃക്ഷം:അയ്യപ്പന്മാർക്ക് നെയ്: all free models failed: no usable answer from the models
+try (N) manual=False: ചതിച്ചാശാനേ ... അമേരിക്കൻ പ്രതീക്ഷ തെറ്റി;ആഭരണ പ്രേമികൾക്ക് 
+NOT filed (N) ചതിച്ചാശാനേ ... അമേരിക്കൻ പ്രതീക്ഷ തെറ്റി;ആഭരണ പ്ര: all free models failed: no usable answer from the models
+try (N) manual=False: TODAY'S GOLD RATE|സംസ്ഥാനത്ത് സ്വർണവിലയിൽ നേരിയ വർധന; വെള്ളി
+skip (N) similar to a filed story: TODAY'S GOLD RATE|സംസ്ഥാനത്ത് സ്വർണവിലയിൽ നേരിയ വർ
+try (N) manual=False: സ്വർണം പതിവുതെറ്റിച്ചു; പലിശ കൂട്ടിയിട്ടും സ്വർണവില കൂടി, ഇന
+NOT filed (N) വിപണിയിൽ നേരിയ മുന്നേറ്റം; സംസ്ഥാനത്ത് സ്വർണവില 96: all free models failed: no usable answer from the models
+try (N) manual=False: ഇന്ന് സ്വർണ്ണം ഒരു ലക്ഷം തൊടുമോ? നിരക്ക് അറിയാം | Kerala Gol
+NOT filed (N) ഇന്ന് സ്വർണ്ണം ഒരു ലക്ഷം തൊടുമോ? നിരക്ക് അറിയാം | : all free models failed: no usable answer from the models
+try (N) manual=False: സീഡ് യൂണിറ്റ് മാലിന്യങ്ങൾ ഹരിതകർമ സേനയ്ക്ക് നൽകി | മലപ്പുറം 
+NOT filed (N) സീഡ് യൂണിറ്റ് മാലിന്യങ്ങൾ ഹരിതകർമ സേനയ്ക്ക് നൽകി |: all free models failed: no usable answer from the models
+try (N) manual=False: മാറ്റമില്ലാതെ കേരളത്തിലെ സ്വർണ്ണവില: പവന് 96,080 രൂപ | Keral
+skip (N) similar to a filed story: സ്വർണം പതിവുതെറ്റിച്ചു; പലിശ കൂട്ടിയിട്ടും സ്വർണവി
 try (N) manual=False: മണിക്കൂറിൽ 160 കി.മീ. വേഗത്തിൽ ട്രെയിൻ ഓടിക്കാവുന്ന വിധത്തിൽ
-try (N) manual=False: വോട്ടർപട്ടിക പുതുക്കൽ സമയബന്ധിതമായി പൂർത്തിയാക്കണം: നിരീക്ഷക
-NOT filed (N) വോട്ടർപട്ടിക പുതുക്കൽ സമയബന്ധിതമായി പൂർത്തിയാക്കണം: all free models failed: no usable answer from the models
 NOT filed (N) മണിക്കൂറിൽ 160 കി.മീ. വേഗത്തിൽ ട്രെയിൻ ഓടിക്കാവുന്: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 2, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+try (N) manual=False: യു.പി.ഐ. വഴി അയച്ച തുക നഷ്ടപ്പെട്ടു; ബാങ്ക് 75,000 രൂപയും പല
+NOT filed (N) യു.പി.ഐ. വഴി അയച്ച തുക നഷ്ടപ്പെട്ടു; ബാങ്ക് 75,000: all free models failed: no usable answer from the models
+try (N) manual=False: കാക്കഞ്ചേരി കിൻഫ്ര മാലിന്യ പ്രശ്നം: വിദഗ്ധ സംഘം പരിശോധന നടത
+skip (N) similar to a filed story: മാറ്റമില്ലാതെ കേരളത്തിലെ സ്വർണ്ണവില: പവന് 96,080 ര
+try (N) manual=False: ബ്ലോക്ക് പഞ്ചായത്ത് കാർഷിക മേള: ലോഗോ പ്രകാശനം ചെയ്തു | മലപ്പ
+NOT filed (N) ബ്ലോക്ക് പഞ്ചായത്ത് കാർഷിക മേള: ലോഗോ പ്രകാശനം ചെയ്: all free models failed: no usable answer from the models
+try (N) manual=False: മലപ്പുറം സഹോദയ ജില്ലാ തല ഖോഖോ ചാമ്പ്യൻഷിപ് ഭവൻസ് നടക്കാവിൽ സ
+NOT filed (N) മലപ്പുറം സഹോദയ ജില്ലാ തല ഖോഖോ ചാമ്പ്യൻഷിപ് ഭവൻസ് ന: all free models failed: no usable answer from the models
+try (N) manual=False: UPI Payment: അയച്ച പണം എത്തേണ്ടിടത്ത് എത്തിയില്ല; കൊണ്ടോട്ടി
+NOT filed (N) UPI Payment: അയച്ച പണം എത്തേണ്ടിടത്ത് എത്തിയില്ല; : all free models failed: no usable answer from the models
+try (N) manual=False: 'ഞങ്ങൾക്കു നല്ല നഷ്ടപരിഹാരം കിട്ടിയിട്ടുണ്ട്', പക്ഷേ, ഗ്രീൻഫ
+NOT filed (N) 'ഞങ്ങൾക്കു നല്ല നഷ്ടപരിഹാരം കിട്ടിയിട്ടുണ്ട്', പക്: all free models failed: no usable answer from the models
+try (N) manual=False: പ്ലാന്റേഷനുകളിൽ ആശങ്ക,  പണി പോകുമോ?
+NOT filed (N) കാക്കഞ്ചേരി കിൻഫ്ര മാലിന്യ പ്രശ്നം: വിദഗ്ധ സംഘം പര: all free models failed: no usable answer from the models
+try (N) manual=False: ഫണ്ട് വിവാദത്തിന് പിന്നാലെ , ഐഎൻഎൽ പൊട്ടിത്തെറിയിലേക്ക്? ;  
+NOT filed (N) പ്ലാന്റേഷനുകളിൽ ആശങ്ക,  പണി പോകുമോ?: all free models failed: no usable answer from the models
+try (N) manual=False: അർഹിച്ച വിജയം അട്ടിമറിക്കപ്പെട്ടു, അപ്പീൽ  നിഷേധിക്കപ്പെട്ട്
+NOT filed (N) ഫണ്ട് വിവാദത്തിന് പിന്നാലെ , ഐഎൻഎൽ പൊട്ടിത്തെറിയില: all free models failed: no usable answer from the models
+NOT filed (N) അർഹിച്ച വിജയം അട്ടിമറിക്കപ്പെട്ടു, അപ്പീൽ  നിഷേധിക: all free models failed: no usable answer from the models
+NOT filed (N) സംസ്ഥാനത്തെ സ്വർണവില മുകളിലേക്ക് തന്നെ: പവന് ഇന്ന്: all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 30, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 2 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":2} 
+queue: 24 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":37} 
 stories: 0
