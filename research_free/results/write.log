@@ -1,9 +1,9 @@
 writing [N]: സ്പർശനത്തിലൂടെയും കേൾവിയിലൂടെയും അവർ പൊതുസ്ഥാപനങ്ങളെ മനസ്സില
 writing [N]: സർക്കാർ മദ്യനയം; ജനാഭിപ്രായം തേടണം തൂഫാൻ തദ്ദേശം പദ്ധതിക്ക് 
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
@@ -19,252 +19,201 @@ fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+writing [N]: മണിമൂളിയിൽ വളർത്തുനായയെ  പുലി പിടികൂടി; മേഖലയിൽ ജാഗ്രതാ നിർദ
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chtmb8xJiCJU5c6vWhLz2"}
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 writing [N]: കരിപ്പൂരിൽ ഒരു കിലോ എംഡിഎംഎ പിടികൂടിയ കേസ്; പ്രധാന പ്രതി പിട
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiY5bj47sZkWLVEnwce"}
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+free models unavailable: free models not efficient (23 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbDasm4eb55HWA9tGi"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbE1v91DhzsjRbDjpi"}
 writing [N]: കടുവപ്പേടിയിൽ നാട്ടുകാർ; സുരക്ഷയൊരുക്കാൻ കാളികാവ് പഞ്ചായത്ത്
-free models unavailable: free models not efficient (5 failures in a row): using Claude
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiY6aVuqmNa157yGDaP"}
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-writing [N]: അന്നദാനത്തിന് തുക നൽകി | കുറ്റിപ്പുറം മിനിപമ്പ അന്നദാന ക്യാമ
-free models unavailable: free models not efficient (9 failures in a row): using Claude
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiY7wcC2iGgf1tFqdQF"}
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-writing [N]: ചെറുവല്ലൂർ സൗത്ത് എ.എം.എൽ.പി. സ്കൂളിൽ മധുരം മലയാളവും കുടുംബസ
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-free models unavailable: free models not efficient (13 failures in a row): using Claude
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiY97JkuiB7P4hqdm4D"}
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbECLQZuk11Qv2dTSv"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbEWg8cj4rxj6BzfBi"}
 writing [N]: മേലാറ്റൂർ, എടപ്പറ്റ പഞ്ചായത്തുകളെ ബന്ധിപ്പിച്ച് ചക്കുറ്റിപ്പ
-free models unavailable: free models not efficient (16 failures in a row): using Claude
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYAEmTzNM42r8hYLUf"}
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbF3gXqcgvomSGjQAQ"}
 writing [N]: ‘ജലം ഒഴുകട്ടെ–തോടുകൾക്ക് പുനർജ്ജനി' പദ്ധതിക്ക് ഡിസംബർ 19-ന് 
-free models unavailable: free models not efficient (22 failures in a row): using Claude
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYBKWrXEXWPVDFn3Fi"}
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYDYwtR2pLBcUUQNEV"}
-writing [N]: ‘മമ്പാട്ട് പരിരക്ഷാ പ്രവർത്തനങ്ങൾ ഊർജിതമാക്കും’ | മമ്പാട്ട് 
-free models unavailable: free models not efficient (27 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYEWkPLvSkMccBwrqS"}
-writing [N]: ചികിത്സയ്ക്ക് തുക നിഷേധിച്ചു; ഇൻഷുറൻസ് കമ്പനി 7.27 ലക്ഷം പിഴ
-free models unavailable: free models not efficient (27 failures in a row): using Claude
-writing [N]: സ്വർണവില ഇടിവ്: ഇന്ത്യയിലെ 23 ലക്ഷം കോടി രൂപയുടെ സ്വർണപ്പണയ 
-free models unavailable: free models not efficient (27 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYFX2VstA73KGy5kA7"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYFdiS3YfPdH9pqRQU"}
-writing [N]: അങ്ങാടിക്കുരുവികൾ അപ്രത്യക്ഷമാകുന്നു; ആശങ്കയുണർത്തി അധ്യാപകര
-free models unavailable: free models not efficient (27 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYGmfoMZjsz7vuYdmD"}
-writing [R]: ഇമ മഞ്ചേരി ദേശീയദിനം ആഘോഷിച്ചു
-free models unavailable: free models not efficient (27 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYJhFxEYzAuiXFvXhj"}
-writing [N]: തൂഫാൻ തദ്ദേശം: തദ്ദേശസ്ഥാപനതല മാസ്റ്റർ ട്രെയിനർമാർക്ക് പരിശീ
-free models unavailable: free models not efficient (27 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYKkWcLCZ6qEZG4kuu"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbFee4QiqVQ4tgVYQE"}
+writing [N]: മലയോരത്ത് പുലിഭീതി ഒഴിയുന്നില്ല
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbGfAUpKGenTNukB2Q"}
 writing [N]: യുഎഇയിൽ ഇന്നും സ്വർണവില ഉയർന്നു; ഗ്രാമിന് 2 ദിർഹം വർധന; വാങ്
-free models unavailable: free models not efficient (27 failures in a row): using Claude
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+writing [N]: സ്വർണവില ഇടിവ്: ഇന്ത്യയിലെ 23 ലക്ഷം കോടി രൂപയുടെ സ്വർണപ്പണയ 
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+writing [N]: മുസ്ലിംലീഗും കോൺഗ്രസും ഗ്രാമസഭയിൽ തമ്മിൽത്തല്ലി
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbKbmhAKfBuucnWecn"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbKkCd9TbUuXxKnAZC"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbKjDGafeAUG5RmLDQ"}
+writing [N]: അങ്ങാടിക്കുരുവികൾ അപ്രത്യക്ഷമാകുന്നു; ആശങ്കയുണർത്തി അധ്യാപകര
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+writing [N]: തൂഫാൻ തദ്ദേശം: തദ്ദേശസ്ഥാപനതല മാസ്റ്റർ ട്രെയിനർമാർക്ക് പരിശീ
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbLZ58nWsEbmKgr6n1"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbLnwybYrxTDZha1D7"}
 writing [N]: ജീവൻ തിരിച്ചു കിട്ടിയതിൽ സന്തോഷം. ആശുപത്രിയിൽ കെയ്ക്കു മുറിച
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYLa8byCopgdoGm1Jn"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYLZPK7MRbasLv3rpZ"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYLwSrWAa2UmSYPmWK"}
-writing [N]: കമ്മ്യൂണിറ്റി റിസർവ് അതിർത്തി നിർണയം: ജനരോഷത്തെത്തുടർന്ന് പര
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-writing [N]: ‘ചിറകുകൾ 2026’ ഭിന്നശേഷി കലോത്സവം | നിലമ്പൂരിൽ ഭിന്നശേഷി കലോ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYMe7wWUCwSARLmksL"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYN3g2W56WZxEJLh8T"}
-writing [N]: മത-ഭൗതിക വിദ്യാഭ്യാസ സമന്വയം കാലഘട്ടത്തിന്റെ അനിവാര്യത -ബഷീറ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbMUt5Y2NfaUkZqTrM"}
 writing [R]: അയൺമാൻ മത്സരത്തിൽ പന്തല്ലൂർ സ്വദേശി സക്കീർ ഹുസൈന് നേട്ടം | അ
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYNhcZRNDvTwYrUG2V"}
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-writing [N]: കേരളോത്സവത്തിൽ തുടർച്ചയായ രണ്ടാം വർഷവും പരപ്പനാട് വാക്കേഴ്സിclaude rewrite failed: 
-anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYPEragjErCcf8ojc7"}
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYPrKSQkX4xc1XJD4M"}
-writing [N]: കോട്ടപ്പടി താലൂക്ക് ആശുപത്രി: വരുന്നൂ... കൂടുതൽ ഡോക്ടർമാർ കെ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYQpMmb7y9Housc89o"}
-writing [N]: ജോയിന്റ് കൗൺസിൽ ഐക്യദാർഢ്യ പ്രകടനം | മലപ്പുറത്ത് ജോയിന്റ് കൗ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbNKEfdjKxKZrteChf"}
+writing [N]: കമ്മ്യൂണിറ്റി റിസർവ് അതിർത്തി നിർണയം: ജനരോഷത്തെത്തുടർന്ന് പര
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+writing [R]: ഇമ മഞ്ചേരി ദേശീയദിനം ആഘോഷിച്ചു
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbPHnAJkRrua9fdE2p"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbPRTtDRoq1D6kaWGK"}
 writing [N]: ആസാദീ ക്യാംപയിൻ: എസ്.കെ.എസ്.എസ് എഫ് മനുഷ്യാവകാശ മഹാ റാലി ഉജ്
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYRssD6ae7zwneH1Vu"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYRxaJudsZW8LikdvA"}
-writing [N]: ലോക മനുഷ്യാവകാശ ദിനത്തിൽ വാക്കത്തൺ | ലോക മനുഷ്യാവകാശ ദിനം: പ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-writing [N]: വലിച്ചെറിയില്ല, ഉപയോഗംതീർന്ന പേനകൾ | വാളക്കുളം സ്കൂളിൽ ഉപയോഗ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYSyM8kfD9XKkuBqEP"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYT7n4mJDMX87URMpn"}
-writing [N]: കരിമ്പുഴ വന്യജീവി സങ്കേതത്തിൽ മൂന്നാംഘട്ട ജൈവവൈവിധ്യ കണക്കെട
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-writing [N]: ഭരണഘടനയോടുള്ള അനീതിക്കെതിരെ യോജിച്ച ശബ്ദമുയരണം: മുനവ്വറലി തങ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYU8J6tKUYu88db5Ei"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYUDWZjXe6fcSygMDJ"}
-writing [N]: സ്വാതന്ത്ര്യ പോരാട്ടമണ്ണിൽ അവകാശങ്ങൾ പ്രഖ്യാപിച്ച് എസ്.കെ.എസ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+writing [N]: കേരളോത്സവത്തിൽ തുടർച്ചയായ രണ്ടാം വർഷവും പരപ്പനാട് വാക്കേഴ്സി
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbPxwwoLyEsFcQvveX"}
+writing [N]: കോട്ടപ്പടി താലൂക്ക് ആശുപത്രി: വരുന്നൂ... കൂടുതൽ ഡോക്ടർമാർ കെ
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbQTDMQnGFLDgwZNGC"}
+writing [N]: ജോയിന്റ് കൗൺസിൽ ഐക്യദാർഢ്യ പ്രകടനം | മലപ്പുറത്ത് ജോയിന്റ് കൗ
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbQcQJEk21Xtn7Cg8w"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbR3gkcPBz1RP95P2Y"}
 writing [N]: സർക്കാർ ഓഫിസുകളിലെ ടൈപ്പിസ്റ്റ്, അറ്റൻഡന്റ് തസ്തികകൾ ഇല്ലാതാ
-free models unavailable: free models not efficient (28 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYZT29Aoshk5C16T9K"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtiYZaDg2pZ2HX244MMp"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtmbVEwsbbARPSMtmp8z"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 33 news waiting in the queue (written in priority order)
-candidate filter: collected=33
-to write: 2 Manjeri + 0 Kondotty + 31 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 2 Manjeri, 0 Kondotty, 31 Malappuram; time left 29 min
+candidate filter: collected=22, checked earlier=11
+to write: 2 Manjeri + 0 Kondotty + 20 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 2 Manjeri, 0 Kondotty, 20 Malappuram; time left 29 min
 try (N) manual=False: സ്പർശനത്തിലൂടെയും കേൾവിയിലൂടെയും അവർ പൊതുസ്ഥാപനങ്ങളെ മനസ്സില
 try (N) manual=False: മണിമൂളിയിൽ വളർത്തുനായയെ  പുലി പിടികൂടി; മേഖലയിൽ ജാഗ്രതാ നിർദ
 try (N) manual=False: സർക്കാർ മദ്യനയം; ജനാഭിപ്രായം തേടണം തൂഫാൻ തദ്ദേശം പദ്ധതിക്ക് 
-skip (N) could not open: മണിമൂളിയിൽ വളർത്തുനായയെ  പുലി പിടികൂടി; മേഖലയിൽ ജാ [https://www.deepika.com/district-news/malappuram/leopard/leo] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
+NOT filed (N) മണിമൂളിയിൽ വളർത്തുനായയെ  പുലി പിടികൂടി; മേഖലയിൽ ജാ: all free models failed: no usable answer from the models
 try (N) manual=False: കരിപ്പൂരിൽ ഒരു കിലോ എംഡിഎംഎ പിടികൂടിയ കേസ്; പ്രധാന പ്രതി പിട
 NOT filed (N) കരിപ്പൂരിൽ ഒരു കിലോ എംഡിഎംഎ പിടികൂടിയ കേസ്; പ്രധാന: all free models failed: no usable answer from the models
 try (N) manual=False: കടുവപ്പേടിയിൽ നാട്ടുകാർ; സുരക്ഷയൊരുക്കാൻ കാളികാവ് പഞ്ചായത്ത്
-NOT filed (N) കടുവപ്പേടിയിൽ നാട്ടുകാർ; സുരക്ഷയൊരുക്കാൻ കാളികാവ് : all free models failed: no usable answer from the models
-try (N) manual=False: മലയോരത്ത് പുലിഭീതി ഒഴിയുന്നില്ല
-skip (N) could not open: മലയോരത്ത് പുലിഭീതി ഒഴിയുന്നില്ല [https://www.deshabhimani.com/district-news/-73594/fear-of-a-] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/district-news/
-try (N) manual=False: അന്നദാനത്തിന് തുക നൽകി | കുറ്റിപ്പുറം മിനിപമ്പ അന്നദാന ക്യാമ
-NOT filed (N) അന്നദാനത്തിന് തുക നൽകി | കുറ്റിപ്പുറം മിനിപമ്പ അന്: all free models failed: no usable answer from the models
-try (N) manual=False: ചെറുവല്ലൂർ സൗത്ത് എ.എം.എൽ.പി. സ്കൂളിൽ മധുരം മലയാളവും കുടുംബസ
-NOT filed (N) ചെറുവല്ലൂർ സൗത്ത് എ.എം.എൽ.പി. സ്കൂളിൽ മധുരം മലയാളവ: all free models failed: no usable answer from the models
-try (N) manual=False: മേലാറ്റൂർ, എടപ്പറ്റ പഞ്ചായത്തുകളെ ബന്ധിപ്പിച്ച് ചക്കുറ്റിപ്പ
-NOT filed (N) മേലാറ്റൂർ, എടപ്പറ്റ പഞ്ചായത്തുകളെ ബന്ധിപ്പിച്ച് ചക: all free models failed: no usable answer from the models
-try (N) manual=False: ‘ജലം ഒഴുകട്ടെ–തോടുകൾക്ക് പുനർജ്ജനി' പദ്ധതിക്ക് ഡിസംബർ 19-ന് 
-NOT filed (N) ‘ജലം ഒഴുകട്ടെ–തോടുകൾക്ക് പുനർജ്ജനി' പദ്ധതിക്ക് ഡിസ: all free models failed: no usable answer from the models
-try (N) manual=False: സ്വർണവില ഇടിവ്: ഇന്ത്യയിലെ 23 ലക്ഷം കോടി രൂപയുടെ സ്വർണപ്പണയ 
-NOT filed (N) സ്പർശനത്തിലൂടെയും കേൾവിയിലൂടെയും അവർ പൊതുസ്ഥാപനങ്ങ: all free models failed: no usable answer from the models
-try (N) manual=False: ‘മമ്പാട്ട് പരിരക്ഷാ പ്രവർത്തനങ്ങൾ ഊർജിതമാക്കും’ | മമ്പാട്ട് 
-NOT filed (N) ‘മമ്പാട്ട് പരിരക്ഷാ പ്രവർത്തനങ്ങൾ ഊർജിതമാക്കും’ | : all free models failed: no usable answer from the models
-try (N) manual=False: ചികിത്സയ്ക്ക് തുക നിഷേധിച്ചു; ഇൻഷുറൻസ് കമ്പനി 7.27 ലക്ഷം പിഴ
-NOT filed (N) ചികിത്സയ്ക്ക് തുക നിഷേധിച്ചു; ഇൻഷുറൻസ് കമ്പനി 7.27: all free models failed: no usable answer from the models
-try (N) manual=False: യുഎഇയിൽ ഇന്നും സ്വർണവില ഉയർന്നു; ഗ്രാമിന് 2 ദിർഹം വർധന; വാങ്
-NOT filed (N) സ്വർണവില ഇടിവ്: ഇന്ത്യയിലെ 23 ലക്ഷം കോടി രൂപയുടെ സ: all free models failed: no usable answer from the models
-try (N) manual=False: മുസ്ലിംലീഗും കോൺഗ്രസും ഗ്രാമസഭയിൽ തമ്മിൽത്തല്ലി
-skip (N) could not open: മുസ്ലിംലീഗും കോൺഗ്രസും ഗ്രാമസഭയിൽ തമ്മിൽത്തല്ലി [https://www.deshabhimani.com/district-news/-73594/muslim-lea] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/district-news/
-try (N) manual=False: അങ്ങാടിക്കുരുവികൾ അപ്രത്യക്ഷമാകുന്നു; ആശങ്കയുണർത്തി അധ്യാപകര
-NOT filed (N) അങ്ങാടിക്കുരുവികൾ അപ്രത്യക്ഷമാകുന്നു; ആശങ്കയുണർത്ത: all free models failed: no usable answer from the models
-try (R) manual=False: ഇമ മഞ്ചേരി ദേശീയദിനം ആഘോഷിച്ചു
-NOT filed (R) ഇമ മഞ്ചേരി ദേശീയദിനം ആഘോഷിച്ചു: all free models failed: no usable answer from the models
-try (N) manual=False: തൂഫാൻ തദ്ദേശം: തദ്ദേശസ്ഥാപനതല മാസ്റ്റർ ട്രെയിനർമാർക്ക് പരിശീ
-NOT filed (N) തൂഫാൻ തദ്ദേശം: തദ്ദേശസ്ഥാപനതല മാസ്റ്റർ ട്രെയിനർമാർ: all free models failed: no usable answer from the models
-try (N) manual=False: ജീവൻ തിരിച്ചു കിട്ടിയതിൽ സന്തോഷം. ആശുപത്രിയിൽ കെയ്ക്കു മുറിച
-NOT filed (N) യുഎഇയിൽ ഇന്നും സ്വർണവില ഉയർന്നു; ഗ്രാമിന് 2 ദിർഹം : all free models failed: no usable answer from the models
-try (N) manual=False: കമ്മ്യൂണിറ്റി റിസർവ് അതിർത്തി നിർണയം: ജനരോഷത്തെത്തുടർന്ന് പര
 NOT filed (N) സർക്കാർ മദ്യനയം; ജനാഭിപ്രായം തേടണം തൂഫാൻ തദ്ദേശം പ: all free models failed: no usable answer from the models
+try (N) manual=False: മലയോരത്ത് പുലിഭീതി ഒഴിയുന്നില്ല
+NOT filed (N) സ്പർശനത്തിലൂടെയും കേൾവിയിലൂടെയും അവർ പൊതുസ്ഥാപനങ്ങ: all free models failed: no usable answer from the models
+try (N) manual=False: മേലാറ്റൂർ, എടപ്പറ്റ പഞ്ചായത്തുകളെ ബന്ധിപ്പിച്ച് ചക്കുറ്റിപ്പ
+NOT filed (N) കടുവപ്പേടിയിൽ നാട്ടുകാർ; സുരക്ഷയൊരുക്കാൻ കാളികാവ് : all free models failed: no usable answer from the models
+try (N) manual=False: ‘ജലം ഒഴുകട്ടെ–തോടുകൾക്ക് പുനർജ്ജനി' പദ്ധതിക്ക് ഡിസംബർ 19-ന് 
+NOT filed (N) മേലാറ്റൂർ, എടപ്പറ്റ പഞ്ചായത്തുകളെ ബന്ധിപ്പിച്ച് ചക: all free models failed: no usable answer from the models
+try (N) manual=False: സ്വർണവില ഇടിവ്: ഇന്ത്യയിലെ 23 ലക്ഷം കോടി രൂപയുടെ സ്വർണപ്പണയ 
+NOT filed (N) ‘ജലം ഒഴുകട്ടെ–തോടുകൾക്ക് പുനർജ്ജനി' പദ്ധതിക്ക് ഡിസ: all free models failed: no usable answer from the models
+try (N) manual=False: യുഎഇയിൽ ഇന്നും സ്വർണവില ഉയർന്നു; ഗ്രാമിന് 2 ദിർഹം വർധന; വാങ്
+NOT filed (N) മലയോരത്ത് പുലിഭീതി ഒഴിയുന്നില്ല: all free models failed: no usable answer from the models
+try (N) manual=False: മുസ്ലിംലീഗും കോൺഗ്രസും ഗ്രാമസഭയിൽ തമ്മിൽത്തല്ലി
+NOT filed (N) യുഎഇയിൽ ഇന്നും സ്വർണവില ഉയർന്നു; ഗ്രാമിന് 2 ദിർഹം : all free models failed: no usable answer from the models
+try (N) manual=False: അങ്ങാടിക്കുരുവികൾ അപ്രത്യക്ഷമാകുന്നു; ആശങ്കയുണർത്തി അധ്യാപകര
+NOT filed (N) മുസ്ലിംലീഗും കോൺഗ്രസും ഗ്രാമസഭയിൽ തമ്മിൽത്തല്ലി: all free models failed: no usable answer from the models
+try (R) manual=False: ഇമ മഞ്ചേരി ദേശീയദിനം ആഘോഷിച്ചു
+NOT filed (N) സ്വർണവില ഇടിവ്: ഇന്ത്യയിലെ 23 ലക്ഷം കോടി രൂപയുടെ സ: all free models failed: no usable answer from the models
+try (N) manual=False: തൂഫാൻ തദ്ദേശം: തദ്ദേശസ്ഥാപനതല മാസ്റ്റർ ട്രെയിനർമാർക്ക് പരിശീ
+NOT filed (N) അങ്ങാടിക്കുരുവികൾ അപ്രത്യക്ഷമാകുന്നു; ആശങ്കയുണർത്ത: all free models failed: no usable answer from the models
+try (N) manual=False: ജീവൻ തിരിച്ചു കിട്ടിയതിൽ സന്തോഷം. ആശുപത്രിയിൽ കെയ്ക്കു മുറിച
+NOT filed (N) തൂഫാൻ തദ്ദേശം: തദ്ദേശസ്ഥാപനതല മാസ്റ്റർ ട്രെയിനർമാർ: all free models failed: no usable answer from the models
 try (N) manual=False: ആസാദീ ക്യാംപയിൻ: എസ്.കെ.എസ്.എസ് എഫ് മനുഷ്യാവകാശ മഹാ റാലി ഉജ്
 NOT filed (N) ജീവൻ തിരിച്ചു കിട്ടിയതിൽ സന്തോഷം. ആശുപത്രിയിൽ കെയ്: all free models failed: no usable answer from the models
-try (N) manual=False: ‘ചിറകുകൾ 2026’ ഭിന്നശേഷി കലോത്സവം | നിലമ്പൂരിൽ ഭിന്നശേഷി കലോ
-NOT filed (N) കമ്മ്യൂണിറ്റി റിസർവ് അതിർത്തി നിർണയം: ജനരോഷത്തെത്ത: all free models failed: no usable answer from the models
-try (N) manual=False: മത-ഭൗതിക വിദ്യാഭ്യാസ സമന്വയം കാലഘട്ടത്തിന്റെ അനിവാര്യത -ബഷീറ
-NOT filed (N) ‘ചിറകുകൾ 2026’ ഭിന്നശേഷി കലോത്സവം | നിലമ്പൂരിൽ ഭിന: all free models failed: no usable answer from the models
 try (R) manual=False: അയൺമാൻ മത്സരത്തിൽ പന്തല്ലൂർ സ്വദേശി സക്കീർ ഹുസൈന് നേട്ടം | അ
-NOT filed (N) മത-ഭൗതിക വിദ്യാഭ്യാസ സമന്വയം കാലഘട്ടത്തിന്റെ അനിവാ: all free models failed: no usable answer from the models
-try (N) manual=False: കേരളോത്സവത്തിൽ തുടർച്ചയായ രണ്ടാം വർഷവും പരപ്പനാട് വാക്കേഴ്സി
 NOT filed (R) അയൺമാൻ മത്സരത്തിൽ പന്തല്ലൂർ സ്വദേശി സക്കീർ ഹുസൈന് : all free models failed: no usable answer from the models
-try (N) manual=False: ഭരണഘടനയോടുള്ള അനീതിക്കെതിരെ യോജിച്ച ശബ്ദമുയരണം: മുനവ്വറലി തങ
-NOT filed (N) കേരളോത്സവത്തിൽ തുടർച്ചയായ രണ്ടാം വർഷവും പരപ്പനാട് : all free models failed: no usable answer from the models
+try (N) manual=False: കമ്മ്യൂണിറ്റി റിസർവ് അതിർത്തി നിർണയം: ജനരോഷത്തെത്തുടർന്ന് പര
+NOT filed (N) കമ്മ്യൂണിറ്റി റിസർവ് അതിർത്തി നിർണയം: ജനരോഷത്തെത്ത: all free models failed: no usable answer from the models
+try (N) manual=False: കേരളോത്സവത്തിൽ തുടർച്ചയായ രണ്ടാം വർഷവും പരപ്പനാട് വാക്കേഴ്സി
+NOT filed (R) ഇമ മഞ്ചേരി ദേശീയദിനം ആഘോഷിച്ചു: all free models failed: no usable answer from the models
 try (N) manual=False: കോട്ടപ്പടി താലൂക്ക് ആശുപത്രി: വരുന്നൂ... കൂടുതൽ ഡോക്ടർമാർ കെ
-NOT filed (N) കോട്ടപ്പടി താലൂക്ക് ആശുപത്രി: വരുന്നൂ... കൂടുതൽ ഡോ: all free models failed: no usable answer from the models
-try (N) manual=False: ജോയിന്റ് കൗൺസിൽ ഐക്യദാർഢ്യ പ്രകടനം | മലപ്പുറത്ത് ജോയിന്റ് കൗ
-NOT filed (N) ജോയിന്റ് കൗൺസിൽ ഐക്യദാർഢ്യ പ്രകടനം | മലപ്പുറത്ത് ജ: all free models failed: no usable answer from the models
-try (N) manual=False: ലോക മനുഷ്യാവകാശ ദിനത്തിൽ വാക്കത്തൺ | ലോക മനുഷ്യാവകാശ ദിനം: പ
 NOT filed (N) ആസാദീ ക്യാംപയിൻ: എസ്.കെ.എസ്.എസ് എഫ് മനുഷ്യാവകാശ മഹ: all free models failed: no usable answer from the models
-try (N) manual=False: വലിച്ചെറിയില്ല, ഉപയോഗംതീർന്ന പേനകൾ | വാളക്കുളം സ്കൂളിൽ ഉപയോഗ
-NOT filed (N) ലോക മനുഷ്യാവകാശ ദിനത്തിൽ വാക്കത്തൺ | ലോക മനുഷ്യാവക: all free models failed: no usable answer from the models
-try (N) manual=False: കരിമ്പുഴ വന്യജീവി സങ്കേതത്തിൽ മൂന്നാംഘട്ട ജൈവവൈവിധ്യ കണക്കെട
-NOT filed (N) വലിച്ചെറിയില്ല, ഉപയോഗംതീർന്ന പേനകൾ | വാളക്കുളം സ്ക: all free models failed: no usable answer from the models
-try (N) manual=False: സ്വാതന്ത്ര്യ പോരാട്ടമണ്ണിൽ അവകാശങ്ങൾ പ്രഖ്യാപിച്ച് എസ്.കെ.എസ
-NOT filed (N) കരിമ്പുഴ വന്യജീവി സങ്കേതത്തിൽ മൂന്നാംഘട്ട ജൈവവൈവിധ: all free models failed: no usable answer from the models
+try (N) manual=False: ജോയിന്റ് കൗൺസിൽ ഐക്യദാർഢ്യ പ്രകടനം | മലപ്പുറത്ത് ജോയിന്റ് കൗ
+NOT filed (N) കേരളോത്സവത്തിൽ തുടർച്ചയായ രണ്ടാം വർഷവും പരപ്പനാട് : all free models failed: no usable answer from the models
 try (N) manual=False: സർക്കാർ ഓഫിസുകളിലെ ടൈപ്പിസ്റ്റ്, അറ്റൻഡന്റ് തസ്തികകൾ ഇല്ലാതാ
-NOT filed (N) ഭരണഘടനയോടുള്ള അനീതിക്കെതിരെ യോജിച്ച ശബ്ദമുയരണം: മു: all free models failed: no usable answer from the models
-NOT filed (N) സ്വാതന്ത്ര്യ പോരാട്ടമണ്ണിൽ അവകാശങ്ങൾ പ്രഖ്യാപിച്ച്: all free models failed: no usable answer from the models
+NOT filed (N) കോട്ടപ്പടി താലൂക്ക് ആശുപത്രി: വരുന്നൂ... കൂടുതൽ ഡോ: all free models failed: no usable answer from the models
+NOT filed (N) ജോയിന്റ് കൗൺസിൽ ഐക്യദാർഢ്യ പ്രകടനം | മലപ്പുറത്ത് ജ: all free models failed: no usable answer from the models
 NOT filed (N) സർക്കാർ ഓഫിസുകളിലെ ടൈപ്പിസ്റ്റ്, അറ്റൻഡന്റ് തസ്തിക: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 2, 'N': 31, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 2, 'N': 20, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 33 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":33} 
+queue: 22 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":22} 
 stories: 0
