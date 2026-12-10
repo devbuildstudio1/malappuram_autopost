@@ -2,22 +2,18 @@
  "log": [
   "earlier stories still waiting for images: []",
   "instagram check: 100 recent posts read from all pages",
-  "write round: 2 news waiting in the queue (written in priority order)",
-  "candidate filter: collected=2",
-  "to write: 0 Manjeri + 0 Kondotty + 2 other district candidates (max 200 + 200 + 200 stories)",
-  "candidates waiting: 0 Manjeri, 0 Kondotty, 2 Malappuram; time left 29 min",
+  "write round: 1 news waiting in the queue (written in priority order)",
+  "candidate filter: collected=1",
+  "to write: 0 Manjeri + 0 Kondotty + 1 other district candidates (max 200 + 200 + 200 stories)",
+  "candidates waiting: 0 Manjeri, 0 Kondotty, 1 Malappuram; time left 27 min",
   "try (N) manual=False: ഫണ്ട് വിവാദത്തിന് പിന്നാലെ , ഐഎൻഎൽ പൊട്ടിത്തെറിയിലേക്ക്? ;  ",
-  "try (N) manual=False: അർഹിച്ച വിജയം അട്ടിമറിക്കപ്പെട്ടു, അപ്പീൽ  നിഷേധിക്കപ്പെട്ട്",
-  "skip (N) could not open: ഫണ്ട് വിവാദത്തിന് പിന്നാലെ , ഐഎൻഎൽ പൊട്ടിത്തെറിയില [https://www.mangalam.com/news/detail/886324-latest-news-expl] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/886324",
-  "auto images failed for 'Allegations of sabotage in Vattappattu j': all image models failed: all image models failed: black-forest-labs/flux.1-dev 404: {\"status\":404,\"title\":\"Not Found\",\"d -> images-needed email",
-  "auto images: 0 of 1 stories ({'pollinations': 2})",
+  "auto images: 1 of 1 stories ({'pollinations': 5})",
   "posting job started at once",
-  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 2, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 23 min",
+  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 1, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 24 min",
   "carousel for 0 of 1 stories, the rest reel only",
   "filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)",
-  "queue: 1 news waiting to be written",
-  "write_stories.yml started",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":2}"
+  "queue: 0 news waiting to be written",
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
  "llm": [
   "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -33,8 +29,8 @@
   "ok gemini/gemini-3-flash-preview (11s)",
   "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no lo",
   "not available on this plan: gemini/gemini-2.5-flash",
   "fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
@@ -54,58 +50,72 @@
  ],
  "stories": [
   {
-   "malayalam_headline": "മലപ്പുറം കലോത്സവം: വട്ടപ്പാട്ട് വിധിനിർണ്ണയത്തിൽ അട്ടിമറി ആരോപണം",
-   "english_headline": "Allegations of sabotage in Vattappattu judgment at Malappuram Kalolsavam",
-   "category": "Education",
-   "location": "Malappuram district",
+   "malayalam_headline": "ഐഎൻഎല്ലിൽ കൂട്ടരാജി; മലപ്പുറത്തും പാലക്കാട്ടും പാർട്ടിയിൽ പൊട്ടിത്തെറി",
+   "english_headline": "Mass resignations in INL party in Malappuram and Palakkad districts following fund controversy",
+   "category": "രാഷ്ട്രീയം",
+   "location": "Malappuram and Palakkad districts",
    "importance": "Medium",
    "scope": "district",
    "post_to": "Malappuram 360 (collab: Manjeri 360)",
    "slides_spec": {
     "v": 3,
-    "cat": "കലോത്സവം",
-    "loc": "മലപ്പുറം",
-    "hl1": "വട്ടപ്പാട്ട് വിധിനിർണ്ണയത്തിൽ അട്ടിമറി",
-    "hl2": "അർഹിച്ച വിജയം",
+    "cat": "രാഷ്ട്രീയം",
+    "loc": "മലപ്പുറം, പാലക്കാട്",
+    "hl1": "ഐഎൻഎല്ലിൽ കൂട്ടരാജി",
+    "hl2": "മലപ്പുറത്തും പാലക്കാട്ടും",
     "slides": [
      {
-      "title": "എന്ത് സംഭവിച്ചു?",
+      "title": "എന്താണ്",
       "lines": [
-       "ഹയർ സെക്കൻഡറി വട്ടപ്പാട്ട് മത്സരത്തിൽ അട്ടിമറി",
-       "അർഹിച്ച ഒന്നാം സ്ഥാനം നിഷേധിച്ചെന്ന് പരാതി",
-       "<b>4</b>-ം സ്ഥാനത്തേക്ക് പിന്തള്ളപ്പെട്ടതായി ടീം"
+       "ഐഎൻഎൽ പാർട്ടിയിൽ <b>കൂട്ടരാജി</b>",
+       "മലപ്പുറത്തും പാലക്കാട്ടും നേതാക്കൾ പാർട്ടി വിട്ടു",
+       "ഫണ്ട് വിവാദത്തിന് പിന്നാലെയാണ് നടപടി"
+      ]
+     },
+     {
+      "title": "മലപ്പുറത്ത്",
+      "lines": [
+       "സംസ്ഥാന സെക്രട്ടറി <b>ഒ.ഒ. ശംസു</b> രാജിവെച്ചു",
+       "<b>100</b>ഓളം പ്രവർത്തകർ മുസ്ലിം ലീഗിൽ ചേർന്നു",
+       "തിരുവനന്തപുരത്ത് <b>60</b> പേരും പാർട്ടി വിട്ടു"
+      ]
+     },
+     {
+      "title": "പാലക്കാട്",
+      "lines": [
+       "ജില്ലാ ജനറൽ സെക്രട്ടറിയും ട്രഷററും രാജിവെച്ചു",
+       "ആകെ <b>7</b> പ്രമുഖ നേതാക്കളാണ് രാജിക്കത്ത് നൽകിയത്",
+       "സംസ്ഥാന നേതൃത്വത്തിനെതിരെ ഗുരുതര ആരോപണം"
       ]
      },
      {
       "title": "ആരോപണങ്ങൾ",
       "lines": [
-       "<b>12</b> പോയിന്റ് വ്യത്യാസം വരുത്തി",
-       "അപ്പീൽ നൽകാനുള്ള അവസരം നിഷേധിച്ചു",
-       "ജഡ്ജിമാരുടെ പാനൽ ചോർന്നതായി സംശയം"
-      ]
-     },
-     {
-      "title": "ആവശ്യങ്ങൾ",
-      "lines": [
-       "വീഡിയോ പരിശോധിച്ച് പുനർനിർണ്ണയം വേണം",
-       "സംസ്ഥാനതലത്തിൽ മത്സരിക്കാൻ അവസരം നൽകണം",
-       "ഡിഡിഇക്ക് പരാതി നൽകിയിട്ടും നടപടിയില്ല"
+       "അദാനി ഗ്രൂപ്പിൽ നിന്ന് <b>10 കോടി</b> വാങ്ങിയെന്ന് ആരോപണം",
+       "താനൂർ ബോട്ടപകടത്തിലും ആരോപണങ്ങൾ ഉയരുന്നു",
+       "തിരഞ്ഞെടുപ്പിന് പിന്നാലെ പാർട്ടിയിൽ കടുത്ത ഭിന്നത"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "മലപ്പുറം കലോത്സവത്തിൽ വട്ടപ്പാട്ട് വിധിനിർണ്ണയത്തിൽ അട്ടിമറി നടന്നതായി പരാതി. ഹയർ സെക്കൻഡറി വിഭാഗം വട്ടപ്പാട്ട് മത്സരത്തിലാണ് തങ്ങൾക്ക് അർഹിച്ച വിജയം നിഷേധിച്ചതെന്ന് ഒരു ടീം ആരോപിക്കുന്നു. കഴിഞ്ഞ 4 മുതൽ 5 മാസമായി ഇതിനായി കഠിനാധ്വാനം ചെയ്തവരാണിവർ. ഒന്നാം സ്ഥാനത്ത് എത്തേണ്ട തങ്ങളെ 12 പോയിന്റ് വ്യത്യാസത്തിൽ 4-ം സ്ഥാനത്തേക്ക് പിന്തള്ളിയെന്നാണ് പരാതി. അപ്പീൽ നൽകാനുള്ള അവസരം പോലും അധികൃതർ നിഷേധിച്ചെന്ന് ഇവർ പറയുന്നു. ജഡ്ജിമാരുടെ പാനൽ നേരത്തെ ചോർന്നതായി സംശയമുണ്ടെന്ന് കാട്ടി ഡിഡിഇക്ക് പരാതി നൽകിയിരുന്നെങ്കിലും നടപടി ഉണ്ടായില്ല. വിദഗ്ധരെ ഉൾപ്പെടുത്തി വീഡിയോ പരിശോധിച്ച് പുനർനിർണ്ണയം നടത്തണമെന്നും സംസ്ഥാനതലത്തിൽ മത്സരിക്കാൻ അവസരം നൽകണമെന്നുമാണ് ടീമിന്റെ ആവശ്യം. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
-   "caption": "🚨 മലപ്പുറം കലോത്സവം: വട്ടപ്പാട്ട് വിധിനിർണ്ണയത്തിൽ അട്ടിമറി നടന്നതായി പരാതി\n\n📰 പൂർണ വിവരം:\nമലപ്പുറം ജില്ലാ കലോത്സവത്തിൽ ഹയർ സെക്കൻഡറി വിഭാഗം വട്ടപ്പാട്ട് മത്സരത്തിന്റെ വിധിനിർണ്ണയത്തിൽ അട്ടിമറി നടന്നതായി ആരോപണം. അർഹിച്ച ഒന്നാം സ്ഥാനം നിഷേധിക്കപ്പെട്ടെന്നും 12 പോയിന്റ് വ്യത്യാസത്തിൽ ടീമിനെ നാലാം സ്ഥാനത്തേക്ക് പിന്തള്ളിയെന്നും പരാതിയിൽ പറയുന്നു. കഴിഞ്ഞ 4 മുതൽ 5 മാസത്തെ കഠിനാധ്വാനത്തിന് ശേഷമാണ് തങ്ങൾ മത്സരത്തിന് എത്തിയതെന്ന് വിദ്യാർത്ഥികൾ പറയുന്നു. അപ്പീൽ നൽകാനുള്ള അവസരം പോലും അധികൃതർ നിഷേധിച്ചതായാണ് ടീം അംഗങ്ങൾ പറയുന്നത്. വിധിനിർണ്ണയത്തിലെ സുതാര്യതയിൽ സംശയമുണ്ടെന്നും ജഡ്ജിമാരുടെ പാനൽ നേരത്തെ ചോർന്നതായി ഡിഡിഇയെ അറിയിച്ചിട്ടും നടപടിയുണ്ടായില്ലെന്നും ഇവർ ആരോപിക്കുന്നു. വിദഗ്ധരെ ഉൾപ്പെടുത്തി വീഡിയോ പരിശോധിച്ച് പുനർനിർണ്ണയം നടത്തണമെന്നും സംസ്ഥാനതലത്തിൽ മത്സരിക്കാൻ അവസരം നൽകണമെന്നുമാണ് ടീമിന്റെ ആവശ്യം.\n\n📍 സ്ഥലം: മലപ്പുറം\nℹ️ വിഷയം: വട്ടപ്പാട്ട് വിധിനിർണ്ണയം\n👮 ആവശ്യം: പുനർനിർണ്ണയം നടത്തണം\n\nMalappuram Kalolsavam Vattappattu judgment controversy | Malappuram news\n📍 Malappuram | 10 December 2026\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #Kalolsavam #Vattappattu #MalappuramNews",
-   "prompts": "A group of Higher Secondary students in traditional Vattappattu costumes standing outside a school building in Malappuram, looking distressed and holding a paper, daylight, tropical trees in the background. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose up of a Kalolsavam result board with handwritten scores, a crowd of students and parents seen from behind looking at the board with concern. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA group of parents and a teacher talking to an official in a formal office setting, files on the table, a ceiling fan spinning above, serious atmosphere. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of a stage at a Kerala school festival with colorful decorations, empty chairs in the front, representing the venue of the competition. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA student showing a video on a mobile phone to a group of people, representing the demand for re-evaluation using video evidence, soft daylight. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.change.org/p/%E0%B4%85%E0%B5%BC%E0%B4%B9%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A-%E0%B4%B5%E0%B4%BF%E0%B4%9C%E0%B4%AF%E0%B4%82-%E0%B4%85%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF%E0%B4%AE%E0%B4%B1%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%86%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%81-%E0%B4%85%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%80%E0%B5%BD-%E0%B4%A8%E0%B4%BF%E0%B4%B7%E0%B5%87%E0%B4%A7%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%86%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D-%E0%B4%AA%E0%B4%BF%E0%B4%A8%E0%B5%8D%E0%B4%A4%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%86%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%81",
-   "published": "2026-12-09T09:28:40Z",
-   "verification": "FREE-MODEL DRAFT (gemini/gemini-3-flash-preview) - not checked by Claude yet; validator problems: not grounded: place word 'മലപ്പുറം' is not in the article; stray Malayalam sign 'ാ' after '-' in «തിൽ 4-ാം സ»",
-   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 2 validator problem(s)",
+   "reel_script": "മലപ്പുറത്തും പാലക്കാട്ടും ഐഎൻഎല്ലിൽ കൂട്ടരാജി. ഫണ്ട് വിവാദത്തിന് പിന്നാലെയാണ് പാർട്ടിയിൽ വലിയ പൊട്ടിത്തെറി ഉണ്ടായിരിക്കുന്നത്. മലപ്പുറത്ത് സംസ്ഥാന സെക്രട്ടറി ഒ ഒ ശംസുവും നൂറോളം പ്രവർത്തകരും പാർട്ടി വിട്ട് മുസ്ലിം ലീഗിൽ ചേർന്നു. പാലക്കാട് ജില്ലാ ജനറൽ സെക്രട്ടറിയും ട്രഷററും ഉൾപ്പെടെ 7 പേരാണ് രാജിവെച്ചത്. സംസ്ഥാന നേതൃത്വത്തിനെതിരെ ഗുരുതരമായ സാമ്പത്തിക ആരോപണങ്ങളാണ് ഇവർ ഉന്നയിക്കുന്നത്. തിരഞ്ഞെടുപ്പിന് പിന്നാലെ പാർട്ടിയിൽ വലിയ ഭിന്നതയാണ് നിലനിൽക്കുന്നത്. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
+   "caption": "🚨 ഐഎൻഎല്ലിൽ കൂട്ടരാജി; മലപ്പുറത്തും പാലക്കാട്ടും പാർട്ടിയിൽ പൊട്ടിത്തെറി\n\n📰 പൂർണ വിവരം:\nഫണ്ട് വിവാദത്തിന് പിന്നാലെ ഐഎൻഎൽ പാർട്ടിയിൽ കൂട്ടരാജി. മലപ്പുറം, പാലക്കാട് ജില്ലാ കമ്മിറ്റികളിലാണ് വലിയ പൊട്ടിത്തെറി ഉണ്ടായിരിക്കുന്നത്. മലപ്പുറത്ത് നിന്നുള്ള സംസ്ഥാന സെക്രട്ടറി ഒ.ഒ. ശംസുവും നൂറോളം പ്രവർത്തകരും പാർട്ടി വിട്ട് മുസ്ലിം ലീഗിൽ ചേർന്നു. പാലക്കാട് ജില്ലാ ജനറൽ സെക്രട്ടറിയും ട്രഷററും ഉൾപ്പെടെ 7 പേർ കഴിഞ്ഞ മാസം 20ന് രാജിക്കത്ത് നൽകി. തിരുവനന്തപുരം ജില്ലാ ജനറൽ സെക്രട്ടറി സലീം നെടുമങ്ങാട് ഉൾപ്പെടെ 60 പേരും പാർട്ടി വിട്ടു. മുൻ തുറമുഖ മന്ത്രി അദാനി ഗ്രൂപ്പിൽ നിന്ന് 10 കോടി രൂപ കൈപ്പറ്റിയെന്നും താനൂർ ബോട്ടപകടത്തിൽ അൺഫിറ്റായ ബോട്ടിന് ലൈസൻസ് നൽകാൻ ഇടപെട്ടെന്നും ഒരു വിഭാഗം ആരോപിക്കുന്നു. തിരഞ്ഞെടുപ്പിൽ എംഎൽഎ സ്ഥാനം നഷ്ടപ്പെട്ടതിന് പിന്നാലെ പാർട്ടിയിൽ വിഭാഗീയത ശക്തമായിരുന്നു.\n📍 സ്ഥലം: മലപ്പുറം, പാലക്കാട് ജില്ലകൾ\n🗓️ തീയതി: 2026 ഡിസംബർ 9\n👮 നടപടി: നേതാക്കളുടെ കൂട്ടരാജി\n\nINL party mass resignation Malappuram Palakkad | Malappuram news\n📍 മലപ്പുറം | 10 ഡിസംബർ 2026\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #INL #Politics #MalappuramNews",
+   "prompts": "A wide shot of a political party office building in Malappuram with green flags fluttering, a few people standing outside talking in groups, overcast sky. Same serious political atmosphere and natural daylight across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a printed resignation letter lying on a wooden table next to a pair of spectacles and a mobile phone, soft indoor lighting. Same serious political atmosphere and natural daylight across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA group of local political workers in white shirts standing together in a village square in Malappuram, looking concerned, coconut trees in the background. Same serious political atmosphere and natural daylight across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA view of the Malappuram Civil Station area with light traffic, representing the district administration and political hub, daytime. Same serious political atmosphere and natural daylight across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA symbolic shot of a closed wooden door of a committee room with a nameplate, representing the internal party crisis. Same serious political atmosphere and natural daylight across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.mangalam.com/news/detail/886324-latest-news-explosion-in-inl-mass-resignations-in-palakkad-malappuram-kozhikode-district-committee.html",
+   "published": "2026-12-09T15:38:00+05:30",
+   "verification": "FREE-MODEL DRAFT (gemini/gemini-3-flash-preview) - not checked by Claude yet; validator problems: reel_script has 54 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block); numbers not found in the article: 7; caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 100 ('തിരുവനന്തപുരം ജില്ലാ ജനറൽ സെക്രട്ടറി സലീം നെടുമങ്ങാട് ഉൾപ്പട'); 19 ('മാനസിക വൈകല്യമുളള പെൺകുട്ടിയെ പീഡിപ്പിച്ച കേസിൽ പ്രതിക്ക് 19'); 1 ('മാനസിക വൈകല്യമുളള പെൺകുട്ടിയെ പീഡിപ്പിച്ച കേസിൽ പ്രതിക്ക് 19'); 40 ('മാനസിക വൈകല്യമുളള പെൺകുട്ടിയെ പീഡിപ്പിച്ച കേസിൽ പ്രതിക്ക് 19')",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 3 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 2.0,
-   "auto_images": true
+   "images": [
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796895395/news360/itfbetjiz2izu5lillpt.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796895442/news360/bpe59ltt8mlkbaajjpm3.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796895490/news360/tznn5mfydagepb9q7wfq.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796895585/news360/zd5xf8ru1df8isnphgzi.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1796895537/news360/e18fv6okjzvlr3wdj7hr.jpg"
+   ]
   }
  ]
 }
