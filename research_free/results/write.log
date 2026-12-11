@@ -21,11 +21,8 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
   "error": {
     "code": 404,
@@ -52,24 +49,16 @@ fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
 free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChvF2xnVpLmyx2JCGseZX"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChvJ8tw6k1ukMQMajuzjx"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 5 news waiting in the queue (written in priority order)
-candidate filter: collected=5
-to write: 1 Manjeri + 0 Kondotty + 4 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 4 Malappuram; time left 29 min
-try (N) manual=False: ചീരാൻ കടപ്പുറത്ത് തീപിടിത്തം; ബസ് കത്തിനശിച്ചു  | Deepika | 
+write round: 1 news waiting in the queue (written in priority order)
+candidate filter: collected=1
+to write: 1 Manjeri + 0 Kondotty + 0 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 0 Malappuram; time left 29 min
 try (R) manual=False: എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂടി; രണ്ട് പ
-try (N) manual=False: പുൽകാടിന് തീപിടിച്ച് നിർത്തിയിട്ട ബസ് കത്തിനശിച്ചു
-skip (N) similar to a filed story: പുൽകാടിന് തീപിടിച്ച് നിർത്തിയിട്ട ബസ് കത്തിനശിച്ചു
-try (N) manual=False: ഫണ്ട് വിവാദത്തിന് പിന്നാലെ , ഐഎൻഎൽ പൊട്ടിത്തെറിയിലേക്ക്? ;  
-skip (N) similar to a filed story: ചീരാൻ കടപ്പുറത്ത് തീപിടിത്തം; ബസ് കത്തിനശിച്ചു  | 
-try (N) manual=False: ഭക്ഷ്യ കമ്മിഷൻ ജില്ലയിൽ പരിശോധന നടത്തി
-skip (N) similar to a filed story: ഭക്ഷ്യ കമ്മിഷൻ ജില്ലയിൽ പരിശോധന നടത്തി
-skip (N) similar to a filed story: ഫണ്ട് വിവാദത്തിന് പിന്നാലെ , ഐഎൻഎൽ പൊട്ടിത്തെറിയില
 NOT filed (R) എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂട: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 4, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 0, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 28 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
 queue: 1 news waiting to be written
