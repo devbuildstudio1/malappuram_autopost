@@ -1,18 +1,19 @@
 writing [N]: പൊന്നാനി കുറ്റിപ്പുറം റോഡുകളെ ബന്ധിപ്പിക്കുന്ന റിങ്ങ് റോഡ് ന
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: ഹൃദയാഘാതം; മലപ്പുറം തിരൂരങ്ങാടി സ്വദേശി സൊഹാറിൽ നിര്യാതനായി
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-writing [R]: എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂടി; രണ്ട് പ
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
@@ -23,11 +24,31 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+writing [R]: എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂടി; രണ്ട് പ
+free models unavailable: free models not efficient (4 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuo2QmdtRTJJGjiGqEj7"}
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+writing [N]: ഷൊർണൂർ– നിലമ്പൂർ പാതയിൽ പ്ലാറ്റ്ഫോമുകളുടെ നീളംകൂട്ടുന്നു; കൂ
+free models unavailable: free models not efficient (5 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuo2SmCTaLTViE2Cx93i"}
+writing [N]: ഉദിനിക്കര ഉന്നതി: പട്ടയത്തിനർഹതയില്ലെങ്കിൽ അപേക്ഷ തള്ളണം ഉന്
+free models unavailable: free models not efficient (5 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuo2TYKSUUtvrttABW3i"}
+writing [N]: എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി എം.എം.ഇ.ട
+free models unavailable: free models not efficient (5 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuo2UFjVqJsvAWw6oUYV"}
+ok gemini/gemini-3-flash-preview (10s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (5s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -48,91 +69,93 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+ok groq/openai/gpt-oss-120b (3s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (22s)
+attempt 1 gemini/gemini-3.6-flash: 3 problems
+  slide 3 must have 2-3 lines
+  reel_script has 42 words; need 45-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  not grounded: location 'ഒമാൻ' is not in the article
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-writing [N]: ഹൃദയാഘാതം; മലപ്പുറം തിരൂരങ്ങാടി സ്വദേശി സൊഹാറിൽ നിര്യാതനായി
-free models unavailable: free models not efficient (11 failures in a row): using Claude
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChunxyjuUkz7ovoBgDZcu"}
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-writing [N]: ഷൊർണൂർ– നിലമ്പൂർ പാതയിൽ പ്ലാറ്റ്ഫോമുകളുടെ നീളംകൂട്ടുന്നു; കൂ
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuny2iWE26P3jyT1goRF"}
-writing [N]: ഉദിനിക്കര ഉന്നതി: പട്ടയത്തിനർഹതയില്ലെങ്കിൽ അപേക്ഷ തള്ളണം ഉന്
-free models unavailable: free models not efficient (14 failures in a row): using Claude
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuny3uSViiHYeaSH9Qnv"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuny3uvumQJEhrLtrH4E"}
-writing [N]: എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി എം.എം.ഇ.ട
-free models unavailable: free models not efficient (15 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuny53egHsWaZKJTvkwH"}
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (19 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chunyvduz5NCS8aitfyyL"}
+free models unavailable: free models not efficient (6 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuo49o36LWPCqVCKj9So"}
+proofread skipped: free models not efficient (6 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+ok groq/openai/gpt-oss-120b (3s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per IP. Retry after 45s, or get unlimited images with a Pollinations API key at https
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images NOT made for 'Tirurangadi native passes away following': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261211-1613","first":"MP-787"}
+posting job started at once
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261211-1613","first":"MP-788"}
+write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 32 news waiting in the queue (written in priority order)
-candidate filter: collected=19, not written=5, not written=2, not written=2, not written=1, not written=1, not written=1, already filed=1
-to write: 1 Manjeri + 0 Kondotty + 18 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 18 Malappuram; time left 29 min
-try (N) manual=False: ആഭരണപ്രേമികൾക്ക് വൻ ആശ്വാസം: സംസ്ഥാനത്ത് സ്വർണവില കൂപ്പുകുത്
+write round: 11 news waiting in the queue (written in priority order)
+candidate filter: collected=11
+to write: 1 Manjeri + 0 Kondotty + 10 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 10 Malappuram; time left 29 min
 try (N) manual=False: പൊന്നാനി കുറ്റിപ്പുറം റോഡുകളെ ബന്ധിപ്പിക്കുന്ന റിങ്ങ് റോഡ് ന
 try (N) manual=False: സ്വർണവില വീണ്ടും കുത്തനെ ഇടിഞ്ഞു;  കുറഞ്ഞത് മൂവായിരത്തോളം രൂ
-skip (N) could not open: സ്വർണവില വീണ്ടും കുത്തനെ ഇടിഞ്ഞു;  കുറഞ്ഞത് മൂവായി [https://www.keralakaumudi.com/news-360/business/kerala-gold-] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news-360/busi
 try (N) manual=False: സ്വർണ വില ഇടിയുന്നു, പണയ സ്വർണം നഷ്ടമായേക്കും, കടുത്ത നടപടിക
 skip (N) could not open: സ്വർണ വില ഇടിയുന്നു, പണയ സ്വർണം നഷ്ടമായേക്കും, കടു [https://www.keralakaumudi.com/news/news.php?id=1835360&u=zoo] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news/news.php
-try (N) manual=False: രാവിലെ കുത്തനെ ഇടിഞ്ഞു, ഉച്ചയ്ക്ക് തിരിച്ചുകയറി; സ്വർണവിലയിൽ
-skip (N) today's price is already filed: രാവിലെ കുത്തനെ ഇടിഞ്ഞു, ഉച്ചയ്ക്ക് തിരിച്ചുകയറി; സ
-try (N) manual=False: ഫെഡ് ഇഫക്ട്, ഡോളർ ഇംപാക്ട്; സ്വർണവിലയിൽ വൻ ഇടിവ്
-skip (N) similar to a filed story: ആഭരണപ്രേമികൾക്ക് വൻ ആശ്വാസം: സംസ്ഥാനത്ത് സ്വർണവില 
 try (R) manual=False: എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂടി; രണ്ട് പ
-skip (N) today's price is already filed: ഫെഡ് ഇഫക്ട്, ഡോളർ ഇംപാക്ട്; സ്വർണവിലയിൽ വൻ ഇടിവ്
-try (N) manual=False: ഏഴുവയസ്സുകാരിയെ പീഡിപ്പിച്ച പിതാവിന് ട്രിപ്പിൾ ജീവപര്യന്തം; 
-skip (N) similar to a filed story: ഏഴുവയസ്സുകാരിയെ പീഡിപ്പിച്ച പിതാവിന് ട്രിപ്പിൾ ജീവ
-try (N) manual=False: എന്നാലും പൊന്നിന് ഇതെന്ത് പറ്റി? ഡിസംബർ 11 ലെ സ്വർണവില അറിഞ്
-skip (N) today's price is already filed: എന്നാലും പൊന്നിന് ഇതെന്ത് പറ്റി? ഡിസംബർ 11 ലെ സ്വർ
-try (N) manual=False: ദുബായിൽ സ്വർണവിലയിൽ വൻ ഇടിവ്; ഇന്ത്യയെക്കാൾ ലാഭത്തിൽ സ്വർണം 
-skip (N) today's price is already filed: ദുബായിൽ സ്വർണവിലയിൽ വൻ ഇടിവ്; ഇന്ത്യയെക്കാൾ ലാഭത്ത
-try (N) manual=False: സ്വർണവില ഉച്ചയ്ക്കു തിരിച്ചുകയറി; ‘വിലക്കുറവ്’ മുതലെടുത്ത് വ
-skip (N) today's price is already filed: സ്വർണവില ഉച്ചയ്ക്കു തിരിച്ചുകയറി; ‘വിലക്കുറവ്’ മുത
+skip (N) could not open: സ്വർണവില വീണ്ടും കുത്തനെ ഇടിഞ്ഞു;  കുറഞ്ഞത് മൂവായി [https://www.keralakaumudi.com/news-360/business/kerala-gold-] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news-360/busi
 try (N) manual=False: വീണ്ടും ഒരു ലക്ഷം കടക്കുമോ? സ്വർണവിലയിൽ വർദ്ധനവ്, ഇന്നത്തെ ന
 skip (N) could not open: വീണ്ടും ഒരു ലക്ഷം കടക്കുമോ? സ്വർണവിലയിൽ വർദ്ധനവ്,  [https://www.keralakaumudi.com/news-360/business/kerala-gold-] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news-360/busi
 try (N) manual=False: ക്രിസ്മസ്, പുതുവർഷം;    വിമാന,ബസ്   ചാർജിൽ
 ഇരട്ടിക്കൊള്ള
 skip (N) could not open: ക്രിസ്മസ്, പുതുവർഷം;    വിമാന,ബസ്   ചാർജിൽ
 ഇരട്ടി [https://www.keralakaumudi.com/kerala/general/kerala-1835594] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/kerala/genera
-try (N) manual=False: യു.പി.ഐ. വഴി അയച്ച തുക നഷ്ടപ്പെട്ടു; ബാങ്ക് 75,000 രൂപയും പല
-skip (N) similar to a filed story: യു.പി.ഐ. വഴി അയച്ച തുക നഷ്ടപ്പെട്ടു; ബാങ്ക് 75,000
 try (N) manual=False: ഹൃദയാഘാതം; മലപ്പുറം തിരൂരങ്ങാടി സ്വദേശി സൊഹാറിൽ നിര്യാതനായി
-NOT filed (N) ഹൃദയാഘാതം; മലപ്പുറം തിരൂരങ്ങാടി സ്വദേശി സൊഹാറിൽ നി: all free models failed: no usable answer from the models
+NOT filed (R) എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂട: all free models failed: no usable answer from the models
 try (N) manual=False: ഷൊർണൂർ– നിലമ്പൂർ പാതയിൽ പ്ലാറ്റ്ഫോമുകളുടെ നീളംകൂട്ടുന്നു; കൂ
 NOT filed (N) ഷൊർണൂർ– നിലമ്പൂർ പാതയിൽ പ്ലാറ്റ്ഫോമുകളുടെ നീളംകൂട്: all free models failed: no usable answer from the models
 try (N) manual=False: ഉദിനിക്കര ഉന്നതി: പട്ടയത്തിനർഹതയില്ലെങ്കിൽ അപേക്ഷ തള്ളണം ഉന്
-NOT filed (R) എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂട: all free models failed: no usable answer from the models
-try (N) manual=False: എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി എം.എം.ഇ.ട
 NOT filed (N) ഉദിനിക്കര ഉന്നതി: പട്ടയത്തിനർഹതയില്ലെങ്കിൽ അപേക്ഷ : all free models failed: no usable answer from the models
+try (N) manual=False: എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി എം.എം.ഇ.ട
+NOT filed (N) എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി: all free models failed: no usable answer from the models
 try (N) manual=False: കോടമഞ്ഞില്ലാതെ ഡിസംബർ; 
 മഞ്ഞും കുളിരും എവിടെ ?
 skip (N) could not open: കോടമഞ്ഞില്ലാതെ ഡിസംബർ; 
 മഞ്ഞും കുളിരും എവിടെ ? [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
-NOT filed (N) എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി: all free models failed: no usable answer from the models
-NOT filed (N) പൊന്നാനി കുറ്റിപ്പുറം റോഡുകളെ ബന്ധിപ്പിക്കുന്ന റിങ: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 18, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
-carousel for 0 of 0 stories, the rest reel only
-filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 11 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":23} 
-stories: 0
+auto images failed for 'Tirurangadi native passes away following': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> images-needed email
+auto images: 0 of 1 stories ({'pollinations': 3})
+posting job started at once
+auto images: 0 of 1 stories ({'pollinations': 3})
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 10, 'K': 0}, done={'R': 0, 'N': 2, 'K': 0}, time left 25 min
+carousel for 0 of 2 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 2 Malappuram (targets 200 + 200 + 200)
+queue: 9 news waiting to be written
+write_stories.yml started
+All News sheet: {"ok":true,"added":0,"updated":11} 
+stories: 2
