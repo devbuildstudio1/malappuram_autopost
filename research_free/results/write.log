@@ -1,9 +1,12 @@
 writing [N]: എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി എം.എം.ഇ.ട
-writing [N]: ഉദിനിക്കര ഉന്നതി: പട്ടയത്തിനർഹതയില്ലെങ്കിൽ അപേക്ഷ തള്ളണം ഉന്
+writing [N]: ക്രിസ്മസ്, പുതുവർഷം;    വിമാന,ബസ്   ചാർജിൽ
+ഇരട്ടിക്കൊള്ള
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+writing [R]: എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂടി; രണ്ട് പ
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
@@ -19,11 +22,17 @@ fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -44,19 +53,36 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [R]: എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂടി; രണ്ട് പfail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-
-free models unavailable: free models not efficient (9 failures in a row): using Claude
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
   "error": {
     "code": 404,
     "message": "This model models/gemini-2.5-flash is no lo
 not available on this plan: gemini/gemini-2.5-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChuoekMcRWcBfNf9zfhX8"}
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
 fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
   "error": {
     "code": 429,
@@ -67,6 +93,12 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
@@ -77,86 +109,59 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (18 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChuoeppWHuR1GCSezxATr"}
-ok gemini/gemini-3-flash-preview (24s)
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (5s)
-factcheck by groq/openai/gpt-oss-120b: 5 problems
-  Headline claims officials do not reject applications, but article says they reject them
-  Slide 1 line says applications are not rejected, contradicting the article
-  Slide 3 line says appeal is blocked because applications are not rejected, opposite of the article’s description
-  Caption first line repeats the claim that applications are not rejected, which is false according to the article
-  Caption states families cannot appeal because applications are neither granted nor rejected, misrepresenting the article’s explanation of the appeal process
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  fact-check: Headline claims officials do not reject applications, but article says they reject them
-  fact-check: Slide 1 line says applications are not rejected, contradicting the article
-  fact-check: Slide 3 line says appeal is blocked because applications are not rejected, opposite of the article’s description
-  fact-check: Caption first line repeats the claim that applications are not rejected, which is false according to the article
-  fact-check: Caption states families cannot appeal because applications are neither granted nor rejected, misrepresenting the article’s explanation of the appeal process
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chup2fXWeSxGenNkEzgYM"}
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+writing [N]: കോടമഞ്ഞില്ലാതെ ഡിസംബർ; 
+മഞ്ഞും കുളിരും എവിടെ ?
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chup2hdmjWZ9HJ38SV2cV"}
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chuogz9PTpPAYg64oaooU"}
-proofread skipped: free models not efficient (3 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-imagegen: pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per IP. Retry after 30s, or get unlimited images with a Pollinations API key at https
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-images NOT made for 'Officials delay land title applications ': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261211-1621","first":"MP-790"}
-posting job started at once
-write_stories.yml started
+free models unavailable: free models not efficient (27 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chup2jJyTiBeMPfyDPaTM"}
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+switching away from gemini/gemini-3-flash-preview for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (32 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chup4AgUZVnMVh4Fq4fE1"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 8 news waiting in the queue (written in priority order)
-candidate filter: collected=8
-to write: 1 Manjeri + 0 Kondotty + 7 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 7 Malappuram; time left 29 min
+write round: 7 news waiting in the queue (written in priority order)
+candidate filter: collected=7
+to write: 1 Manjeri + 0 Kondotty + 6 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 6 Malappuram; time left 29 min
 try (N) manual=False: സ്വർണവില വീണ്ടും കുത്തനെ ഇടിഞ്ഞു;  കുറഞ്ഞത് മൂവായിരത്തോളം രൂ
 try (N) manual=False: സ്വർണ വില ഇടിയുന്നു, പണയ സ്വർണം നഷ്ടമായേക്കും, കടുത്ത നടപടിക
 try (R) manual=False: എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂടി; രണ്ട് പ
-skip (N) could not open: സ്വർണ വില ഇടിയുന്നു, പണയ സ്വർണം നഷ്ടമായേക്കും, കടു [https://www.keralakaumudi.com/news/news.php?id=1835360&u=zoo] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news/news.php
+skip (N) today's price is already filed: സ്വർണവില വീണ്ടും കുത്തനെ ഇടിഞ്ഞു;  കുറഞ്ഞത് മൂവായി
 try (N) manual=False: വീണ്ടും ഒരു ലക്ഷം കടക്കുമോ? സ്വർണവിലയിൽ വർദ്ധനവ്, ഇന്നത്തെ ന
-skip (N) could not open: സ്വർണവില വീണ്ടും കുത്തനെ ഇടിഞ്ഞു;  കുറഞ്ഞത് മൂവായി [https://www.keralakaumudi.com/news-360/business/kerala-gold-] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news-360/busi
+skip (N) today's price is already filed: സ്വർണ വില ഇടിയുന്നു, പണയ സ്വർണം നഷ്ടമായേക്കും, കടു
 try (N) manual=False: ക്രിസ്മസ്, പുതുവർഷം;    വിമാന,ബസ്   ചാർജിൽ
 ഇരട്ടിക്കൊള്ള
-skip (N) could not open: ക്രിസ്മസ്, പുതുവർഷം;    വിമാന,ബസ്   ചാർജിൽ
-ഇരട്ടി [https://www.keralakaumudi.com/kerala/general/kerala-1835594] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/kerala/genera
-try (N) manual=False: ഉദിനിക്കര ഉന്നതി: പട്ടയത്തിനർഹതയില്ലെങ്കിൽ അപേക്ഷ തള്ളണം ഉന്
-skip (N) could not open: വീണ്ടും ഒരു ലക്ഷം കടക്കുമോ? സ്വർണവിലയിൽ വർദ്ധനവ്,  [https://www.keralakaumudi.com/news-360/business/kerala-gold-] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news-360/busi
+skip (N) today's price is already filed: വീണ്ടും ഒരു ലക്ഷം കടക്കുമോ? സ്വർണവിലയിൽ വർദ്ധനവ്, 
 try (N) manual=False: എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി എം.എം.ഇ.ട
-NOT filed (R) എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂട: all free models failed: no usable answer from the models
+NOT filed (N) എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി: all free models failed: no usable answer from the models
 try (N) manual=False: കോടമഞ്ഞില്ലാതെ ഡിസംബർ; 
 മഞ്ഞും കുളിരും എവിടെ ?
-skip (N) could not open: കോടമഞ്ഞില്ലാതെ ഡിസംബർ; 
-മഞ്ഞും കുളിരും എവിടെ ? [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
-NOT filed (N) എം.എം.ഇ.ടി. സ്കൂളിൽ കതിര് കാർഷിക ക്ലബ്ബ് | മേൽമുറി: all free models failed: no usable answer from the models
-auto images failed for 'Officials delay land title applications ': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> images-needed email
-auto images: 0 of 1 stories ({'pollinations': 4})
-posting job started at once
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 7, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 25 min
-carousel for 0 of 1 stories, the rest reel only
-filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
-queue: 7 news waiting to be written
-write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":8} 
-stories: 1
+NOT filed (N) കോടമഞ്ഞില്ലാതെ ഡിസംബർ; 
+മഞ്ഞും കുളിരും എവിടെ ?: all free models failed: no usable answer from the models
+NOT filed (N) ക്രിസ്മസ്, പുതുവർഷം;    വിമാന,ബസ്   ചാർജിൽ
+ഇരട്ടി: all free models failed: no usable answer from the models
+NOT filed (R) എടവണ്ണപ്പാറയിൽ ഏഴ് ലക്ഷം രൂപയുടെ കുഴൽപ്പണം പിടികൂട: all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 6, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+carousel for 0 of 0 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
+queue: 4 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":4} 
+stories: 0
