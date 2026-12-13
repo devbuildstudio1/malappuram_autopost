@@ -1,9 +1,17 @@
 writing [N]: കാറുകാരുമായി റോഡിലെ തർക്കം; പോലീസ് സ്റ്റേഷനിലേക്ക് ബസുമായെത്
 writing [N]: ജീർണിച്ച ചീനിമരം മുറിച്ചുമാറ്റും | പൊന്നാനിയിൽ അപകടഭീഷണി ഉയർ
+writing [N]: ശബരിമല ദർശനത്തിന് വ്യാജ കൂപ്പൺ, പരപ്പനങ്ങാടിയിലെ കേന്ദ്രത്തി
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
@@ -24,6 +32,11 @@ fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -34,8 +47,16 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-writing [N]: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വർധന; പവന് 120 രൂപ കൂടി
-free models unavailable: free models not efficient (6 failures in a row): using Claude
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -51,7 +72,6 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbgD3sDTgYaZpQ9mSs"}
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -62,6 +82,11 @@ fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
     "code": 404,
     "message": "This model models/gemini-2.5-flash is no lo
 not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
   "error": {
     "code": 404,
@@ -82,93 +107,177 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-writing [R]: രാജീവ് യൂത്ത് ഫൗണ്ടേഷൻ കരുതൽ പദ്ധതി ലോഗോ പ്രകാശനം | രാജീവ് യ
-free models unavailable: free models not efficient (19 failures in a row): using Claude
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbkcDdociipa6vqX8e"}
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-writing [N]: കെ.കെ. അബ്ദുൽ അസീസ് വിദ്യാഭ്യാസ സ്ഥിരം സമിതി അധ്യക്ഷരുടെ ജില
-free models unavailable: free models not efficient (21 failures in a row): using Claude
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (21s)
+attempt 1 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 1 problems
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=90)
+poor answer - skipped for 30 min: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=90)
+poor answer - skipped for 30 min: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=90)
+poor answer - skipped for 30 min: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbmkBVLEQM4HP93Zzj"}
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (29s)
+attempt 1 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 2 problems
+  reel_script has 44 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 19 ('നവംബർ 19-ന് മറ്റൊരു ഭക്തൻ ദർശനം നടത്തിയ കൂപ്പണാണ് 17-ലെ കൂപ്'); 17 ('നവംബർ 19-ന് മറ്റൊരു ഭക്തൻ ദർശനം നടത്തിയ കൂപ്പണാണ് 17-ലെ കൂപ്')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (32s)
+attempt 1 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 2 problems
+  reel_script has 32 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  source/outlet name or link appears: mangalam
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (33s)
+attempt 2 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 2 problems
+  reel_script has 48 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  numbers not found in the article: 30
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (36s)
+attempt 2 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 1 problems
+  source/outlet name or link appears: മാതൃഭൂമി, mangalam
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (41s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (28s)
+attempt 3 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 3 problems
+  reel_script has 45 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  numbers not found in the article: 30
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): ചെമ്മാട് ('മഞ്ചേരിയിൽനിന്ന് പരപ്പനങ്ങാടിയിലേക്ക് യാത്രക്കാരുമായി പോകുകയ')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (32s)
+attempt 3 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 3 problems
+  reel_script has 31 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  source/outlet name or link appears: mangalam
+  numbers not found in the article: 66
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (23s)
+attempt 4 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 2 problems
+  reel_script has 49 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  known issue repeated_words: the same sentence is read twice - rewrite so it does not happen again
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (32s)
+attempt 4 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 2 problems
+  reel_script has 37 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  source/outlet name or link appears: mangalam
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (28s)
+attempt 5 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 3 problems
+  reel_script has 48 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  numbers not found in the article: 30
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): ചെമ്മാട് ('മഞ്ചേരിയിൽനിന്ന് പരപ്പനങ്ങാടിയിലേക്ക് യാത്രക്കാരുമായി പോകുകയ')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: Unterminated string starting at: line 1 column 9755 (char 9754)
+poor answer - skipped for 30 min: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (2s)
+factcheck by groq/qwen/qwen3.8-27b: 3 problems
+  reel_script is missing the name of the establishment ('Sairic IT Solutions') and the person running it (P. Saikishore), which are key facts in the article.
+  reel_script is missing the specific detail that the vigilance department set a trap using a devotee to verify the complaint (a significant part of the investigation narrative).
+  reel_script is missing the detail that the Special Commissioner R. Jayakrishnan reported to the High Court specifically requesting a detailed investigation by Cyber Police (the draft mentions the report but omits the specific request/role context clearly linked to the court action in the article's flow, though the sentence is present, the omission of the 'trap' and 'owner' are the main issues. Actually, looking closer at the prompt: 'an important fact... that is missing'. The owner's name is a very important fact. The trap mechanism is also important. The draft says 'Devaswom Vigilance caught it' but doesn't mention who was caught or the specific business name in the script, only in the caption. The prompt says 'reel_script that leaves out minor details that are in the caption' is NOT a problem. However, the name of the person/establishment is usually considered a primary fact in such news. Let's look at the 'two different facts mixed' or 'invented detail'. The draft is mostly accurate. Let's re-evaluate the 'missing important fact'. The article highlights 'P. Saikishore' as the operator. The draft script does not mention him. Is this 'minor'? In a local news reel, the name of the accused/operator is often crucial. Also, the 'trap' detail explains *how* they caught it, which is a key part of the story. I will flag the missing operator name as an important fact.
+attempt 2 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 3 problems
+  fact-check: reel_script is missing the name of the establishment ('Sairic IT Solutions') and the person running it (P. Saikishore), which are key facts in the article.
+  fact-check: reel_script is missing the specific detail that the vigilance department set a trap using a devotee to verify the complaint (a significant part of the investigation narrative).
+  fact-check: reel_script is missing the detail that the Special Commissioner R. Jayakrishnan reported to the High Court specifically requesting a detailed investigation by Cyber Police (the draft mentions the report but omits the specific request/role context clearly linked to the court action in the article's flow, though the sentence is present, the omission of the 'trap' and 'owner' are the main issues. Actually, looking closer at the prompt: 'an important fact... that is missing'. The owner's name is a very important fact. The trap mechanism is also important. The draft says 'Devaswom Vigilance caught it' but doesn't mention who was caught or the specific business name in the script, only in the caption. The prompt says 'reel_script that leaves out minor details that are in the caption' is NOT a problem. However, the name of the person/establishment is usually considered a primary fact in such news. Let's look at the 'two different facts mixed' or 'invented detail'. The draft is mostly accurate. Let's re-evaluate the 'missing important fact'. The article highlights 'P. Saikishore' as the operator. The draft script does not mention him. Is this 'minor'? In a local news reel, the name of the accused/operator is often crucial. Also, the 'trap' detail explains *how* they caught it, which is a key part of the story. I will flag the missing operator name as an important fact.
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (24 failures in a row): using Claude
+free models unavailable: free models not efficient (4 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chxm4T1ugVRqbtiLAUrNg"}
+proofread skipped: free models not efficient (4 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (30s)
+attempt 6 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 2 problems
+  reel_script has 35 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  numbers not found in the article: 30
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhboAkr3fJ9JjrJRuAt"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhboDjMtpvhqbdE2BXS"}
-writing [N]: വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്ജ് | വട്ടത
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-writing [N]: പൂർത്തിയായിട്ട് പത്തുവർഷം; പ്രവർത്തനം തുടങ്ങാതെ പുറത്തൂർ വാത
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbpYMzfqEvL9HL14p8"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbpiXmgfMBKHAoVMaS"}
-writing [N]: പൊന്നാനി തീരം കടലെടുക്കുന്നു | പൊന്നാനിയിൽ മൂന്നര പതിറ്റാണ്ട
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-writing [N]: പ്രതിമ വയ്ക്കാൻ പറ്റില്ല പക്ഷെ ; മലപ്പുറത്ത് എഴുത്തച്ഛനെ മന്
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbqyRtfVZuwD1Hg6Kr"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbrAqNjhKYVpK8yqUw"}
-writing [N]: ആകാശത്തേക്ക് നോക്കൂ...ഉൽക്കാവർഷം കാണാം... | ജെമിനിഡ് ഉൽക്കാവ
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-writing [N]: കോടികളുടെ ആഡംബര വീട്: ശോഭ സുരേന്ദ്രന്റെ അനധികൃത സ്വത്ത് സമ്പ
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbsDMQxEebRLH8WE74"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbsUim7LytbFSx56ef"}
-writing [N]: വെറ്റിലപ്പാറയുടെ സ്വപ്നം പൂവണിഞ്ഞു;  വോളിബോൾ ആരവത്തിന് അരങ്ങ
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxhbutL8FGmJQnk8E4b5"}
-earlier stories still waiting for images: []
-instagram check: 100 recent posts read from all pages
-write round: 14 news waiting in the queue (written in priority order)
-candidate filter: collected=14
-to write: 1 Manjeri + 0 Kondotty + 13 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 13 Malappuram; time left 29 min
-try (N) manual=False: ജീർണിച്ച ചീനിമരം മുറിച്ചുമാറ്റും | പൊന്നാനിയിൽ അപകടഭീഷണി ഉയർ
-try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വർധന; പവന് 120 രൂപ കൂടി
-try (N) manual=False: കാറുകാരുമായി റോഡിലെ തർക്കം; പോലീസ് സ്റ്റേഷനിലേക്ക് ബസുമായെത്
-NOT filed (N) സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വർധന; പവന് 120 രൂപ കൂടി: all free models failed: no usable answer from the models
-try (N) manual=False: സ്വർണവില ഇന്ന് (12 ഡിസംബർ 2026): പവന് ₹680 കൂടി; ഒരു പവന് ₹9
-skip (N) similar to a filed story: സ്വർണവില ഇന്ന് (12 ഡിസംബർ 2026): പവന് ₹680 കൂടി; ഒ
-try (R) manual=False: രാജീവ് യൂത്ത് ഫൗണ്ടേഷൻ കരുതൽ പദ്ധതി ലോഗോ പ്രകാശനം | രാജീവ് യ
-NOT filed (R) രാജീവ് യൂത്ത് ഫൗണ്ടേഷൻ കരുതൽ പദ്ധതി ലോഗോ പ്രകാശനം : all free models failed: no usable answer from the models
-try (N) manual=False: കെ.കെ. അബ്ദുൽ അസീസ് വിദ്യാഭ്യാസ സ്ഥിരം സമിതി അധ്യക്ഷരുടെ ജില
-NOT filed (N) കെ.കെ. അബ്ദുൽ അസീസ് വിദ്യാഭ്യാസ സ്ഥിരം സമിതി അധ്യക: all free models failed: no usable answer from the models
-try (N) manual=False: കോടികളുടെ ആഡംബര വീട്: ശോഭ സുരേന്ദ്രന്റെ അനധികൃത സ്വത്ത് സമ്പ
-NOT filed (N) ജീർണിച്ച ചീനിമരം മുറിച്ചുമാറ്റും | പൊന്നാനിയിൽ അപക: all free models failed: no usable answer from the models
-try (N) manual=False: വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്ജ് | വട്ടത
-NOT filed (N) കാറുകാരുമായി റോഡിലെ തർക്കം; പോലീസ് സ്റ്റേഷനിലേക്ക്: all free models failed: no usable answer from the models
-try (N) manual=False: പൂർത്തിയായിട്ട് പത്തുവർഷം; പ്രവർത്തനം തുടങ്ങാതെ പുറത്തൂർ വാത
-NOT filed (N) വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്: all free models failed: no usable answer from the models
-try (N) manual=False: പ്രതിമ വയ്ക്കാൻ പറ്റില്ല പക്ഷെ ; മലപ്പുറത്ത് എഴുത്തച്ഛനെ മന്
-NOT filed (N) പൂർത്തിയായിട്ട് പത്തുവർഷം; പ്രവർത്തനം തുടങ്ങാതെ പു: all free models failed: no usable answer from the models
-try (N) manual=False: പൊന്നാനി തീരം കടലെടുക്കുന്നു | പൊന്നാനിയിൽ മൂന്നര പതിറ്റാണ്ട
-NOT filed (N) പൊന്നാനി തീരം കടലെടുക്കുന്നു | പൊന്നാനിയിൽ മൂന്നര : all free models failed: no usable answer from the models
-try (N) manual=False: ആകാശത്തേക്ക് നോക്കൂ...ഉൽക്കാവർഷം കാണാം... | ജെമിനിഡ് ഉൽക്കാവ
-NOT filed (N) പ്രതിമ വയ്ക്കാൻ പറ്റില്ല പക്ഷെ ; മലപ്പുറത്ത് എഴുത്: all free models failed: no usable answer from the models
-try (N) manual=False: ഭക്ഷ്യ കമ്മിഷൻ ജില്ലയിൽ പരിശോധന നടത്തി
-NOT filed (N) ആകാശത്തേക്ക് നോക്കൂ...ഉൽക്കാവർഷം കാണാം... | ജെമിനി: all free models failed: no usable answer from the models
-try (N) manual=False: വെറ്റിലപ്പാറയുടെ സ്വപ്നം പൂവണിഞ്ഞു;  വോളിബോൾ ആരവത്തിന് അരങ്ങ
-NOT filed (N) കോടികളുടെ ആഡംബര വീട്: ശോഭ സുരേന്ദ്രന്റെ അനധികൃത സ്: all free models failed: no usable answer from the models
-NOT filed (N) വെറ്റിലപ്പാറയുടെ സ്വപ്നം പൂവണിഞ്ഞു;  വോളിബോൾ ആരവത്: all free models failed: no usable answer from the models
-skip (N) similar to a filed story: ഭക്ഷ്യ കമ്മിഷൻ ജില്ലയിൽ പരിശോധന നടത്തി
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 13, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
-carousel for 0 of 0 stories, the rest reel only
-filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 12 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":12} 
-stories: 0
+free models unavailable: free models not efficient (3 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chxm5nw1J9rejMJ45Dkmj"}
+proofread skipped: free models not efficient (3 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+ok cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct (35s)
+attempt 5 cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: 2 problems
+  reel_script has 52 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+  source/outlet name or link appears: mangalam
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (3 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chxm61CCQzpsvBbHM4SzN"}
+proofread skipped: free models not efficient (3 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 4 for '44 fake virtual queue coupons seized in '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0545","first":"MP-816"}
+posting job started at once
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 4 for 'Old tree posing danger to travelers cut '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0546","first":"MP-817"}
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+Traceback (most recent call last):
+  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 1209, in <module>
+    main()
+  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 1128, in main
+    if send_batch([story], log):
+       ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 685, in send_batch
+    assign_carousel(group)
+  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 526, in assign_carousel
+    x["slides_spec"]["carousel"] = (i < top or str(x.get("importance", "")).strip() == "High") and os.environ.get("CAROUSEL_ON", "0") == "1"      # reels only for now
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: 'str' object does not support item assignment
+exit 1
