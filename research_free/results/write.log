@@ -1,4 +1,4 @@
-writing [N]: സൈഡ് നൽകാത്തതിനെച്ചൊല്ലി തർക്കം; ആളുകളുടെ ദേഹത്ത് ബസ് കയറ്റ
+writing [N]: സ്വർണവിലയിൽ വീണ്ടും വൻ കുതിപ്പ്; പവന് 1.10 ലക്ഷം രൂപയിലേക്ക്
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
@@ -11,11 +11,19 @@ fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+writing [N]: സൈഡ് നൽകാത്തതിനെച്ചൊല്ലി തർക്കം; ആളുകളുടെ ദേഹത്ത് ബസ് കയറ്റ
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -26,54 +34,83 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
   "error": {
     "code": 404,
     "message": "This model models/gemini-2.5-flash is no lo
 not available on this plan: gemini/gemini-2.5-flash
-writing [N]: സ്വർണവിലയിൽ വീണ്ടും വൻ കുതിപ്പ്; പവന് 1.10 ലക്ഷം രൂപയിലേക്ക്
-free models unavailable: free models not efficient (6 failures in a row): using Claude
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
 fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.2-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyJgV9WiPSU6AeVGmDmn"}
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-writing [N]: തിരൂരങ്ങാടിയിൽ ബസ് ഡ്രൈവറുടെ ക്രൂരത; തടഞ്ഞവരുടെ ദേഹത്തേക്ക് 
-free models unavailable: free models not efficient (10 failures in a row): using Claude
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyJgWZMEraTduRf4Ke8B"}
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-writing [N]: കാറുകാരുമായി റോഡിലെ തർക്കം; പോലീസ് സ്റ്റേഷനിലേക്ക് ബസുമായെത്
-free models unavailable: free models not efficient (12 failures in a row): using Claude
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyJgXdqPqUhWgKRfbCxV"}
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyK2aDQpgGKoqPbw1MqK"}
+writing [N]: തിരൂരങ്ങാടിയിൽ ബസ് ഡ്രൈവറുടെ ക്രൂരത; തടഞ്ഞവരുടെ ദേഹത്തേക്ക് 
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyK2bPrhPErrw1284T9j"}
+writing [N]: കാറുകാരുമായി റോഡിലെ തർക്കം; പോലീസ് സ്റ്റേഷനിലേക്ക് ബസുമായെത്
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyK2cTc6HyDAWmRWyUnm"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyJgYujM81vBxVJYoszr"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyK2h2whQYZa8ag4hhP6"}
 writing [N]: ശബരിമല വെർച്വൽ ക്യൂ ടിക്കറ്റിനും വ്യാജൻ, മലപ്പുറം പരപ്പനങ്ങാ
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyJgZrXg3WEAoRNH2vUj"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyK2i7vAuCP6NbHNB6yP"}
 writing [N]: അധിനിവേശത്തിനെതിരെ ഒന്നിച്ച് നിന്ന് പോരാടിയതാണ് പൊന്നാനിയുടെ
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyJgeSs1gUNpGzWkKer6"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyK2jCfCSX19yFDVAKCm"}
 writing [N]: വാരാന്ത്യത്തിൽ മാറ്റമില്ലാതെ സംസ്ഥാനത്തെ സ്വർണ്ണവില: വരും ദി
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyJgvhuvBUn4buYs3HYt"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChyK4CyXkCFw2Kv4fYyys"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 11 news waiting in the queue (written in priority order)
-candidate filter: collected=10, checked earlier=1
+write round: 10 news waiting in the queue (written in priority order)
+candidate filter: collected=10
 to write: 0 Manjeri + 0 Kondotty + 10 other district candidates (max 200 + 200 + 200 stories)
 candidates waiting: 0 Manjeri, 0 Kondotty, 10 Malappuram; time left 29 min
 try (N) manual=False: ബൈക്കിൽ കറങ്ങി  എംഡിഎംഎ വില്പന;  യുവാവ് പിടിയിൽ | Deepika | 
@@ -81,7 +118,7 @@ try (N) manual=False: സൈഡ് നൽകാത്തതിനെച്ചെ
 try (N) manual=False: സ്വർണവിലയിൽ വീണ്ടും വൻ കുതിപ്പ്; പവന് 1.10 ലക്ഷം രൂപയിലേക്ക്
 skip (N) could not open: ബൈക്കിൽ കറങ്ങി  എംഡിഎംഎ വില്പന;  യുവാവ് പിടിയിൽ |  [https://www.deepika.com/district-news/malappuram/youth-arres] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
 try (N) manual=False: സന്ദീപ് വാര്യർ എംഎൽഎയ്ക്ക് ഓൺലൈൻ ലോൺ ആപ്പിൽനിന്ന് ഭീഷണി; പോക
-NOT filed (N) സ്വർണവിലയിൽ വീണ്ടും വൻ കുതിപ്പ്; പവന് 1.10 ലക്ഷം ര: all free models failed: no usable answer from the models
+NOT filed (N) സൈഡ് നൽകാത്തതിനെച്ചൊല്ലി തർക്കം; ആളുകളുടെ ദേഹത്ത്: all free models failed: no usable answer from the models
 try (N) manual=False: തിരൂരങ്ങാടിയിൽ ബസ് ഡ്രൈവറുടെ ക്രൂരത; തടഞ്ഞവരുടെ ദേഹത്തേക്ക് 
 NOT filed (N) തിരൂരങ്ങാടിയിൽ ബസ് ഡ്രൈവറുടെ ക്രൂരത; തടഞ്ഞവരുടെ ദേ: all free models failed: no usable answer from the models
 try (N) manual=False: കാറുകാരുമായി റോഡിലെ തർക്കം; പോലീസ് സ്റ്റേഷനിലേക്ക് ബസുമായെത്
@@ -89,7 +126,7 @@ NOT filed (N) കാറുകാരുമായി റോഡിലെ തർക�
 try (N) manual=False: ഖാദറലി സെവൻസ് ഫുട്ബോൾ;  ഫിക്സ്ചർ മന്ത്രി  എ.പി. അനിൽകുമാർ പു
 skip (N) could not open: ഖാദറലി സെവൻസ് ഫുട്ബോൾ;  ഫിക്സ്ചർ മന്ത്രി  എ.പി. അന [https://www.deepika.com/district-news/malappuram/qadarali-se] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
 try (N) manual=False: വാരാന്ത്യത്തിൽ മാറ്റമില്ലാതെ സംസ്ഥാനത്തെ സ്വർണ്ണവില: വരും ദി
-NOT filed (N) സൈഡ് നൽകാത്തതിനെച്ചൊല്ലി തർക്കം; ആളുകളുടെ ദേഹത്ത്: all free models failed: no usable answer from the models
+NOT filed (N) സ്വർണവിലയിൽ വീണ്ടും വൻ കുതിപ്പ്; പവന് 1.10 ലക്ഷം ര: all free models failed: no usable answer from the models
 try (N) manual=False: ശബരിമല വെർച്വൽ ക്യൂ ടിക്കറ്റിനും വ്യാജൻ, മലപ്പുറം പരപ്പനങ്ങാ
 NOT filed (N) ശബരിമല വെർച്വൽ ക്യൂ ടിക്കറ്റിനും വ്യാജൻ, മലപ്പുറം : all free models failed: no usable answer from the models
 try (N) manual=False: അധിനിവേശത്തിനെതിരെ ഒന്നിച്ച് നിന്ന് പോരാടിയതാണ് പൊന്നാനിയുടെ
