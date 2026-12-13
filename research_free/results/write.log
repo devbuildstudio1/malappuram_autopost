@@ -1,30 +1,35 @@
-writing [N]: സെവൻസ് മൈതാനങ്ങളിൽ ഗാലറികൾ നിറഞ്ഞ് പെൺപടയുടെ ആരവം | മലപ്പുറം
 writing [N]: കെ.കെ. അബ്ദുൽ അസീസ് വിദ്യാഭ്യാസ സ്ഥിരം സമിതി അധ്യക്ഷരുടെ ജില
+writing [N]: സെവൻസ് മൈതാനങ്ങളിൽ ഗാലറികൾ നിറഞ്ഞ് പെൺപടയുടെ ആരവം | മലപ്പുറം
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 writing [N]: വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്ജ് | വട്ടത
-fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.8-flash
-fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.8-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
+dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
+    "message": "You exceeded your current quota, please chefail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -112,55 +117,49 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (37 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chxmq9Q1hVL48UpwiGV5M"}
+free models unavailable: free models not efficient (35 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxpU2qPMF9FWoum4pY2y"}
 writing [N]: പ്രതിമ വയ്ക്കാൻ പറ്റില്ല പക്ഷെ ; മലപ്പുറത്ത് എഴുത്തച്ഛനെ മന്
-free models unavailable: free models not efficient (37 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxmqAVzLxptNV2u67Fg1"}
+free models unavailable: free models not efficient (35 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxpU4VbDQpQKKvnzn1AW"}
 writing [N]: പൊന്നാനി തീരം കടലെടുക്കുന്നു | പൊന്നാനിയിൽ മൂന്നര പതിറ്റാണ്ട
-free models unavailable: free models not efficient (37 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxmqBbTk8riKNnd7PSvm"}
+free models unavailable: free models not efficient (35 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxpU5Dkgf58oif3WH92J"}
 writing [N]: പൂർത്തിയായിട്ട് പത്തുവർഷം; പ്രവർത്തനം തുടങ്ങാതെ പുറത്തൂർ വാത
-free models unavailable: free models not efficient (37 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxmqCZ24oeUZrWa3atPz"}
+free models unavailable: free models not efficient (35 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxpU5wudjk87ReyXokWZ"}
 writing [N]: ആകാശത്തേക്ക് നോക്കൂ...ഉൽക്കാവർഷം കാണാം... | ജെമിനിഡ് ഉൽക്കാവ
-free models unavailable: free models not efficient (37 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxmqDWosAcFdPhmVXqqt"}
+free models unavailable: free models not efficient (35 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxpU6e5givvwNGoaHyCJ"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxmqG8Zih38G2gLkDELS"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxmqGGFiJCSL42osPDsL"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxpU9Gad3b1yoEoJHqFf"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChxpU9K4oD6KkLV9GpKCZ"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 12 news waiting in the queue (written in priority order)
@@ -169,20 +168,20 @@ to write: 2 Manjeri + 0 Kondotty + 10 other district candidates (max 200 + 200 +
 candidates waiting: 2 Manjeri, 0 Kondotty, 10 Malappuram; time left 29 min
 try (N) manual=False: വീടെന്ന സ്വപ്നവുമായി 74,933 കുടുംബങ്ങൾ
 try (N) manual=False: സെവൻസ് മൈതാനങ്ങളിൽ ഗാലറികൾ നിറഞ്ഞ് പെൺപടയുടെ ആരവം | മലപ്പുറം
-try (R) manual=False: ജനകീയ ആരോഗ്യ കേന്ദ്രത്തിന് തറക്കല്ലിട്ടു
-skip (R) could not open: ജനകീയ ആരോഗ്യ കേന്ദ്രത്തിന് തറക്കല്ലിട്ടു [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
 try (N) manual=False: കെ.കെ. അബ്ദുൽ അസീസ് വിദ്യാഭ്യാസ സ്ഥിരം സമിതി അധ്യക്ഷരുടെ ജില
 skip (N) could not open: വീടെന്ന സ്വപ്നവുമായി 74,933 കുടുംബങ്ങൾ [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
+try (R) manual=False: ജനകീയ ആരോഗ്യ കേന്ദ്രത്തിന് തറക്കല്ലിട്ടു
+skip (R) could not open: ജനകീയ ആരോഗ്യ കേന്ദ്രത്തിന് തറക്കല്ലിട്ടു [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
 try (N) manual=False: കുടുംബശ്രീ ദേശീയ സരസ് മേള  22 മുതൽ
 skip (N) could not open: കുടുംബശ്രീ ദേശീയ സരസ് മേള  22 മുതൽ [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
 try (N) manual=False: (മസ്റ്റ്) (തെരിവു നായ വാർത്ത മാറ്റിയ സ്ഥലത്ത്)
 വിസ്മൃതിയിലാ
 skip (N) could not open: (മസ്റ്റ്) (തെരിവു നായ വാർത്ത മാറ്റിയ സ്ഥലത്ത്)
 വി [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
+try (N) manual=False: വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്ജ് | വട്ടത
+NOT filed (N) സെവൻസ് മൈതാനങ്ങളിൽ ഗാലറികൾ നിറഞ്ഞ് പെൺപടയുടെ ആരവം : all free models failed: no usable answer from the models
 try (R) manual=False: ആനന്ദോത്സവം പദയാത്ര
 skip (R) could not open: ആനന്ദോത്സവം പദയാത്ര [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
-try (N) manual=False: വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്ജ് | വട്ടത
-NOT filed (N) വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്: all free models failed: no usable answer from the models
 try (N) manual=False: പ്രതിമ വയ്ക്കാൻ പറ്റില്ല പക്ഷെ ; മലപ്പുറത്ത് എഴുത്തച്ഛനെ മന്
 NOT filed (N) പ്രതിമ വയ്ക്കാൻ പറ്റില്ല പക്ഷെ ; മലപ്പുറത്ത് എഴുത്: all free models failed: no usable answer from the models
 try (N) manual=False: പൊന്നാനി തീരം കടലെടുക്കുന്നു | പൊന്നാനിയിൽ മൂന്നര പതിറ്റാണ്ട
@@ -191,8 +190,8 @@ try (N) manual=False: പൂർത്തിയായിട്ട് പത്ത
 NOT filed (N) പൂർത്തിയായിട്ട് പത്തുവർഷം; പ്രവർത്തനം തുടങ്ങാതെ പു: all free models failed: no usable answer from the models
 try (N) manual=False: ആകാശത്തേക്ക് നോക്കൂ...ഉൽക്കാവർഷം കാണാം... | ജെമിനിഡ് ഉൽക്കാവ
 NOT filed (N) ആകാശത്തേക്ക് നോക്കൂ...ഉൽക്കാവർഷം കാണാം... | ജെമിനി: all free models failed: no usable answer from the models
+NOT filed (N) വട്ടത്താണി റെയിൽവേ ക്രോസിൽ വരുന്നു, ഫുട് ഓവർബ്രിഡ്: all free models failed: no usable answer from the models
 NOT filed (N) കെ.കെ. അബ്ദുൽ അസീസ് വിദ്യാഭ്യാസ സ്ഥിരം സമിതി അധ്യക: all free models failed: no usable answer from the models
-NOT filed (N) സെവൻസ് മൈതാനങ്ങളിൽ ഗാലറികൾ നിറഞ്ഞ് പെൺപടയുടെ ആരവം : all free models failed: no usable answer from the models
 candidate loop ended: left R=0 K=0 N=0, tried={'R': 2, 'N': 10, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
