@@ -7,11 +7,12 @@
   "to write: 0 Manjeri + 0 Kondotty + 1 other district candidates (max 200 + 200 + 200 stories)",
   "candidates waiting: 0 Manjeri, 0 Kondotty, 1 Malappuram; time left 29 min",
   "try (N) manual=False: ജനവാസ മേഖലയിൽ പുലി; ഭീതിയിൽ പാതായക്കര ഗ്രാമം",
-  "NOT filed (N) ജനവാസ മേഖലയിൽ പുലി; ഭീതിയിൽ പാതായക്കര ഗ്രാമം: all free models failed: no usable answer from the models",
-  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 1, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min",
-  "carousel for 0 of 0 stories, the rest reel only",
-  "filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)",
-  "queue: 1 news waiting to be written",
+  "auto images: 1 of 1 stories ({'pollinations': 3})",
+  "posting job started at once",
+  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 1, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 27 min",
+  "carousel for 0 of 1 stories, the rest reel only",
+  "filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)",
+  "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
  "llm": [
@@ -25,6 +26,12 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (8s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no lo",
@@ -33,15 +40,70 @@
   "dead for this round: gemini/gemini-omni-1.2-flash",
   "fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
   "dead for this round: gemini/gemini-omni-1.1-flash",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
-  "fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your ",
-  "dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-  "fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up y",
-  "dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct",
-  "fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"bill",
-  "not available on this plan: mistral/mistral-small-latest"
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (3s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "malayalam_headline": "പെരിന്തൽമണ്ണ പാതായക്കരയിൽ പുലി ഇറങ്ങി; നാട്ടുകാർ ഭീതിയിൽ",
+   "english_headline": "Leopard spotted in Pathayakkara near Perinthalmanna; residents on high alert",
+   "category": "Crime & Safety",
+   "location": "Pathayakkara, Perinthalmanna, Malappuram district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Malappuram 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "പുലി ഭീതി",
+    "loc": "പാതായക്കര, പെരിന്തൽമണ്ണ",
+    "hl1": "പാതായക്കരയിൽ പുലി ഇറങ്ങി",
+    "hl2": "നാട്ടുകാർ വലിയ ഭീതിയിൽ",
+    "slides": [
+     {
+      "title": "എവിടെ?",
+      "lines": [
+       "പെരിന്തൽമണ്ണ <b>പാതായക്കര</b> ഗ്രാമത്തിൽ",
+       "പി.ടി.എം കോളേജിന് പിന്നിലെ തോട്ടത്തിൽ",
+       "അഞ്ചുവില്ല ഭാഗത്തും പുലിയെ കണ്ടു"
+      ]
+     },
+     {
+      "title": "എപ്പോൾ?",
+      "lines": [
+       "കഴിഞ്ഞദിവസമാണ് പുലിയെ കണ്ടത്",
+       "ആർ.ആർ.ടി സംഘം പരിശോധന നടത്തി",
+       "പുലിയെ പിടികൂടാൻ കഴിഞ്ഞിട്ടില്ല"
+      ]
+     },
+     {
+      "title": "ശ്രദ്ധിക്കുക",
+      "lines": [
+       "ജനങ്ങൾ ജാഗ്രത പാലിക്കണമെന്ന് നിർദേശം",
+       "നിരീക്ഷണം ശക്തമാക്കുമെന്ന് വനം വകുപ്പ്",
+       "പകൽ പോലും പുറത്തിറങ്ങാൻ ഭയന്ന് നാട്ടുകാർ"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "പെരിന്തൽമണ്ണ പാതായക്കരയിൽ പുലി ഇറങ്ങി, നാട്ടുകാർ ഭീതിയിൽ. പെരിന്തൽമണ്ണ നഗരത്തോട് ചേർന്ന പാതായക്കര ഗ്രാമത്തിലാണ് പുലിയെ കണ്ടത്. പി ടി എം ഗവൺമെന്റ് കോളേജിന് പിന്നിലെ റബ്ബർ തോട്ടത്തിലും അഞ്ചുവില്ല ഭാഗത്തുമാണ് പുലി എത്തിയത്. വിവരമറിഞ്ഞ് ആർ ആർ ടി സംഘം സ്ഥലത്തെത്തി പരിശോധന നടത്തി. പക്ഷേ പുലിയെ പിടികൂടാൻ കഴിഞ്ഞിട്ടില്ല. മാസങ്ങൾക്ക് മുൻപ് മുള്ളിയംകുരിശി ഭാഗത്തും പുലി ഇറങ്ങിയിരുന്നു. ഇപ്പോൾ ജനവാസ മേഖലയിൽ പുലിയെ കണ്ടതോടെ പകൽ പോലും പുറത്തിറങ്ങാൻ പേടിയാണെന്ന് നാട്ടുകാർ പറയുന്നു. വനം വകുപ്പ് നിരീക്ഷണം ശക്തമാക്കിയിട്ടുണ്ട്. എല്ലാവരും ജാഗ്രത പാലിക്കണേ. ഈ ഭാഗത്തുള്ളവർക്ക് ഇത് അയച്ചുകൊടുക്കണേ. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
+   "caption": "🚨 പെരിന്തൽമണ്ണ പാതായക്കരയിൽ പുലി ഇറങ്ങി; നാട്ടുകാർ ഭീതിയിൽ\n\n📰 പൂർണ വിവരം:\nപെരിന്തൽമണ്ണ നഗരത്തോട് ചേർന്ന് കിടക്കുന്ന പാതായക്കര ഗ്രാമത്തിൽ പുലി ഇറങ്ങിയത് നാട്ടുകാരെ വലിയ ഭീതിയിലാഴ്ത്തിയിരിക്കുകയാണ്. പി.ടി.എം ഗവൺമെന്റ് കോളേജിന് പിൻവശത്തുള്ള റബ്ബർ തോട്ടത്തിലും പാതായക്കര അഞ്ചുവില്ല ഭാഗത്തുമാണ് കഴിഞ്ഞദിവസം പുലിയെ കണ്ടത്. വിവരമറിഞ്ഞ് ആർ.ആർ.ടി സംഘം സ്ഥലത്തെത്തി വിശദമായ പരിശോധന നടത്തിയെങ്കിലും പുലിയെ കണ്ടെത്താനായില്ല. മാസങ്ങൾക്ക് മുൻപ് മുള്ളിയംകുരിശി ഭാഗങ്ങളിലും പുലി ഇറങ്ങിയിരുന്നു. ജനവാസ മേഖലയ്ക്ക് തൊട്ടടുത്ത് പുലിയെ കണ്ടതോടെ പകൽ പോലും പുറത്തിറങ്ങാൻ ഭയപ്പെടുന്ന അവസ്ഥയിലാണ് പ്രദേശവാസികൾ. വനം വകുപ്പ് നിരീക്ഷണം ശക്തമാക്കിയിട്ടുണ്ട്.\n\n📍 സ്ഥലം: പാതായക്കര, പെരിന്തൽമണ്ണ\n🗓️ തീയതി: 2026 ഡിസംബർ 12\n👮 നടപടി: വനം വകുപ്പ് നിരീക്ഷണം ശക്തമാക്കി\nℹ️ ശ്രദ്ധിക്കുക: ജനങ്ങൾ ജാഗ്രത പാലിക്കണമെന്ന് വനം ഉദ്യോഗസ്ഥർ\n\nഅയൽവാസികൾക്കും കൂട്ടുകാർക്കും Share ചെയ്യൂ\n\nLeopard spotted in Pathayakkara Perinthalmanna | Malappuram news\n📍 പാതായക്കര, പെരിന്തൽമണ്ണ, മലപ്പുറം | 13 ഡിസംബർ 2026\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #Perinthalmanna #Leopard #MalappuramNews",
+   "prompts": "Leopard prowling along the edge of the rubber plantation, its spotted coat flashing as it moves between tall rubber trees; the scene is set in the rubber plantation behind PTM Government College in Pathayakkara, a lush green field with laterite fence posts and coconut palms in the background; a few residents and members of an RRT team stand at a distance, seen from behind in khaki uniforms, watching cautiously; no vehicles are present, only the forest floor littered with fallen leaves and a narrow earthen path; daylight is bright with a few scattered clouds typical of Kerala monsoon season, casting soft shadows; shot taken at eye level with a 35 mm lens, framing the leopard centrally while keeping people out of focus. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nWide establishing shot of Pathayakkara village showing the expansive rubber plantation stretching toward the PTM Government College, interspersed with red‑tiled houses, a narrow tar road, and swaying coconut palms; in the middle distance a faint silhouette of a leopard can be spotted near a cluster of rubber trees, hinting at the recent sighting; a handful of villagers and RRT personnel are visible from behind, standing near the road fence, their khaki uniforms contrasting with the green foliage; a lone autorickshaw is parked near the village entrance; the scene is captured in late morning light with a gentle overcast sky, giving even illumination; photographed from a low angle using a 35 mm lens to capture both the landscape and the animal’s presence. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose‑up of fresh leopard paw prints pressed into the soft, loamy soil of the rubber plantation, each imprint clear and spaced as the animal walked; the ground is dotted with fallen rubber leaves and a small broken twig, indicating recent movement; in the background, blurred trunks of rubber trees and a glimpse of the plantation’s boundary fence provide context of Pathayakkara’s agricultural setting; no people are shown, only the evidence of the leopard’s passage; the weather appears dry with bright sunlight creating sharp contrast on the prints; captured from a low, ground‑level angle with a 35 mm lens, focusing tightly on the prints while the surrounding foliage is softly out of focus. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.manoramanews.com/nattuvartha/north/malappuram/2026/12/13/malappuram-leopard-sighting-perinthalmanna.html",
+   "published": "2026-12-13T10:34:59+05:30",
+   "verification": "FREE-MODEL DRAFT (gemini/gemini-3-flash-preview) - not checked by Claude yet",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 12.0,
+   "images": [
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1797162002/news360/jzniygispjed0404fycu.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1797162098/news360/vvxucsakzn8m41ifviuq.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1797162051/news360/tqpcdts6xw1nkcyth05a.jpg"
+   ]
+  }
+ ]
 }
