@@ -1,11 +1,12 @@
-writing [N]: ലഹരിക്കെതിരേ പോരാടാൻ ‘തൂഫാൻ കപ്പ്’ ഫുട്ബോൾ ടൂർണമെന്റുമായി ഒത
 writing [N]: ചാരായം വീട്ടിൽ സൂക്ഷിച്ച് വില്പന: ഒരാൾ അറസ്റ്റിൽ | മേലാറ്റൂര
+writing [N]: ലഹരിക്കെതിരേ പോരാടാൻ ‘തൂഫാൻ കപ്പ്’ ഫുട്ബോൾ ടൂർണമെന്റുമായി ഒത
+writing [R]: ‘കൂടിയിരുത്തം’ പരിപാടി തുടങ്ങി | ഇ.ടി. മുഹമ്മദ് ബഷീറിന്റെ 'ക
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: പെരിന്തൽമണ്ണയ്ക്ക് ഇനി പുതിയ മുഖം;  റിംഗ് റോഡ് പദ്ധതി രേഖ സമ
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
@@ -16,7 +17,11 @@ fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
@@ -102,6 +107,11 @@ fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
 fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
   "error": {
     "code": 429,
@@ -112,174 +122,95 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (7s)
-attempt 1 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  slides must have 3 or 4 items
-  reel_script must have no English letters (write English words and abbreviations in Malayalam script)
-  reel_script must end with exactly: കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.
-  reel_script has 1 words; need 45-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
-  caption must contain the exact follow line
-  caption needs 5 hashtags (Instagram max), has 0
-  importance must be High, Medium or Low
-  caption has no "📰 പൂർണ വിവരം:" block - put the whole story (every fact) in the caption
-  known issue english_in_voice: voice script has English words the voice skips (Oh) - rewrite so it does not happen again
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (10s)
-attempt 1 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (9s)
-attempt 2 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  slides must have 3 or 4 items
-  reel_script must have no English letters (write English words and abbreviations in Malayalam script)
-  reel_script must end with exactly: കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.
-  reel_script has 1 words; need 45-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
-  caption must contain the exact follow line
-  caption needs 5 hashtags (Instagram max), has 0
-  importance must be High, Medium or Low
-  caption has no "📰 പൂർണ വിവരം:" block - put the whole story (every fact) in the caption
-  known issue english_in_voice: voice script has English words the voice skips (Oh) - rewrite so it does not happen again
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (7s)
-attempt 3 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  slides must have 3 or 4 items
-  reel_script must have no English letters (write English words and abbreviations in Malayalam script)
-  reel_script must end with exactly: കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.
-  reel_script has 1 words; need 45-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
-  caption must contain the exact follow line
-  caption needs 5 hashtags (Instagram max), has 0
-  importance must be High, Medium or Low
-  caption has no "📰 പൂർണ വിവരം:" block - put the whole story (every fact) in the caption
-  known issue english_in_voice: voice script has English words the voice skips (Oh) - rewrite so it does not happen again
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (10s)
-attempt 4 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 7 problems
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (37s)
-attempt 1 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (31s)
-attempt 5 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzhiknLuvAebrHz2itWj"}
-proofread skipped: free models not efficient (6 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-writing [R]: ‘കൂടിയിരുത്തം’ പരിപാടി തുടങ്ങി | ഇ.ടി. മുഹമ്മദ് ബഷീറിന്റെ 'ക
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzhinbyoGVyCFNPXZqFN"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHKHqX3iXTfhDYbqAg"}
 writing [N]: ഇടിവല്ല, സ്വർണം വീണ്ടും കുതിക്കുന്നു! പവൻവില 1.10 ലക്ഷം കടക്
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chzhip9FcUsVxTPvdfaFx"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHL1zsjAHtXm1sg83f"}
 writing [N]: ജില്ലാ കേരളോത്സവം: നാടോടിനൃത്തത്തിൽ ശ്രീലക്ഷ്മിതന്നെ താരം | 
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzhiqFUVPxLbTqvpaTo6"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHLifeKFtjXbJTfetm"}
 writing [N]: ഫുട്ബോൾ ടൂർണമെന്റ്: ഫസ്ഫരി ഐ.ടി.ഇ.യ്ക്ക് കിരീടം | ഇന്റർ ഐ.ടി
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzhirLDomJfWfgn1xTuK"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHMSZZNFpqtKCYk8zo"}
 writing [N]: പന്തിനുപിന്നാലെ പായുംകാലം | മലപ്പുറത്ത് സെവൻസ് ഫുട്ബോൾ ആവേശം
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzhisGX3n8CH4LTSrjiJ"}
-writing [R]: സ്വപ്നത്തിലേക്ക് വെറ്റിലപ്പാറയുടെ സ്മാഷ്
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chzhix6ETvCtzjYV7rncM"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHN5WttA7xXRiG4S7F"}
 writing [N]: 'ഓർബിറ്റ് റീഡറി'ലൂടെ ഖുർആൻ ഹൃദിസ്ഥമാക്കി സിനാൻ | ഓർബിറ്റ് റീ
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chzhiy9V1NobCFqAXkEsV"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHNxbN6wH4si7y7FEF"}
 writing [R]: പുതുക്കിപ്പണി പാതിയിൽ നിലച്ചു; എന്നുതുറക്കും എടവണ്ണയിലെ പൊതു
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzhizExo9kvEhNf1u128"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHPgWsReACW1mAGV1a"}
 writing [N]: വറ്റുകയാണ് വെള്ളിയാർ; താത്കാലിക തടയണ നിർമിക്കണം | വെള്ളിയാർ 
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chzhj1JDVjdJ3vBZXtyQf"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHQRA4ULvBFuqhjexS"}
 writing [N]: കടകശ്ശേരി ഐഡിയലിന് ഹാട്രിക് കിരീടം | സഹോദയ സി.ബി.എസ്.ഇ. അത്ല
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chzhj2MDZ86uB6hKaYLPj"}
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=90)
-poor answer - skipped for 30 min: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (10 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chzhm1o3RH6Yni6fE6H6y"}
-proofread skipped: free models not efficient (10 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-Traceback (most recent call last):
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 1209, in <module>
-    main()
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 1098, in main
-    story, why = file_story(art, r["res"], log, recent, r["scenes"])
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 808, in file_story
-    why = freshness.no_news(" ".join([d.get("malayalam_headline", ""), str(spec_.get("hl1", "")), str(spec_.get("hl2", ""))]),
-                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: sequence item 0: expected str instance, NoneType found
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=90)
-poor answer - skipped for 30 min: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chzho48VgbTJZtPYBEnZv"}
-proofread skipped: free models not efficient (14 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-exit 1
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHR766mapr1aFDv3am"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHS8rBummQWTZRdGeT"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChziHSE46Xf8iHpgogMLb"}
+earlier stories still waiting for images: []
+instagram check: 100 recent posts read from all pages
+write round: 14 news waiting in the queue (written in priority order)
+candidate filter: collected=13, already filed=1
+to write: 3 Manjeri + 0 Kondotty + 10 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 3 Manjeri, 0 Kondotty, 10 Malappuram; time left 29 min
+try (N) manual=False: ചാരായം വീട്ടിൽ സൂക്ഷിച്ച് വില്പന: ഒരാൾ അറസ്റ്റിൽ | മേലാറ്റൂര
+try (N) manual=False: ലഹരിക്കെതിരേ പോരാടാൻ ‘തൂഫാൻ കപ്പ്’ ഫുട്ബോൾ ടൂർണമെന്റുമായി ഒത
+try (N) manual=False: പെരിന്തൽമണ്ണയ്ക്ക് ഇനി പുതിയ മുഖം;  റിംഗ് റോഡ് പദ്ധതി രേഖ സമ
+skip (N) could not open: പെരിന്തൽമണ്ണയ്ക്ക് ഇനി പുതിയ മുഖം;  റിംഗ് റോഡ് പദ് [https://www.deepika.com/district-news/malappuram/ring-road-p] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
+try (R) manual=False: ‘കൂടിയിരുത്തം’ പരിപാടി തുടങ്ങി | ഇ.ടി. മുഹമ്മദ് ബഷീറിന്റെ 'ക
+NOT filed (N) ലഹരിക്കെതിരേ പോരാടാൻ ‘തൂഫാൻ കപ്പ്’ ഫുട്ബോൾ ടൂർണമെന: all free models failed: no usable answer from the models
+try (N) manual=False: ഇടിവല്ല, സ്വർണം വീണ്ടും കുതിക്കുന്നു! പവൻവില 1.10 ലക്ഷം കടക്
+NOT filed (N) ഇടിവല്ല, സ്വർണം വീണ്ടും കുതിക്കുന്നു! പവൻവില 1.10 : all free models failed: no usable answer from the models
+try (N) manual=False: ജില്ലാ കേരളോത്സവം: നാടോടിനൃത്തത്തിൽ ശ്രീലക്ഷ്മിതന്നെ താരം | 
+NOT filed (N) ജില്ലാ കേരളോത്സവം: നാടോടിനൃത്തത്തിൽ ശ്രീലക്ഷ്മിതന്: all free models failed: no usable answer from the models
+try (N) manual=False: ഫുട്ബോൾ ടൂർണമെന്റ്: ഫസ്ഫരി ഐ.ടി.ഇ.യ്ക്ക് കിരീടം | ഇന്റർ ഐ.ടി
+NOT filed (N) ഫുട്ബോൾ ടൂർണമെന്റ്: ഫസ്ഫരി ഐ.ടി.ഇ.യ്ക്ക് കിരീടം | : all free models failed: no usable answer from the models
+try (N) manual=False: പന്തിനുപിന്നാലെ പായുംകാലം | മലപ്പുറത്ത് സെവൻസ് ഫുട്ബോൾ ആവേശം
+NOT filed (N) പന്തിനുപിന്നാലെ പായുംകാലം | മലപ്പുറത്ത് സെവൻസ് ഫുട: all free models failed: no usable answer from the models
+try (R) manual=False: സ്വപ്നത്തിലേക്ക് വെറ്റിലപ്പാറയുടെ സ്മാഷ്
+skip (R) could not open: സ്വപ്നത്തിലേക്ക് വെറ്റിലപ്പാറയുടെ സ്മാഷ് [https://www.deshabhimani.com/district-news/-73594/ddasxasd-f] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/district-news/
+try (N) manual=False: 'ഓർബിറ്റ് റീഡറി'ലൂടെ ഖുർആൻ ഹൃദിസ്ഥമാക്കി സിനാൻ | ഓർബിറ്റ് റീ
+NOT filed (N) 'ഓർബിറ്റ് റീഡറി'ലൂടെ ഖുർആൻ ഹൃദിസ്ഥമാക്കി സിനാൻ | ഓ: all free models failed: no usable answer from the models
+try (R) manual=False: പുതുക്കിപ്പണി പാതിയിൽ നിലച്ചു; എന്നുതുറക്കും എടവണ്ണയിലെ പൊതു
+NOT filed (R) പുതുക്കിപ്പണി പാതിയിൽ നിലച്ചു; എന്നുതുറക്കും എടവണ്: all free models failed: no usable answer from the models
+try (N) manual=False: വറ്റുകയാണ് വെള്ളിയാർ; താത്കാലിക തടയണ നിർമിക്കണം | വെള്ളിയാർ 
+NOT filed (N) വറ്റുകയാണ് വെള്ളിയാർ; താത്കാലിക തടയണ നിർമിക്കണം | : all free models failed: no usable answer from the models
+try (N) manual=False: കടകശ്ശേരി ഐഡിയലിന് ഹാട്രിക് കിരീടം | സഹോദയ സി.ബി.എസ്.ഇ. അത്ല
+NOT filed (N) കടകശ്ശേരി ഐഡിയലിന് ഹാട്രിക് കിരീടം | സഹോദയ സി.ബി.എ: all free models failed: no usable answer from the models
+NOT filed (N) ചാരായം വീട്ടിൽ സൂക്ഷിച്ച് വില്പന: ഒരാൾ അറസ്റ്റിൽ |: all free models failed: no usable answer from the models
+NOT filed (R) ‘കൂടിയിരുത്തം’ പരിപാടി തുടങ്ങി | ഇ.ടി. മുഹമ്മദ് ബഷ: all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 3, 'N': 10, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+carousel for 0 of 0 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
+queue: 13 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":13} 
+stories: 0
