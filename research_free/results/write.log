@@ -1,4 +1,7 @@
-writing [N]: കുരുക്കൊഴിയണം, തിളങ്ങണം ചങ്കുവെട്ടി | കോട്ടയ്ക്കൽ ചങ്കുവെട്ട
+writing [N]: മലപ്പുറം ആശുപത്രിക്ക് മാസ്റ്റർ പ്ലാൻ ഒരുങ്ങുന്നു | മലപ്പുറം 
+writing [N]: ദേശീയ നെറ്റ് ബോൾ, കോർഫ് ബോൾ: പരിയാപുരം സെയ്ന്റ് മേരീസിൽനിന്ന
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
@@ -6,27 +9,16 @@ fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-writing [N]: 2025ലെ റോഡപകടങ്ങൾ; നഗരങ്ങളുടെ പട്ടികയിൽ മലപ്പുറം നാലാമത്, കൊ
-writing [N]: വൈലത്തൂരിൽ സൗജന്യ തൊഴിൽ പരിശീലനം നടത്തി
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -37,42 +29,17 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (13s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  stray Malayalam sign 'ാ' after '-' in «യിൽ 4-ാം സ»
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 5,03,945 ('കഴിഞ്ഞ വർഷം ഇന്ത്യയിൽ 5,03,945 റോഡപകടങ്ങൾ രേഖപ്പെടുത്തിയതായി'); 1,84,769 ('അപകടങ്ങളിൽ 1,84,769 പേർ മരിക്കുകയും 4,94,321 പേർക്ക് പരിക്കേ'); 4,94,321 ('അപകടങ്ങളിൽ 1,84,769 പേർ മരിക്കുകയും 4,94,321 പേർക്ക് പരിക്കേ'); 71,221 ('കഴിഞ്ഞ വർഷം മാത്രം 71,221 അപകടങ്ങൾ രേഖപ്പെടുത്തി.')
+ok gemini/gemini-3-flash-preview (10s)
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (15s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  reel_script has 50 words; need 55-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (26s)
-attempt 3 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 5,03,945 ('കഴിഞ്ഞ വർഷം ഇന്ത്യയിൽ 5,03,945 റോഡപകടങ്ങൾ രേഖപ്പെടുത്തിയതായി'); 1,84,769 ('അപകടങ്ങളിൽ 1,84,769 പേർ മരിക്കുകയും 4,94,321 പേർക്ക് പരിക്കേ'); 4,94,321 ('അപകടങ്ങളിൽ 1,84,769 പേർ മരിക്കുകയും 4,94,321 പേർക്ക് പരിക്കേ'); 71,221 ('കഴിഞ്ഞ വർഷം മാത്രം 71,221 അപകടങ്ങൾ രേഖപ്പെടുത്തി.')
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3.5-flash (58s)
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  numbers not found in the article: 100
+ok gemini/gemini-3-flash-preview (38s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3.7-flash
-ok gemini/gemini-3-flash-preview (11s)
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (17s)
-attempt 4 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 10,042 ('യുപി ദേശീയപാതയിലെ അപകടങ്ങളിൽ മാത്രം 10,042 പേർ മരിച്ചു.')
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (7s)
-factcheck by gemini/gemini-3-flash-preview: 1 problems
-  The article does not mention that ambulances are blocked by the traffic jam.
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  fact-check: The article does not mention that ambulances are blocked by the traffic jam.
+ok gemini/gemini-3-flash-preview (16s)
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
@@ -95,8 +62,20 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Reel script omits the important fact that city council chairman Adv. V. Rinish presided over the meeting as mentioned in the article
+proofread rejected (1 problems)
+  fact-check: Reel script omits the important fact that city council chairman Adv. V. Rinish presided over the meeting as mentioned in the article
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 1 ('ദേശീയ നെറ്റ് ബോൾ, കോർഫ് ബോൾ ചാമ്പ്യൻഷിപ്പുകളിൽ കേരളത്തിനായി ')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
@@ -105,95 +84,49 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (10 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci71YG52ogGtK4ewNLLpK"}
-proofread skipped: free models not efficient (10 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+free models unavailable: free models not efficient (6 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci723HMF4K6Ayx4LuYsiz"}
+proofread skipped: free models not efficient (6 failures in a row): using Claude
+ok groq/openai/gpt-oss-120b (3s)
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-ok gemini/gemini-3-flash-preview (24s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  numbers not found in the article: 100
+imagegen: pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per network. Retry after 1s, or get unlimited images with a Pollinations API key at h
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+images NOT made for 'Master plan being prepared for the devel': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1427","first":"MP-913"}
+posting job started at once
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci71YWDaNqBTLnZJmPYDk"}
-proofread skipped: free models not efficient (3 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (7 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci71cHu2Tn2ztLso5haEw"}
-proofread skipped: free models not efficient (7 failures in a row): using Claude
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-image match check unavailable: gemini-3.7-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-imagegen: pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per network. Retry after 45s, or get unlimited images with a Pollinations API key at 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images NOT made for 'Severe traffic congestion at Changuvetti': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1423","first":"MP-910"}
-posting job started at once
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-writing [N]: തെറ്റുപറ്റിയത് ജനങ്ങൾക്ക് തന്നെയാണ്, ഇപ്പോൾ അവരത് അറിയുന്നു 
-free models unavailable: free models not efficient (7 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci71sV6PoY3fESzbMPx9W"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1423","first":"MP-911"}
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1423","first":"MP-912"}
-writing [N]: ദേശീയ നെറ്റ് ബോൾ, കോർഫ് ബോൾ: പരിയാപുരം സെയ്ന്റ് മേരീസിൽനിന്നwriting [N]: മലപ്പുറം ആശുപത്രിക്ക് മാസ്റ്റർ പ്ലാൻ ഒരുങ്ങുന്നു | മലപ്പുറം 
-
-free models unavailable: free models unavailable:free models not efficient (7 failures in a row): using Claude
- free models not efficient (7 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci71suemYSpzQRhF6eihJ"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci71sufkaAPdXs3yD2f5U"}
-writing [N]: ഭവനരഹിതർക്ക് കൈത്താങ്ങായി ജനപ്രതിനിധികൾ; സ്നേഹസ്പർശം 2026 ഭൂ
-free models unavailable: free models not efficient (7 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci71syXvoE1Padg1i9wo5"}
+ok groq/openai/gpt-oss-120b (3s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1427","first":"MP-914"}
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 7 news waiting in the queue (written in priority order)
-candidate filter: collected=7
-to write: 0 Manjeri + 0 Kondotty + 7 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 7 Malappuram; time left 29 min
-try (N) manual=False: വൈലത്തൂരിൽ സൗജന്യ തൊഴിൽ പരിശീലനം നടത്തി
-try (N) manual=False: കുരുക്കൊഴിയണം, തിളങ്ങണം ചങ്കുവെട്ടി | കോട്ടയ്ക്കൽ ചങ്കുവെട്ട
-try (N) manual=False: 2025ലെ റോഡപകടങ്ങൾ; നഗരങ്ങളുടെ പട്ടികയിൽ മലപ്പുറം നാലാമത്, കൊ
-auto images failed for 'Severe traffic congestion at Changuvetti': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> images-needed email
-auto images: 0 of 1 stories ({'pollinations': 4})
-posting job started at once
+write round: 4 news waiting in the queue (written in priority order)
+candidate filter: collected=4
+to write: 0 Manjeri + 0 Kondotty + 4 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 4 Malappuram; time left 29 min
 try (N) manual=False: തെറ്റുപറ്റിയത് ജനങ്ങൾക്ക് തന്നെയാണ്, ഇപ്പോൾ അവരത് അറിയുന്നു 
-auto images: 0 of 1 stories ({'pollinations': 4})
-auto images: 0 of 1 stories ({'pollinations': 4})
 try (N) manual=False: ഭവനരഹിതർക്ക് കൈത്താങ്ങായി ജനപ്രതിനിധികൾ; സ്നേഹസ്പർശം 2026 ഭൂ
 try (N) manual=False: മലപ്പുറം ആശുപത്രിക്ക് മാസ്റ്റർ പ്ലാൻ ഒരുങ്ങുന്നു | മലപ്പുറം 
-NOT filed (N) തെറ്റുപറ്റിയത് ജനങ്ങൾക്ക് തന്നെയാണ്, ഇപ്പോൾ അവരത് : all free models failed: no usable answer from the models
+skip (N) could not open: ഭവനരഹിതർക്ക് കൈത്താങ്ങായി ജനപ്രതിനിധികൾ; സ്നേഹസ്പർ [https://www.mangalam.com/news/detail/887844-details.html] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/887844
 try (N) manual=False: ദേശീയ നെറ്റ് ബോൾ, കോർഫ് ബോൾ: പരിയാപുരം സെയ്ന്റ് മേരീസിൽനിന്ന
-NOT filed (N) മലപ്പുറം ആശുപത്രിക്ക് മാസ്റ്റർ പ്ലാൻ ഒരുങ്ങുന്നു |: all free models failed: no usable answer from the models
-NOT filed (N) ദേശീയ നെറ്റ് ബോൾ, കോർഫ് ബോൾ: പരിയാപുരം സെയ്ന്റ് മേ: all free models failed: no usable answer from the models
-NOT filed (N) ഭവനരഹിതർക്ക് കൈത്താങ്ങായി ജനപ്രതിനിധികൾ; സ്നേഹസ്പർ: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 7, 'K': 0}, done={'R': 0, 'N': 3, 'K': 0}, time left 24 min
-carousel for 0 of 3 stories, the rest reel only
-filed: 0 Manjeri + 0 Kondotty + 3 Malappuram (targets 200 + 200 + 200)
-queue: 4 news waiting to be written
+skip (N) could not open: തെറ്റുപറ്റിയത് ജനങ്ങൾക്ക് തന്നെയാണ്, ഇപ്പോൾ അവരത്  [https://www.mangalam.com/news/detail/887917-latest-news-foll] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/887917
+auto images failed for 'Master plan being prepared for the devel': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> images-needed email
+auto images: 0 of 1 stories ({})
+posting job started at once
+auto images: 0 of 1 stories ({})
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 4, 'K': 0}, done={'R': 0, 'N': 2, 'K': 0}, time left 26 min
+carousel for 0 of 2 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 2 Malappuram (targets 200 + 200 + 200)
+queue: 2 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":7} 
-stories: 3
+All News sheet: {"ok":true,"added":0,"updated":4} 
+stories: 2
