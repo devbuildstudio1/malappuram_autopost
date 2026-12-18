@@ -1,10 +1,7 @@
 writing [N]: കേരഗ്രാമം: വളാഞ്ചേരി നഗരസഭയിലും പദ്ധതി | വളാഞ്ചേരിയിൽ കേരഗ്ര
-writing [N]: പൊന്നാനിയിൽ രണ്ട് യുവാക്കൾ നാൽപത്തിയഞ്ച്കാരനെ മർദിച്ച് കൊന്ന
 writing [R]: കാറിൽ കടത്താൻ ശ്രമിച്ച 150 ഗ്രാം എംഡിഎംഎയുമായി കാവനൂർ സ്വദേശ
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
@@ -17,16 +14,6 @@ fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.8-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
@@ -47,6 +34,8 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+writing [N]: പൊന്നാനിയിൽ രണ്ട് യുവാക്കൾ നാൽപത്തിയഞ്ച്കാരനെ മർദിച്ച് കൊന്ന
+free models unavailable: free models not efficient (6 failures in a row): using Claude
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -57,21 +46,12 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5Zm2ZvFaNNC9kNyGSQ"}
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -82,131 +62,104 @@ fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
     "code": 404,
     "message": "This model models/gemini-2.5-flash is no lo
 not available on this plan: gemini/gemini-2.5-flash
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1PphLMXEuQa47rXzGX"}
 writing [N]: ജനപ്രതിനിധികൾ കൈകോർത്തു; വീട് നിർമിക്കാൻ ഭൂമിയായി | പെരിന്തൽ
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Pqk6hREHxpMgXy3XP"}
+free models unavailable: free models not efficient (11 failures in a row): using Claude
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZnDWNvVUgJP6Hs2XC"}
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
 writing [N]: കേരളത്തിലും വൻ സ്വർണനിക്ഷേപം. മലപ്പുറത്തെ നിലമ്പൂർ - മരുത മേ
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1PrxmpUDFtHZGFQbF7"}
+free models unavailable: free models not efficient (15 failures in a row): using Claude
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZoVQpffA39MJefyPz"}
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 writing [R]: നേട്ടങ്ങൾ നിരത്തി ഭരണപക്ഷം; പഴയ പദ്ധതികളെന്ന് പ്രതിപക്ഷം | മ
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Pt5ytfVYHZzHNo6dg"}
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+free models unavailable: free models not efficient (21 failures in a row): using Claude
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZpipZKyn9xjD23BJS"}
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
 writing [N]: കാദറലി അഖിലേന്ത്യാ സെവൻസ് ഫുട്ബോൾ ടൂർണമെന്റിന് തുടക്കം | പെര
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1PuL9SeQdxxvL2mTrF"}
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZqvFVVccmE7oBxpp2"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1PwUPFoDdSwjj1b8E7"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1PwbaVPG6oN9RVdXzx"}
-writing [N]: മിഷൻ കോമ്പസ് ഏകദിന ശില്പശാല | മലപ്പുറത്ത് മിഷൻ കോമ്പസ് വിദ്യ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZsL671oL3uAAoetpN"}
 writing [N]: ഫെഡറൽ ബാങ്ക് പെരിന്തൽമണ്ണ ശാഖ പുതിയ കെട്ടിടത്തിൽ പ്രവർത്തനമാ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Pxkn7o5mPqxSEHDQw"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Py3tPtbfnbEJNX32J"}
+free models unavailable: free models not efficient (27 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZtUYJctDmrMdDeMmg"}
+writing [N]: മിഷൻ കോമ്പസ് ഏകദിന ശില്പശാല | മലപ്പുറത്ത് മിഷൻ കോമ്പസ് വിദ്യ
+free models unavailable: free models not efficient (27 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZvNtnxP7MuNmn5rFJ"}
 writing [R]: ക്രിസ്മസ്-പുതുവത്സര ഖാദിമേള തുടങ്ങി | മഞ്ചേരിയിൽ ക്രിസ്മസ് പ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-writing [R]: സി.പി.എം. മങ്കട ഏരിയാ ജനകീയ മാർച്ച് | സി.പി.എം. മങ്കട ഏരിയ ജ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1PywxhPYFyXMrbxytq"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1PzCqvQNR8pHXknMLM"}
-writing [N]: സി.പി.എമ്മിന്റെ ജനകീയ മാർച്ച് തുടങ്ങി | പെരിന്തൽമണ്ണയിൽ സി.പ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+free models unavailable: free models not efficient (27 failures in a row): using Claude
 writing [N]: ദുബായിലേക്കെന്ന് പറഞ്ഞ് വീട്ടിൽ നിന്നിറങ്ങിയ മലയാളി യുവാവിനെ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q1P2SXHQfZgQ2aDWL"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q1id9h1pYvbEHA8JR"}
-writing [N]: മോക് ഡ്രിൽ നടത്തി പെരിന്തൽമണ്ണ ട്രോമാ കെയർ | പെരിന്തൽമണ്ണയിൽ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q2U1USyHuU7rNXZwG"}
+free models unavailable: free models not efficient (27 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZwX73sxmN6CfotThP"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZwtBjhoTwT6Qv1yLy"}
+writing [R]: സി.പി.എം. മങ്കട ഏരിയാ ജനകീയ മാർച്ച് | സി.പി.എം. മങ്കട ഏരിയ ജ
+free models unavailable: free models not efficient (27 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZxfZ9iZsCtuT2VNND"}
 writing [N]: കരിമ്പുഴ ജൈവവൈവിധ്യ കണക്കെടുപ്പ്; പട്ടികയിൽ 77 പുതിയ ഇനങ്ങൾക
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q36i9waHFpVeMTu6Y"}
+free models unavailable: free models not efficient (27 failures in a row): using Claude
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5Zyn35R7RtZfrepgrE"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5ZyrkQUoJNtPHJG1Qz"}
 writing [R]: പൂക്കോട്ടൂർ കുടുംബാരോഗ്യകേന്ദ്രത്തിന് ദേശീയ ഗുണനിലവാര അംഗീകാ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q3p8j335KCwD1CfYh"}
-writing [N]: അറബിക് ഭാഷാ ദിനാഘോഷത്തിൽ ശില്പശാല | മൊറയൂർ വിഎച്ച്എം സ്കൂളിൽ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+free models unavailable: free models not efficient (28 failures in a row): using Claude
+writing [N]: സി.പി.എമ്മിന്റെ ജനകീയ മാർച്ച് തുടങ്ങി | പെരിന്തൽമണ്ണയിൽ സി.പ
+free models unavailable: free models not efficient (28 failures in a row): using Claude
 writing [N]: മലപ്പുറം December 2026 ബിഎംഡബ്യു ഐ5 ഐഡബ്ല്യൂബി ഓഫറുകൾ-എട്ടവു
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q4eEQKbPgkCEZSZe4"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5a1C7R5csr8kcv9gU6"}
+free models unavailable: free models not efficient (28 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5a1cfSkacPtdjxYkEX"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5a1k6syVCRgLsjUrMj"}
+writing [N]: മോക് ഡ്രിൽ നടത്തി പെരിന്തൽമണ്ണ ട്രോമാ കെയർ | പെരിന്തൽമണ്ണയിൽ
+free models unavailable: free models not efficient (28 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5a2RXLng52dLr1aAtU"}writing [N]: അറബിക് ഭാഷാ ദിനാഘോഷത്തിൽ ശില്പശാല | മൊറയൂർ വിഎച്ച്എം സ്കൂളിൽ
+
+free models unavailable: free models not efficient (28 failures in a row): using Claude
 writing [N]: കുറുമ്പത്തൂർ അയ്യപ്പൻവിളക്ക് ഇന്ന് | കുറുമ്പത്തൂർ അയ്യപ്പൻ വ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q52YjKm6Gfp3FDqpN"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q5MerN2Zvshp4XCZv"}
+free models unavailable: free models not efficient (28 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5a3Cuj2WVzAyFQ1gDc"}
 writing [N]: നാടുകാണി ചുരവും മുതുമല വനവും കോടമഞ്ഞും 36 കൊടുംവളവുകളും; മസി
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA1Q62q2wAdd1sgQUB5T"}
+free models unavailable: free models not efficient (28 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5a3ZjVhrrCL18ckyXw"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiA5a3rcCgdzECKamr1NH"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 21 news waiting in the queue (written in priority order)
@@ -216,7 +169,7 @@ candidates waiting: 6 Manjeri, 0 Kondotty, 15 Malappuram; time left 29 min
 try (N) manual=False: പൊന്നാനിയിൽ രണ്ട് യുവാക്കൾ നാൽപത്തിയഞ്ച്കാരനെ മർദിച്ച് കൊന്ന
 try (R) manual=False: കാറിൽ കടത്താൻ ശ്രമിച്ച 150 ഗ്രാം എംഡിഎംഎയുമായി കാവനൂർ സ്വദേശ
 try (N) manual=False: കേരഗ്രാമം: വളാഞ്ചേരി നഗരസഭയിലും പദ്ധതി | വളാഞ്ചേരിയിൽ കേരഗ്ര
-NOT filed (R) കാറിൽ കടത്താൻ ശ്രമിച്ച 150 ഗ്രാം എംഡിഎംഎയുമായി കാവ: all free models failed: no usable answer from the models
+NOT filed (N) പൊന്നാനിയിൽ രണ്ട് യുവാക്കൾ നാൽപത്തിയഞ്ച്കാരനെ മർദി: all free models failed: no usable answer from the models
 try (N) manual=False: ജനപ്രതിനിധികൾ കൈകോർത്തു; വീട് നിർമിക്കാൻ ഭൂമിയായി | പെരിന്തൽ
 NOT filed (N) ജനപ്രതിനിധികൾ കൈകോർത്തു; വീട് നിർമിക്കാൻ ഭൂമിയായി : all free models failed: no usable answer from the models
 try (N) manual=False: കേരളത്തിലും വൻ സ്വർണനിക്ഷേപം. മലപ്പുറത്തെ നിലമ്പൂർ - മരുത മേ
@@ -226,33 +179,33 @@ NOT filed (R) നേട്ടങ്ങൾ നിരത്തി ഭരണപക�
 try (N) manual=False: കാദറലി അഖിലേന്ത്യാ സെവൻസ് ഫുട്ബോൾ ടൂർണമെന്റിന് തുടക്കം | പെര
 NOT filed (N) കാദറലി അഖിലേന്ത്യാ സെവൻസ് ഫുട്ബോൾ ടൂർണമെന്റിന് തുട: all free models failed: no usable answer from the models
 try (N) manual=False: ദുബായിലേക്കെന്ന് പറഞ്ഞ് വീട്ടിൽ നിന്നിറങ്ങിയ മലയാളി യുവാവിനെ
-NOT filed (N) കേരഗ്രാമം: വളാഞ്ചേരി നഗരസഭയിലും പദ്ധതി | വളാഞ്ചേരി: all free models failed: no usable answer from the models
-try (N) manual=False: മിഷൻ കോമ്പസ് ഏകദിന ശില്പശാല | മലപ്പുറത്ത് മിഷൻ കോമ്പസ് വിദ്യ
-NOT filed (N) പൊന്നാനിയിൽ രണ്ട് യുവാക്കൾ നാൽപത്തിയഞ്ച്കാരനെ മർദി: all free models failed: no usable answer from the models
+NOT filed (R) കാറിൽ കടത്താൻ ശ്രമിച്ച 150 ഗ്രാം എംഡിഎംഎയുമായി കാവ: all free models failed: no usable answer from the models
 try (N) manual=False: ഫെഡറൽ ബാങ്ക് പെരിന്തൽമണ്ണ ശാഖ പുതിയ കെട്ടിടത്തിൽ പ്രവർത്തനമാ
+NOT filed (N) ഫെഡറൽ ബാങ്ക് പെരിന്തൽമണ്ണ ശാഖ പുതിയ കെട്ടിടത്തിൽ പ: all free models failed: no usable answer from the models
+try (R) manual=False: 'റോളർ സ്കേറ്റിങ് താരങ്ങൾക്ക് സൗകര്യം വേണം'
+skip (R) could not open: 'റോളർ സ്കേറ്റിങ് താരങ്ങൾക്ക് സൗകര്യം വേണം' [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
+try (N) manual=False: മിഷൻ കോമ്പസ് ഏകദിന ശില്പശാല | മലപ്പുറത്ത് മിഷൻ കോമ്പസ് വിദ്യ
 NOT filed (N) മിഷൻ കോമ്പസ് ഏകദിന ശില്പശാല | മലപ്പുറത്ത് മിഷൻ കോമ: all free models failed: no usable answer from the models
 try (R) manual=False: ക്രിസ്മസ്-പുതുവത്സര ഖാദിമേള തുടങ്ങി | മഞ്ചേരിയിൽ ക്രിസ്മസ് പ
-NOT filed (N) ഫെഡറൽ ബാങ്ക് പെരിന്തൽമണ്ണ ശാഖ പുതിയ കെട്ടിടത്തിൽ പ: all free models failed: no usable answer from the models
-try (R) manual=False: സി.പി.എം. മങ്കട ഏരിയാ ജനകീയ മാർച്ച് | സി.പി.എം. മങ്കട ഏരിയ ജ
 NOT filed (R) ക്രിസ്മസ്-പുതുവത്സര ഖാദിമേള തുടങ്ങി | മഞ്ചേരിയിൽ ക: all free models failed: no usable answer from the models
-try (R) manual=False: 'റോളർ സ്കേറ്റിങ് താരങ്ങൾക്ക് സൗകര്യം വേണം'
+try (R) manual=False: സി.പി.എം. മങ്കട ഏരിയാ ജനകീയ മാർച്ച് | സി.പി.എം. മങ്കട ഏരിയ ജ
+NOT filed (N) ദുബായിലേക്കെന്ന് പറഞ്ഞ് വീട്ടിൽ നിന്നിറങ്ങിയ മലയാള: all free models failed: no usable answer from the models
+try (N) manual=False: മലപ്പുറം December 2026 ബിഎംഡബ്യു ഐ5 ഐഡബ്ല്യൂബി ഓഫറുകൾ-എട്ടവു
 NOT filed (R) സി.പി.എം. മങ്കട ഏരിയാ ജനകീയ മാർച്ച് | സി.പി.എം. മങ: all free models failed: no usable answer from the models
+try (N) manual=False: കരിമ്പുഴ ജൈവവൈവിധ്യ കണക്കെടുപ്പ്; പട്ടികയിൽ 77 പുതിയ ഇനങ്ങൾക
+NOT filed (N) കരിമ്പുഴ ജൈവവൈവിധ്യ കണക്കെടുപ്പ്; പട്ടികയിൽ 77 പുത: all free models failed: no usable answer from the models
+try (R) manual=False: പൂക്കോട്ടൂർ കുടുംബാരോഗ്യകേന്ദ്രത്തിന് ദേശീയ ഗുണനിലവാര അംഗീകാ
+NOT filed (N) കേരഗ്രാമം: വളാഞ്ചേരി നഗരസഭയിലും പദ്ധതി | വളാഞ്ചേരി: all free models failed: no usable answer from the models
 try (N) manual=False: സി.പി.എമ്മിന്റെ ജനകീയ മാർച്ച് തുടങ്ങി | പെരിന്തൽമണ്ണയിൽ സി.പ
-skip (R) could not open: 'റോളർ സ്കേറ്റിങ് താരങ്ങൾക്ക് സൗകര്യം വേണം' [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
+NOT filed (R) പൂക്കോട്ടൂർ കുടുംബാരോഗ്യകേന്ദ്രത്തിന് ദേശീയ ഗുണനില: all free models failed: no usable answer from the models
 try (N) manual=False: മോക് ഡ്രിൽ നടത്തി പെരിന്തൽമണ്ണ ട്രോമാ കെയർ | പെരിന്തൽമണ്ണയിൽ
 NOT filed (N) സി.പി.എമ്മിന്റെ ജനകീയ മാർച്ച് തുടങ്ങി | പെരിന്തൽമണ: all free models failed: no usable answer from the models
-try (N) manual=False: മലപ്പുറം December 2026 ബിഎംഡബ്യു ഐ5 ഐഡബ്ല്യൂബി ഓഫറുകൾ-എട്ടവു
-NOT filed (N) ദുബായിലേക്കെന്ന് പറഞ്ഞ് വീട്ടിൽ നിന്നിറങ്ങിയ മലയാള: all free models failed: no usable answer from the models
-try (N) manual=False: കരിമ്പുഴ ജൈവവൈവിധ്യ കണക്കെടുപ്പ്; പട്ടികയിൽ 77 പുതിയ ഇനങ്ങൾക
-NOT filed (N) മോക് ഡ്രിൽ നടത്തി പെരിന്തൽമണ്ണ ട്രോമാ കെയർ | പെരിന: all free models failed: no usable answer from the models
-try (R) manual=False: പൂക്കോട്ടൂർ കുടുംബാരോഗ്യകേന്ദ്രത്തിന് ദേശീയ ഗുണനിലവാര അംഗീകാ
-NOT filed (N) കരിമ്പുഴ ജൈവവൈവിധ്യ കണക്കെടുപ്പ്; പട്ടികയിൽ 77 പുത: all free models failed: no usable answer from the models
 try (N) manual=False: അറബിക് ഭാഷാ ദിനാഘോഷത്തിൽ ശില്പശാല | മൊറയൂർ വിഎച്ച്എം സ്കൂളിൽ
-NOT filed (R) പൂക്കോട്ടൂർ കുടുംബാരോഗ്യകേന്ദ്രത്തിന് ദേശീയ ഗുണനില: all free models failed: no usable answer from the models
-try (N) manual=False: കുറുമ്പത്തൂർ അയ്യപ്പൻവിളക്ക് ഇന്ന് | കുറുമ്പത്തൂർ അയ്യപ്പൻ വ
-NOT filed (N) അറബിക് ഭാഷാ ദിനാഘോഷത്തിൽ ശില്പശാല | മൊറയൂർ വിഎച്ച്: all free models failed: no usable answer from the models
-try (N) manual=False: നാടുകാണി ചുരവും മുതുമല വനവും കോടമഞ്ഞും 36 കൊടുംവളവുകളും; മസി
 NOT filed (N) മലപ്പുറം December 2026 ബിഎംഡബ്യു ഐ5 ഐഡബ്ല്യൂബി ഓഫറ: all free models failed: no usable answer from the models
+try (N) manual=False: കുറുമ്പത്തൂർ അയ്യപ്പൻവിളക്ക് ഇന്ന് | കുറുമ്പത്തൂർ അയ്യപ്പൻ വ
+NOT filed (N) മോക് ഡ്രിൽ നടത്തി പെരിന്തൽമണ്ണ ട്രോമാ കെയർ | പെരിന: all free models failed: no usable answer from the models
+try (N) manual=False: നാടുകാണി ചുരവും മുതുമല വനവും കോടമഞ്ഞും 36 കൊടുംവളവുകളും; മസി
+NOT filed (N) അറബിക് ഭാഷാ ദിനാഘോഷത്തിൽ ശില്പശാല | മൊറയൂർ വിഎച്ച്: all free models failed: no usable answer from the models
 NOT filed (N) കുറുമ്പത്തൂർ അയ്യപ്പൻവിളക്ക് ഇന്ന് | കുറുമ്പത്തൂർ : all free models failed: no usable answer from the models
 NOT filed (N) നാടുകാണി ചുരവും മുതുമല വനവും കോടമഞ്ഞും 36 കൊടുംവളവ: all free models failed: no usable answer from the models
 candidate loop ended: left R=0 K=0 N=0, tried={'R': 6, 'N': 15, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
