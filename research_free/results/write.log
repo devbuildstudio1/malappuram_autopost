@@ -1,9 +1,9 @@
 writing [R]: അടയ്ക്ക വ്യാപാരത്തിന്റെ മറവിൽ കടത്താൻ ശ്രമിച്ച അഞ്ചുലക്ഷം രൂ
 writing [N]: വിശ്വാസങ്ങൾ വ്യത്യസ്തം; സ്നേഹത്തിൽ ഒരുമിച്ച്... | കൈതക്കുണ്ട
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 writing [N]: ഹിന്ദി പഠനം ഒന്നാംക്ലാസ് മുതൽ ആരംഭിക്കണം- ഹം | ഒന്നാം ക്ലാസ്
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
@@ -30,28 +30,18 @@ dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
+    "message": "You exceeded your current quota, please chefail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
     "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+
 dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -148,39 +138,39 @@ fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mis
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (38 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5DQn7c7gQZCqcCqe9L"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (39 failures in a row): using Claude
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
 free models unavailable: free models not efficient (40 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58KJp2BbT2kaZaA6EW"}
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-writing [R]: മഞ്ചേരിയിൽ ഇതരസംസ്ഥാന തൊഴിലാളികൾക്ക് രക്ത പരിശോധന | Deepik
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58SEnPqjTzyCNoT2jd"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58Sb7sTiBnvNfeU2U9"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58Se6AaaCdDcuUWkqM"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5DXddEztjj7DNBYfFa"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5DXnYJxZBFpmAp9VFh"}
 writing [N]: ഏലംകുളം സർവീസ് സഹകരണ ബാങ്ക് അംഗങ്ങൾക്ക് 22.17 ശതമാനം ലാഭവിഹി
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed:writing [N]: ഫ്യൂച്ചറോൺ മെഗാ തൊഴിൽമേള | വള്ളിക്കുന്നിൽ ഫ്യൂച്ചറോൺ മെഗാ തൊ
- anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58TCaYN7GxkDhveuLs"}
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58Tgqqb3nwjrp97Db5"}
-writing [N]: വെളിച്ചമെത്തി; ഉദ്യാനപാതയ്ക്ക് പുതുജീവൻ | കോട്ടയ്ക്കൽ നഗരസഭ 
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58UC7XEvhFZ5b6mKvw"}
-writing [N]: സംസ്ഥാന സീനിയർ സോഫ്റ്റ്ബോൾ ചാമ്പ്യൻഷിപ്പ് തുടങ്ങി | സംസ്ഥാന 
-free models unavailable: free models not efficient (42 failures in a row): using Claude
+free models unavailable: free models not efficient (40 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5DYXSvfWxLSVZmGFSK"}
+writing [N]: ഫ്യൂച്ചറോൺ മെഗാ തൊഴിൽമേള | വള്ളിക്കുന്നിൽ ഫ്യൂച്ചറോൺ മെഗാ തൊ
+free models unavailable: free models not efficient (40 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5DZP3CsU8Dgkx88FNs"}
 writing [N]: റോഡപകടങ്ങളിൽ രാജ്യത്ത് നാലാമത് മലപ്പുറം! ഡൽഹി, ബെംഗളൂരുവിന് 
-free models unavailable: free models not efficient (42 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58Uk6tC1WSK4UmyCCr"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC58V2xNMHmc1sLnXR6P"}
+free models unavailable: free models not efficient (40 failures in a row): using Claude
+claude rewrite failed: writing [N]: വെളിച്ചമെത്തി; ഉദ്യാനപാതയ്ക്ക് പുതുജീവൻ | കോട്ടയ്ക്കൽ നഗരസഭ 
+anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5Da3inYkRgKU9UbCJ7"}
+free models unavailable: free models not efficient (40 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5DabDumwRd4yMKNBGU"}writing [N]: സംസ്ഥാന സീനിയർ സോഫ്റ്റ്ബോൾ ചാമ്പ്യൻഷിപ്പ് തുടങ്ങി | സംസ്ഥാന 
+
+free models unavailable: free models not efficient (40 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5Db6EXLXW2MKGCc6XA"}
+writing [R]: മഞ്ചേരിയിൽ ഇതരസംസ്ഥാന തൊഴിലാളികൾക്ക് രക്ത പരിശോധന | Deepik
+free models unavailable: free models not efficient (40 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiC5DcoAyTgAempr3XGSY"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 9 news waiting in the queue (written in priority order)
@@ -190,21 +180,21 @@ candidates waiting: 2 Manjeri, 0 Kondotty, 7 Malappuram; time left 29 min
 try (R) manual=False: അടയ്ക്ക വ്യാപാരത്തിന്റെ മറവിൽ കടത്താൻ ശ്രമിച്ച അഞ്ചുലക്ഷം രൂ
 try (N) manual=False: വിശ്വാസങ്ങൾ വ്യത്യസ്തം; സ്നേഹത്തിൽ ഒരുമിച്ച്... | കൈതക്കുണ്ട
 try (N) manual=False: ഹിന്ദി പഠനം ഒന്നാംക്ലാസ് മുതൽ ആരംഭിക്കണം- ഹം | ഒന്നാം ക്ലാസ്
-NOT filed (R) അടയ്ക്ക വ്യാപാരത്തിന്റെ മറവിൽ കടത്താൻ ശ്രമിച്ച അഞ്: all free models failed: no usable answer from the models
-try (R) manual=False: മഞ്ചേരിയിൽ ഇതരസംസ്ഥാന തൊഴിലാളികൾക്ക് രക്ത പരിശോധന | Deepik
-NOT filed (N) വിശ്വാസങ്ങൾ വ്യത്യസ്തം; സ്നേഹത്തിൽ ഒരുമിച്ച്... | : all free models failed: no usable answer from the models
-try (N) manual=False: ഏലംകുളം സർവീസ് സഹകരണ ബാങ്ക് അംഗങ്ങൾക്ക് 22.17 ശതമാനം ലാഭവിഹി
-NOT filed (R) മഞ്ചേരിയിൽ ഇതരസംസ്ഥാന തൊഴിലാളികൾക്ക് രക്ത പരിശോധ: all free models failed: no usable answer from the models
-try (N) manual=False: റോഡപകടങ്ങളിൽ രാജ്യത്ത് നാലാമത് മലപ്പുറം! ഡൽഹി, ബെംഗളൂരുവിന് 
 NOT filed (N) ഹിന്ദി പഠനം ഒന്നാംക്ലാസ് മുതൽ ആരംഭിക്കണം- ഹം | ഒന്: all free models failed: no usable answer from the models
-try (N) manual=False: ഫ്യൂച്ചറോൺ മെഗാ തൊഴിൽമേള | വള്ളിക്കുന്നിൽ ഫ്യൂച്ചറോൺ മെഗാ തൊ
+try (R) manual=False: മഞ്ചേരിയിൽ ഇതരസംസ്ഥാന തൊഴിലാളികൾക്ക് രക്ത പരിശോധന | Deepik
+NOT filed (R) അടയ്ക്ക വ്യാപാരത്തിന്റെ മറവിൽ കടത്താൻ ശ്രമിച്ച അഞ്: all free models failed: no usable answer from the models
+try (N) manual=False: ഏലംകുളം സർവീസ് സഹകരണ ബാങ്ക് അംഗങ്ങൾക്ക് 22.17 ശതമാനം ലാഭവിഹി
+NOT filed (N) വിശ്വാസങ്ങൾ വ്യത്യസ്തം; സ്നേഹത്തിൽ ഒരുമിച്ച്... | : all free models failed: no usable answer from the models
+try (N) manual=False: റോഡപകടങ്ങളിൽ രാജ്യത്ത് നാലാമത് മലപ്പുറം! ഡൽഹി, ബെംഗളൂരുവിന് 
 NOT filed (N) ഏലംകുളം സർവീസ് സഹകരണ ബാങ്ക് അംഗങ്ങൾക്ക് 22.17 ശതമാ: all free models failed: no usable answer from the models
-try (N) manual=False: വെളിച്ചമെത്തി; ഉദ്യാനപാതയ്ക്ക് പുതുജീവൻ | കോട്ടയ്ക്കൽ നഗരസഭ 
+try (N) manual=False: ഫ്യൂച്ചറോൺ മെഗാ തൊഴിൽമേള | വള്ളിക്കുന്നിൽ ഫ്യൂച്ചറോൺ മെഗാ തൊ
 NOT filed (N) ഫ്യൂച്ചറോൺ മെഗാ തൊഴിൽമേള | വള്ളിക്കുന്നിൽ ഫ്യൂച്ചറ: all free models failed: no usable answer from the models
+try (N) manual=False: വെളിച്ചമെത്തി; ഉദ്യാനപാതയ്ക്ക് പുതുജീവൻ | കോട്ടയ്ക്കൽ നഗരസഭ 
+NOT filed (N) റോഡപകടങ്ങളിൽ രാജ്യത്ത് നാലാമത് മലപ്പുറം! ഡൽഹി, ബെം: all free models failed: no usable answer from the models
 try (N) manual=False: സംസ്ഥാന സീനിയർ സോഫ്റ്റ്ബോൾ ചാമ്പ്യൻഷിപ്പ് തുടങ്ങി | സംസ്ഥാന 
 NOT filed (N) വെളിച്ചമെത്തി; ഉദ്യാനപാതയ്ക്ക് പുതുജീവൻ | കോട്ടയ്ക: all free models failed: no usable answer from the models
 NOT filed (N) സംസ്ഥാന സീനിയർ സോഫ്റ്റ്ബോൾ ചാമ്പ്യൻഷിപ്പ് തുടങ്ങി : all free models failed: no usable answer from the models
-NOT filed (N) റോഡപകടങ്ങളിൽ രാജ്യത്ത് നാലാമത് മലപ്പുറം! ഡൽഹി, ബെം: all free models failed: no usable answer from the models
+NOT filed (R) മഞ്ചേരിയിൽ ഇതരസംസ്ഥാന തൊഴിലാളികൾക്ക് രക്ത പരിശോധ: all free models failed: no usable answer from the models
 candidate loop ended: left R=0 K=0 N=0, tried={'R': 2, 'N': 7, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
