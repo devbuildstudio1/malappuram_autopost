@@ -1,10 +1,10 @@
-writing [N]: അവധിക്കാലം സക്രിയമാക്കി കുട്ടികൾ | തിരൂരങ്ങാടിയിൽ എൻ.എസ്.എസ്
-writing [N]: മലപ്പുറം സഹോദയ അധ്യാപക കലോത്സവം: തിരൂർ ബെഞ്ച്മാർക്കിന് ഓവറോൾ
 writing [N]: തൃക്കണ്ടിയൂർ അമ്പലക്കുളങ്ങര-പഴയ പോസ്റ്റോഫീസ് റോഡ് തകർന്നു | 
+writing [N]: മലപ്പുറം സഹോദയ അധ്യാപക കലോത്സവം: തിരൂർ ബെഞ്ച്മാർക്കിന് ഓവറോൾ
+writing [N]: അവധിക്കാലം സക്രിയമാക്കി കുട്ടികൾ | തിരൂരങ്ങാടിയിൽ എൻ.എസ്.എസ്
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
@@ -37,6 +37,11 @@ fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -52,11 +57,11 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -112,69 +117,63 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDwRGNGHrdBnrVTuq1oy"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDzTDp839NABp7VmjexH"}
 writing [R]: മഞ്ചേരി ക്രിസ്ത്യൻ യൂണിറ്റി സെന്ററിന്റെ ഐക്യ ക്രിസ്മസ് ആഘോഷം
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDwRHK4KgjQmBj5sYC7b"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDzTERqW73inYK5KrBFD"}
 writing [N]: മഹാമാഘമഹോത്സവം: നിളാ ശുചീകരണയജ്ഞം തുടങ്ങി | മഹാമാഘ മഹോത്സവം:
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDwRJDPLvTLX39FrLXnb"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDzTF1ZavqgcqKyrv8sZ"}
 writing [N]: തുള്ളലിലെ ഐശ്വര്യമുദ്ര | തുള്ളൽ കലാരംഗത്ത് ശ്രദ്ധേയയായി കലാമ
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDwRK5Un5DP9d7sCKeen"}
+free models unavailable: free models not efficient (37 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDzTFiEGgxay5Bnatg6p"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDwRPCGwcKuAZCn5RYsa"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDwRPLhdZJECVqhHQML9"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDzTLMnFUQbiwHVRYC8U"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiDzTLXhH9scmTtD4jhdH"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 7 news waiting in the queue (written in priority order)
-candidate filter: collected=6, checked earlier=1
+write round: 6 news waiting in the queue (written in priority order)
+candidate filter: collected=6
 to write: 1 Manjeri + 0 Kondotty + 5 other district candidates (max 200 + 200 + 200 stories)
 candidates waiting: 1 Manjeri, 0 Kondotty, 5 Malappuram; time left 29 min
 try (N) manual=False: അവധിക്കാലം സക്രിയമാക്കി കുട്ടികൾ | തിരൂരങ്ങാടിയിൽ എൻ.എസ്.എസ്
 try (N) manual=False: തൃക്കണ്ടിയൂർ അമ്പലക്കുളങ്ങര-പഴയ പോസ്റ്റോഫീസ് റോഡ് തകർന്നു | 
 try (N) manual=False: മലപ്പുറം സഹോദയ അധ്യാപക കലോത്സവം: തിരൂർ ബെഞ്ച്മാർക്കിന് ഓവറോൾ
-NOT filed (N) അവധിക്കാലം സക്രിയമാക്കി കുട്ടികൾ | തിരൂരങ്ങാടിയിൽ : all free models failed: no usable answer from the models
+NOT filed (N) മലപ്പുറം സഹോദയ അധ്യാപക കലോത്സവം: തിരൂർ ബെഞ്ച്മാർക്: all free models failed: no usable answer from the models
 try (R) manual=False: മഞ്ചേരി ക്രിസ്ത്യൻ യൂണിറ്റി സെന്ററിന്റെ ഐക്യ ക്രിസ്മസ് ആഘോഷം
 NOT filed (R) മഞ്ചേരി ക്രിസ്ത്യൻ യൂണിറ്റി സെന്ററിന്റെ ഐക്യ ക്രിസ: all free models failed: no usable answer from the models
 try (N) manual=False: മഹാമാഘമഹോത്സവം: നിളാ ശുചീകരണയജ്ഞം തുടങ്ങി | മഹാമാഘ മഹോത്സവം:
@@ -182,7 +181,7 @@ NOT filed (N) മഹാമാഘമഹോത്സവം: നിളാ ശുച
 try (N) manual=False: തുള്ളലിലെ ഐശ്വര്യമുദ്ര | തുള്ളൽ കലാരംഗത്ത് ശ്രദ്ധേയയായി കലാമ
 NOT filed (N) തുള്ളലിലെ ഐശ്വര്യമുദ്ര | തുള്ളൽ കലാരംഗത്ത് ശ്രദ്ധേ: all free models failed: no usable answer from the models
 NOT filed (N) തൃക്കണ്ടിയൂർ അമ്പലക്കുളങ്ങര-പഴയ പോസ്റ്റോഫീസ് റോഡ് : all free models failed: no usable answer from the models
-NOT filed (N) മലപ്പുറം സഹോദയ അധ്യാപക കലോത്സവം: തിരൂർ ബെഞ്ച്മാർക്: all free models failed: no usable answer from the models
+NOT filed (N) അവധിക്കാലം സക്രിയമാക്കി കുട്ടികൾ | തിരൂരങ്ങാടിയിൽ : all free models failed: no usable answer from the models
 candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 5, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
