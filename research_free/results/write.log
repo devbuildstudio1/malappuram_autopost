@@ -1,11 +1,161 @@
+writing [N]: ദേവസ്വം ബോർഡ് നിയമിച്ച 500 ജീവനക്കാർ മുങ്ങി; 10 വർഷത്തിന്റെ 
+writing [N]: ചെറുകുളമ്പ് - ബംഗ്ലാവ്കുന്ന് റോഡ് നാടിന് സമർപ്പിച്ചു | ചെറുക
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (18 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGhR2TjRvd1Xi6Fj9UJJ"}
+writing [N]: നിലാവ് വയോജന കലാമേള: വാർധക്യത്തിലും മങ്ങാത്ത കലാസന്ധ്യ | അമര
+free models unavailable: free models not efficient (18 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGhRAGn4oUefPJYbgDHg"}
+writing [N]: 'യഥാർഥ സമസ്ത ഞങ്ങളാണ്, ആരെങ്കിലും നൂറുവർഷം ആഘോഷിക്കുന്നുണ്ടെ
+free models unavailable: free models not efficient (18 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGhRBqnAVRzckEYMYdC1"}
+writing [N]: 'കേരളത്തിന് പിണറായിയെ മിസ് ചെയ്യുന്നു, അയ്യപ്പകോപത്തിൽ എരണംക
+free models unavailable: free models not efficient (18 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGhRDHbvK8pApHFD47rJ"}
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  numbers not found in the article: 000
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 5000 ('5000 പേർക്കുള്ള സ്പോട്ട് ബുക്കിങ്ങിൽ 7000 പേർ വന്നാൽ അധികമെത'); 7000 ('5000 പേർക്കുള്ള സ്പോട്ട് ബുക്കിങ്ങിൽ 7000 പേർ വന്നാൽ അധികമെത'); 10 ('ദേവസ്വം ബോർഡ് നിയമിച്ച 500 ജീവനക്കാർ മുങ്ങി; 10 വർഷത്തിന്റെ ')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (3 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiGhRmHhHSsLqXryXjZKL"}
+proofread skipped: free models not efficient (3 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 4 news waiting in the queue (written in priority order)
-candidate filter: checked earlier=4
-to write: 0 Manjeri + 0 Kondotty + 0 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 0 Malappuram; time left 29 min
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 0, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+write round: 35 news waiting in the queue (written in priority order)
+candidate filter: collected=24, not written=3, not written=2, not written=2, not written=1, already filed=1, not written=1, not written=1
+to write: 1 Manjeri + 0 Kondotty + 23 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 23 Malappuram; time left 29 min
+try (N) manual=False: അരിമണൽ വിശ്രമകേന്ദ്രം കാടുമൂടി; ലക്ഷങ്ങൾ പാഴായെന്ന് ആക്ഷേപം 
+try (R) manual=False: വർഷങ്ങളായുള്ള യാത്രാദുരിതത്തിന് പരിഹാരം ; നവീകരിച്ച ചന്ദനമില
+try (N) manual=False: യുഎഇയിൽ സ്വർണവില വീണ്ടും താഴേക്ക്; 22 കാരറ്റിന് 401 ദിർഹം, ഇ
+skip (R) similar to a filed story: വർഷങ്ങളായുള്ള യാത്രാദുരിതത്തിന് പരിഹാരം ; നവീകരിച്
+try (N) manual=False: സ്വർണവിലയിൽ ഇടിവ് തുടരുന്നു; പവന് ഒറ്റയടിയ്ക്ക് 840 രൂപ കുറഞ
+skip (N) could not open: അരിമണൽ വിശ്രമകേന്ദ്രം കാടുമൂടി; ലക്ഷങ്ങൾ പാഴായെന്ന [https://www.deepika.com/district-news/malappuram/centre-over] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
+try (N) manual=False: സ്വർണവില 90000ത്തിന് താഴെ വീഴുമോ അതോ 1.15 ലക്ഷം കടക്കുമോ?;ബാ
+skip (N) today's price is already filed: സ്വർണവില 90000ത്തിന് താഴെ വീഴുമോ അതോ 1.15 ലക്ഷം കട
+try (N) manual=False: ദേവസ്വം ബോർഡ് നിയമിച്ച 500 ജീവനക്കാർ മുങ്ങി; 10 വർഷത്തിന്റെ 
+skip (N) today's price is already filed: യുഎഇയിൽ സ്വർണവില വീണ്ടും താഴേക്ക്; 22 കാരറ്റിന് 40
+try (N) manual=False: ചെറുകുളമ്പ് - ബംഗ്ലാവ്കുന്ന് റോഡ് നാടിന് സമർപ്പിച്ചു | ചെറുക
+skip (N) similar to a filed story: സ്വർണവിലയിൽ ഇടിവ് തുടരുന്നു; പവന് ഒറ്റയടിയ്ക്ക് 84
+try (N) manual=False: സ്വർണവില കൂപ്പുകുത്തുന്നു; 16 ദിവസത്തിനിടെ കുറഞ്ഞത് 4,500 രൂ
+skip (N) today's price is already filed: സ്വർണവില കൂപ്പുകുത്തുന്നു; 16 ദിവസത്തിനിടെ കുറഞ്ഞത
+try (N) manual=False: സ്വർണവിലയിൽ ഇടിവ്; പവൻ വില വീണ്ടും 92,000 ത്തിൽ
+skip (N) today's price is already filed: സ്വർണവിലയിൽ ഇടിവ്; പവൻ വില വീണ്ടും 92,000 ത്തിൽ
+try (N) manual=False: ഇടിവ് തുടർക്കഥ; സ്വർണവിലയിൽ ഇന്ന് പവന് 840 രൂപ കുറഞ്ഞു, വരും
+skip (N) similar to a filed story: ഇടിവ് തുടർക്കഥ; സ്വർണവിലയിൽ ഇന്ന് പവന് 840 രൂപ കുറ
+try (N) manual=False: സ്വർണവില ഇടിയുമ്പോൾ പണയസ്വർണം നഷ്ടപ്പെടാതിരിക്കണോ?; ലേലം ഒഴി
+skip (N) today's price is already filed: സ്വർണവില ഇടിയുമ്പോൾ പണയസ്വർണം നഷ്ടപ്പെടാതിരിക്കണോ?
+try (N) manual=False: എണ്ണവില കുതിക്കുന്നു; സ്വർണവില മൂന്നാഴ്ചത്തെ താഴ്ന്ന നിലയിൽ 
+NOT filed (N) ചെറുകുളമ്പ് - ബംഗ്ലാവ്കുന്ന് റോഡ് നാടിന് സമർപ്പിച്: all free models failed: no usable answer from the models
+try (N) manual=False: പൊന്നിൽ കണ്ണുവെക്കാം, മോഹിച്ചതെല്ലാം വാങ്ങാം; ഡിസംബർ 22-ലെ സ
+skip (N) today's price is already filed: പൊന്നിൽ കണ്ണുവെക്കാം, മോഹിച്ചതെല്ലാം വാങ്ങാം; ഡിസം
+try (N) manual=False: സ്വർണവിലയിൽ ഇന്ന് തകർച്ച; 38160 രൂപയ്ക്കും ഒരു പവൻ കിട്ടും..
+skip (N) today's price is already filed: സ്വർണവിലയിൽ ഇന്ന് തകർച്ച; 38160 രൂപയ്ക്കും ഒരു പവൻ
+try (N) manual=False: സ്വർണവില ഇന്ന് (22 ഡിസംബർ 2026): പവന് ₹840 കുറഞ്ഞു; ഒരു പവന്
+skip (N) today's price is already filed: എണ്ണവില കുതിക്കുന്നു; സ്വർണവില മൂന്നാഴ്ചത്തെ താഴ്ന
+try (N) manual=False: ഒരു ഗ്രാമിന് 2000 രൂപ കൂടും... പവന് 16000 രൂപ!! 2027 ൽ സ്വർണ
+skip (N) today's price is already filed: ഒരു ഗ്രാമിന് 2000 രൂപ കൂടും... പവന് 16000 രൂപ!! 20
+try (N) manual=False: ഒറ്റയടിക്ക് 840 രൂപ ഇടിഞ്ഞു; സ്വർണവില 93,000ൽ താഴെ
+skip (N) today's price is already filed: ഒറ്റയടിക്ക് 840 രൂപ ഇടിഞ്ഞു; സ്വർണവില 93,000ൽ താഴെ
+try (N) manual=False: ഇന്നും ആശ്വാസം; സംസ്ഥാനത്തെ സ്വർണ വിലയിൽ ഇടിവ്, കുറഞ്ഞത് ₹ 8
+skip (N) similar to a filed story: ഇന്നും ആശ്വാസം; സംസ്ഥാനത്തെ സ്വർണ വിലയിൽ ഇടിവ്, കു
+try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ ഇടിവ് തുടരുന്നു; 3600 ഡോളർ നിലവാരത്ത
+skip (N) today's price is already filed: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ ഇടിവ് തുടരുന്നു; 3600 ഡോളർ
+try (N) manual=False: നിലാവ് വയോജന കലാമേള: വാർധക്യത്തിലും മങ്ങാത്ത കലാസന്ധ്യ | അമര
+NOT filed (N) നിലാവ് വയോജന കലാമേള: വാർധക്യത്തിലും മങ്ങാത്ത കലാസന: all free models failed: no usable answer from the models
+try (N) manual=False: 'യഥാർഥ സമസ്ത ഞങ്ങളാണ്, ആരെങ്കിലും നൂറുവർഷം ആഘോഷിക്കുന്നുണ്ടെ
+NOT filed (N) 'യഥാർഥ സമസ്ത ഞങ്ങളാണ്, ആരെങ്കിലും നൂറുവർഷം ആഘോഷിക്: all free models failed: no usable answer from the models
+try (N) manual=False: സമസ്ത: മൂന്ന് മദ്രസകൾക്ക് അംഗീകാരം | സമസ്ത മൂന്ന് പുതിയ മദ്ര
+skip (N) similar to a filed story: സമസ്ത: മൂന്ന് മദ്രസകൾക്ക് അംഗീകാരം | സമസ്ത മൂന്ന് 
+try (N) manual=False: ദേശീയ സരസ് മേള ഇന്നുമുതൽ; 300 ഉൽപ്പന്ന പ്രദർശന വിപണന സ്റ്റാള
+skip (N) could not open: ദേശീയ സരസ് മേള ഇന്നുമുതൽ; 300 ഉൽപ്പന്ന പ്രദർശന വിപ [https://www.deshabhimani.com/News/kerala/300-stalls-and-cult] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/News/kerala/30
+try (N) manual=False: 'കേരളത്തിന് പിണറായിയെ മിസ് ചെയ്യുന്നു, അയ്യപ്പകോപത്തിൽ എരണംക
+NOT filed (N) 'കേരളത്തിന് പിണറായിയെ മിസ് ചെയ്യുന്നു, അയ്യപ്പകോപത: all free models failed: no usable answer from the models
+NOT filed (N) ദേവസ്വം ബോർഡ് നിയമിച്ച 500 ജീവനക്കാർ മുങ്ങി; 10 വർ: not Malappuram district news (the story's first lines name another place and no Malappuram place)
+skip (N) could not open: സ്വർണവില ഇന്ന് (22 ഡിസംബർ 2026): പവന് ₹840 കുറഞ്ഞു [https://metrojournalonline.com/kerala/kerala-gold-rate-today] HTTPSConnectionPool(host='metrojournalonline.com', port=443): Max retries exceed
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 23, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 0 news waiting to be written 
+queue: 8 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":18} 
 stories: 0
