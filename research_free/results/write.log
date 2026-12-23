@@ -1,14 +1,105 @@
+writing [N]: മലപ്പുറം ജില്ലാ പോലീസ് മേധാവിക്ക് കിട്ടിയ രഹസ്യ വിവരം; നിമിഷ
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+writing [N]: 'ആറുവർഷം വളർത്തിയ താടിയും ചുവന്ന കുപ്പായവും'; ക്രിസ്മസ് കാലത
+free models unavailable: free models not efficient (4 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJb7bA46R36fyTL2YWqe"}
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  numbers not found in the article: 500
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (20s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  numbers not found in the article: 500
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 24 ('കോയമ്പത്തൂർ കരൂർ കാമരാജപുരം സ്വദേശി കാർത്തിക് ബാലസുബ്രഹ്മണ്യ'); 32 ('കോയമ്പത്തൂർ കരൂർ കാമരാജപുരം സ്വദേശി കാർത്തിക് ബാലസുബ്രഹ്മണ്യ')
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (10 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJbA2BFMH2ZBebRitE8Y"}
+proofread skipped: free models not efficient (10 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 1 news waiting in the queue (written in priority order)
-candidate filter: collected=1
-to write: 0 Manjeri + 0 Kondotty + 1 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 1 Malappuram; time left 29 min
+write round: 27 news waiting in the queue (written in priority order)
+candidate filter: collected=11, not written=4, not written=3, already filed=2, not written=2, not written=2, not written=1, not written=1, not written=1
+to write: 0 Manjeri + 0 Kondotty + 11 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 11 Malappuram; time left 29 min
+try (N) manual=False: മലപ്പുറം ജില്ലാ പോലീസ് മേധാവിക്ക് കിട്ടിയ രഹസ്യ വിവരം; നിമിഷ
+try (N) manual=False: രണ്ട് ദിവസത്തെ ഇടിവിന് പിന്നാലെ സ്വർണവിലയിൽ നേരിയ വർധന; ഇന്ന
+try (N) manual=False: രൂപ വീണു, പൊന്ന് കയറി; സ്വർണവിലയിൽ വർധന, 2027ൽ കുതിക്കുമെന്ന
+skip (N) today's price is already filed: രൂപ വീണു, പൊന്ന് കയറി; സ്വർണവിലയിൽ വർധന, 2027ൽ കുത
+try (N) manual=False: പണപ്പെരുപ്പ ആശങ്കകൾ വീണ്ടും ശക്തമായി; സ്വർണവില തുടർച്ചയായ മൂ
+skip (N) today's price is already filed: പണപ്പെരുപ്പ ആശങ്കകൾ വീണ്ടും ശക്തമായി; സ്വർണവില തുട
+try (N) manual=False: സ്വർണവില തിരിച്ചുകയറുന്നു; രാജ്യാന്തര വിപണിയിൽ കണ്ണുനട്ട് നി
+skip (N) today's price is already filed: സ്വർണവില തിരിച്ചുകയറുന്നു; രാജ്യാന്തര വിപണിയിൽ കണ്
 try (N) manual=False: സ്വർണവില ഇന്ന് (23 ഡിസംബർ 2026): പവന് ₹160 കൂടി; ഒരു പവന് ₹9
-skip (N) could not open: സ്വർണവില ഇന്ന് (23 ഡിസംബർ 2026): പവന് ₹160 കൂടി; ഒ [https://metrojournalonline.com/kerala/kerala-gold-rate-today] HTTPSConnectionPool(host='metrojournalonline.com', port=443): Max retries exceed
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 1, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+skip (N) today's price is already filed: രണ്ട് ദിവസത്തെ ഇടിവിന് പിന്നാലെ സ്വർണവിലയിൽ നേരിയ 
+try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ ഇടിവ്. ഒരു പവൻ സ്വർണത്തിന് ഇന്ന് 
+skip (N) similar to a filed story: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ ഇടിവ്. ഒരു പവൻ സ്വർണത്ത
+try (N) manual=False: സ്വർണവില കേരളത്തിൽ കൂടി; വിദേശത്ത് ഇടിഞ്ഞു, പുതുവർഷത്തിൽ കുത
+skip (N) today's price is already filed: സ്വർണവില കേരളത്തിൽ കൂടി; വിദേശത്ത് ഇടിഞ്ഞു, പുതുവർ
+try (N) manual=False: ദിവസങ്ങൾക്ക് ശേഷം സംസ്ഥാനത്ത് സ്വർണ വിലയിൽ നേരിയ വിലക്കയറ്റം
+skip (N) today's price is already filed: ദിവസങ്ങൾക്ക് ശേഷം സംസ്ഥാനത്ത് സ്വർണ വിലയിൽ നേരിയ വ
+try (N) manual=False: വിട്ടുതരാതെ സ്വർണവില, വീണ്ടും കൂടി; ഡിസംബർ 23-ലെ നിരക്ക് | K
+skip (N) today's price is already filed: സ്വർണവില ഇന്ന് (23 ഡിസംബർ 2026): പവന് ₹160 കൂടി; ഒ
+try (N) manual=False: 'ആറുവർഷം വളർത്തിയ താടിയും ചുവന്ന കുപ്പായവും'; ക്രിസ്മസ് കാലത
+skip (N) today's price is already filed: വിട്ടുതരാതെ സ്വർണവില, വീണ്ടും കൂടി; ഡിസംബർ 23-ലെ ന
+NOT filed (N) 'ആറുവർഷം വളർത്തിയ താടിയും ചുവന്ന കുപ്പായവും'; ക്രി: all free models failed: no usable answer from the models
+NOT filed (N) മലപ്പുറം ജില്ലാ പോലീസ് മേധാവിക്ക് കിട്ടിയ രഹസ്യ വി: duplicate after write
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 11, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 1 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":1} 
+queue: 2 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":16} 
 stories: 0
