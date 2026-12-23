@@ -104,6 +104,12 @@ class LearnedPriority(unittest.TestCase):
             self.assertGreater(learned.boost(h), learned.boost("ചങ്ങരംകുളത്ത് പുതിയ ബസ് സ്റ്റാൻഡ്"))
         finally:
             learned.load = real_load
+        # 18 Dec: a headline naming the person by role / age (our most viral reels) ranks above the same news without one
+        for h in ("മേലാറ്റൂരിൽ സ്കൂട്ടറും കാറും കൂട്ടിയിടിച്ചു സംഗീത അധ്യാപകൻ മരിച്ചു", "ചങ്ങരംകുളത്ത് തട്ടിപ്പ്: 18കാരൻ പിടിയിൽ",
+                  "അങ്ങാടിപ്പുറത്ത് 4 വയസ്സുകാരൻ ചികിത്സയിൽ", "കക്കോവിൽ 9-ാം ക്ലാസ് വിദ്യാർഥിയെ മർദിച്ചു"):
+            self.assertTrue(learned.has_person(h), h)
+        for h in ("മലപ്പുറം മലയോര മേഖലയിൽ നവംബർ 19ന് ഹർത്താൽ", "നിലമ്പൂർ ബൈപാസ്: 30 മീറ്റർ വീതിയിൽ നാലുവരിപ്പാത"):
+            self.assertFalse(learned.has_person(h), h)
         rows = [{"caption": "🚨 %s 18കാരൻ പിടിയിൽ" % i, "rel": 9} for i in range(6)] + [{"caption": "📢 സെമിനാർ %s" % i, "rel": 1} for i in range(20)]
         self.assertIn("പിടിയ", learned.viral_words(rows))
         self.assertNotIn("സെമിന", learned.viral_words(rows))

@@ -72,11 +72,21 @@ def load():
 
 def boost(text):
     """score adjustment for a candidate headline from its topic's measured performance (weights are already clamped by insights.py),
-    plus +0.5 for each word it shares with our viral reels (viral_hits, at most +1.5)"""
+    plus +0.5 for each word it shares with our viral reels (viral_hits, at most +1.5), plus +0.5 when it names a person by role / age"""
     t = topic(text)
     w = (load().get("topic_weight") or {}).get(t)
     base = float(w) if w is not None else PRIOR.get(t, 0.0)
-    return base + min(1.5, 0.5 * viral_hits(text))
+    return base + min(1.5, 0.5 * viral_hits(text)) + (0.5 if has_person(text) else 0.0)
+
+
+# owner 18 Dec 'do the viral reel': Malappuram crime / accident headlines that name the person by role or age ('സംഗീത അധ്യാപകൻ മരിച്ചു',
+# '18കാരൻ പിടിയിൽ', '4 വയസ്സുകാരൻ') averaged about 3x the likes of the rest (crime 32.6 vs 11.4, accident 47.9 vs 14.3; 450 reels)
+PERSON = re.compile(r"\d+\s*(?:-ാം\s*ക്ലാസ|കാര|വയസ്സ)|വയസ്സുകാര|വയസ്സുള്ള|വിദ്യാർ[ഥത്ഥ]|അധ്യാപക|യുവാവ|യുവതി|യുവാക്ക|"
+                    r"വയോധിക|കുട്ടി|ദമ്പതി|വീട്ടമ്മ|ഡ്രൈവർ")
+
+
+def has_person(text):
+    return bool(PERSON.search(text or ""))
 
 
 # ---- owner 25 Nov 'post reels similar to the ones that went viral'. The viral reels of 16-24 Nov (185, 141, 138, 98, 95, 91 likes
