@@ -110,6 +110,16 @@ class LearnedPriority(unittest.TestCase):
             self.assertTrue(learned.has_person(h), h)
         for h in ("മലപ്പുറം മലയോര മേഖലയിൽ നവംബർ 19ന് ഹർത്താൽ", "നിലമ്പൂർ ബൈപാസ്: 30 മീറ്റർ വീതിയിൽ നാലുവരിപ്പാത"):
             self.assertFalse(learned.has_person(h), h)
+        # 23 Dec: train service news (our most liked December reel) has its own never-skipped topic; 'കൊല്ലത്ത്' is not murder;
+        # crime against a student is crime, not education (a skipped topic); 'പിടിച്ച്' is not a vehicle hitting someone
+        for h, t in (("കൊല്ലത്ത് നിന്ന് നിലമ്പൂരിലേക്ക് ഇനി ഒറ്റ ട്രെയിൻ; മെമു കോച്ചുകൾ 16 ആക്കി", "train_service"),
+                     ("എറണാകുളം മെമു കോട്ടയത്തേക്ക് നീട്ടുന്നു", "train_service"),
+                     ("ട്രെയിൻ വഴി 34 കിലോ കഞ്ചാവ് കടത്തിയ കേസിൽ പ്രധാനി അറസ്റ്റിൽ", "crime"),
+                     ("കക്കോവിൽ 9-ാം ക്ലാസ് വിദ്യാർഥിയെ ഹെഡ്മാസ്റ്റർ മർദിച്ചതായി പരാതി", "crime"),
+                     ("നിലമ്പൂരിൽ വിദ്യാർഥിനിയെ ഉപദ്രവിക്കാൻ ശ്രമിച്ച പരിശീലകനെതിരെ കേസെടുത്തു", "crime"),
+                     ("ആനമങ്ങാട് സ്കൂട്ടറിന് പിന്നിൽ ബസിടിച്ച് ഒൻപതുവയസ്സുകാരന് ദാരുണാന്ത്യം", "accident"),
+                     ("മോഷ്ടാവിനെ നാട്ടുകാർ പിടിച്ച് പോലീസിൽ ഏൽപ്പിച്ചു", "crime")):
+            self.assertEqual(learned.topic(h), t, h)
         rows = [{"caption": "🚨 %s 18കാരൻ പിടിയിൽ" % i, "rel": 9} for i in range(6)] + [{"caption": "📢 സെമിനാർ %s" % i, "rel": 1} for i in range(20)]
         self.assertIn("പിടിയ", learned.viral_words(rows))
         self.assertNotIn("സെമിന", learned.viral_words(rows))

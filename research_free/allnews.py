@@ -74,7 +74,10 @@ QUERIES = ["മലപ്പുറം", "മഞ്ചേരി", "തിരൂർ
            # owner 18 Nov: more Manjeri 360 reels - the places around Manjeri, and Manjeri news of the kinds our reels do best with
            # (crime, accidents, the medical college / hospitals; poster/insights.py -> learned.json best_topics)
            "പാണ്ടിക്കാട്", "എടവണ്ണ", "ആനക്കയം", "തൃക്കലങ്ങോട്", "കാവനൂർ", "പൂക്കോട്ടൂർ", "കാരക്കുന്ന്", "മങ്കട",
-           "മഞ്ചേരി പോലീസ്", "മഞ്ചേരി അപകടം", "മഞ്ചേരി മെഡിക്കൽ കോളജ്", "മഞ്ചേരി നഗരസഭ", "Pandikkad", "Edavanna"]
+           "മഞ്ചേരി പോലീസ്", "മഞ്ചേരി അപകടം", "മഞ്ചേരി മെഡിക്കൽ കോളജ്", "മഞ്ചേരി നഗരസഭ", "Pandikkad", "Edavanna",
+           # owner 23 Dec: train service news was our most liked December reel (learned.TOPICS train_service)
+           "നിലമ്പൂർ ട്രെയിൻ", "നിലമ്പൂർ മെമു", "ഷൊർണൂർ നിലമ്പൂർ", "തിരൂർ ട്രെയിൻ", "കുറ്റിപ്പുറം ട്രെയിൻ", "പരപ്പനങ്ങാടി ട്രെയിൻ",
+           "അങ്ങാടിപ്പുറം റെയിൽവേ", "Nilambur train"]
 # every outlet is also searched on its own (so a channel like MediaOne or Twentyfour is never missed)
 SITES = {"മാതൃഭൂമി": "mathrubhumi.com", "മനോരമ": "manoramaonline.com", "മാധ്യമം": "madhyamam.com", "ദേശാഭിമാനി": "deshabhimani.com",
          "കേരള കൗമുദി": "keralakaumudi.com", "സുപ്രഭാതം": "suprabhaatham.com", "ചന്ദ്രിക": "chandrikadaily.com", "സിറാജ്": "sirajlive.com",
