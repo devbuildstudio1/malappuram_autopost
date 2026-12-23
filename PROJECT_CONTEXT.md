@@ -82,9 +82,10 @@ python3 tools/repost.py MP-158                   # (Actions: repost) post a reel
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-26 | `0ffa12d` | Keep the writer going when the main free models run out |
-| 2026-11-26 | `676fc3e` | ig probe output |
-| 2026-11-26 | `34f38b2` | Heartbeat |
-| 2026-11-25 | `ed6f001` | Heartbeat |
-| 2026-11-25 | `81f005c` | Pick stories like our viral reels first (learned viral_words) |
+| 2026-12-23 | `df4f79e` | Rank viral-style reels: person-in-hook, train_service topic, tagger fixes |
+| 2026-12-23 | `6d53ed1` | Name the person by role/age in the hook, like our viral reels |
+| 2026-12-22 | `633ae79` | Heartbeat |
+| 2026-12-22 | `b401352` | Heartbeat |
+| 2026-12-21 | `9933268` | Heartbeat |
+| 2026-12-21 | `f840ee9` | Heartbeat |
 <!-- recent-changes:end -->
