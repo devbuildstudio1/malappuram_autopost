@@ -1,24 +1,81 @@
+writing [N]: ജില്ലയിൽ ക്ഷീരസാന്ത്വനം പദ്ധതി  | Deepika | The Largest Read
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiNms137Jizf8b1fcVAy9"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 6 news waiting in the queue (written in priority order)
-candidate filter: collected=6
-to write: 0 Manjeri + 0 Kondotty + 6 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 6 Malappuram; time left 29 min
+write round: 19 news waiting in the queue (written in priority order)
+candidate filter: collected=7, already filed=2, not written=2, not written=2, not written=2, not written=1, not written=1, not written=1, not written=1
+to write: 1 Manjeri + 0 Kondotty + 6 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 6 Malappuram; time left 29 min
+try (R) manual=False: ‘നിന്റെ താർ ജീപ്പ് ഓടിക്കാൻ തരുമോ?’: യാത്രയ്ക്കിടെ ആക്രമണം; 
+try (N) manual=False: ജില്ലയിൽ ക്ഷീരസാന്ത്വനം പദ്ധതി  | Deepika | The Largest Read
 try (N) manual=False: ‘പോരാടിയവരുടെ വേദന മറക്കരുത്’; അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻ
-try (N) manual=False: ആശ്വാസത്തിന് വകയുണ്ടോ? ക്രിസ്മസ് ദിനത്തിൽ സ്വർണവിലയിൽ മാറ്റം
-try (N) manual=False: ക്രിസ്മസ് ദിനത്തിൽ സ്വർണവില കൂടി; നിരക്കുകൾ ഇങ്ങനെ
 skip (N) could not open: ‘പോരാടിയവരുടെ വേദന മറക്കരുത്’; അജിത് കുമാറിന്റെ സസ [https://www.twentyfournews.com/2026/12/25/youth-league-again] 403 Client Error: Forbidden for url: https://www.twentyfournews.com/2026/12/25/y
-try (N) manual=False: സംസ്ഥാനത്തെ സ്വർണവിലയിൽ വർദ്ധനവ്: പവന് ഇന്ന് ഒറ്റയടിക്ക് 640
-skip (N) could not open: ക്രിസ്മസ് ദിനത്തിൽ സ്വർണവില കൂടി; നിരക്കുകൾ ഇങ്ങനെ [https://www.twentyfournews.com/2026/12/25/gold-rate-kerala-d] 403 Client Error: Forbidden for url: https://www.twentyfournews.com/2026/12/25/g
-try (N) manual=False: 'ഡെപ്യൂട്ടി ഡയറക്ടർ' ചമഞ്ഞ് പണം തട്ടാൻ ശ്രമം; വ്യാജനെ കുടുക്
-skip (N) could not open: ആശ്വാസത്തിന് വകയുണ്ടോ? ക്രിസ്മസ് ദിനത്തിൽ സ്വർണവില [https://www.keralakaumudi.com/news-360/business/kerala-gold-] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news-360/busi
-try (N) manual=False: എൻസിപി കേരള ഘടകം നേതാക്കൾ മുസ്ലീം ലീഗിലേക്ക്; ഇന്ന് പാണക്കാട
-skip (N) could not open: 'ഡെപ്യൂട്ടി ഡയറക്ടർ' ചമഞ്ഞ് പണം തട്ടാൻ ശ്രമം; വ്യാ [https://www.keralakaumudi.com/case-diary/kerala/malappuram-f] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/case-diary/ke
-skip (N) could not open: എൻസിപി കേരള ഘടകം നേതാക്കൾ മുസ്ലീം ലീഗിലേക്ക്; ഇന്ന [https://www.twentyfournews.com/2026/12/25/ncp-kerala-leaders] 403 Client Error: Forbidden for url: https://www.twentyfournews.com/2026/12/25/n
-skip (N) could not open: സംസ്ഥാനത്തെ സ്വർണവിലയിൽ വർദ്ധനവ്: പവന് ഇന്ന് ഒറ്റയ [https://timeskerala.com/kerala/kerala-gold-price-rises-by-64] 429 Client Error: Too Many Requests for url: https://timeskerala.com/kerala/kera
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 6, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+try (N) manual=False: ക്രിസ്മസ് ദിനത്തിലും സ്വർണവിലയിൽ കുതിപ്പ്; ഒരു പവൻ വാങ്ങാൻ ഇ
+skip (N) today's price is already filed: ക്രിസ്മസ് ദിനത്തിലും സ്വർണവിലയിൽ കുതിപ്പ്; ഒരു പവൻ
+try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവില വീണ്ടും ഉയർന്നു
+skip (R) similar to a filed story: ‘നിന്റെ താർ ജീപ്പ് ഓടിക്കാൻ തരുമോ?’: യാത്രയ്ക്കിടെ
+try (N) manual=False: ആഭരണപ്രേമികൾക്ക് നിരാശ; തുടർച്ചയായ മൂന്നാം ദിവസവും സ്വർണവില 
+skip (N) today's price is already filed: ആഭരണപ്രേമികൾക്ക് നിരാശ; തുടർച്ചയായ മൂന്നാം ദിവസവും
+try (N) manual=False: ഭിന്നശേഷിക്കാരുമായി സ്നേഹസംവാദം സംഘടിപ്പിച്ചു
+skip (N) today's price is already filed: സംസ്ഥാനത്ത് സ്വർണവില വീണ്ടും ഉയർന്നു
+skip (N) similar to a filed story: ഭിന്നശേഷിക്കാരുമായി സ്നേഹസംവാദം സംഘടിപ്പിച്ചു
+NOT filed (N) ജില്ലയിൽ ക്ഷീരസാന്ത്വനം പദ്ധതി  | Deepika | The La: all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 6, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 6 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":6} 
+queue: 2 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":12} 
 stories: 0
