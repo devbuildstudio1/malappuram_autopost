@@ -1,27 +1,35 @@
-writing [R]: മഞ്ചേരി December 2026 എംജി ഹെക്റ്റർ tomahawk phev ഓഫറുകൾ-എട്
+writing [R]: ഇത് സ്വന്തം ‘ഫാമിലി ക്ലിനിക്’! ഒരു വീട്ടിലെ അംഗങ്ങളായ 7 ഡോക്
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.8-flash (54s)
+attempt 1 gemini/gemini-3.8-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 4 ('അഷ്റഫ് ദമ്പതികളുടെ 4 മക്കളും മരുമക്കളുമടങ്ങിയതാണ് ഈ ഡോക്ടർ ക')
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3.8-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
-ok gemini/gemini-3.6-flash (37s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  reel_script has 42 words; need 45-75 (the key facts once each, in about 40 seconds; every other detail goes in the caption's 📰 പൂർണ വിവരം block)
+fail gemini/gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.7-flash
+ok gemini/gemini-3.6-flash (23s)
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (21s)
+factcheck by gemini/gemini-3.6-flash: 0 problems
+attempt 2 gemini/gemini-3.6-flash: 0 problems
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (15s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -44,168 +52,69 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (6s)
-attempt 2 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 8 problems
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Caption gives a specific date (ഡിസംബർ 26) which is not mentioned in the article; the article only says the inauguration is tomorrow, not the exact date.
+proofread rejected (1 problems)
+  fact-check: Caption gives a specific date (ഡിസംബർ 26) which is not mentioned in the article; the article only says the inauguration is tomorrow, not the exact date.
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (6s)
-attempt 3 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+ok groq/openai/gpt-oss-120b (2s)
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (6s)
-attempt 4 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (6s)
-attempt 5 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (7s)
-attempt 6 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (7s)
-attempt 7 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (8s)
-attempt 8 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (7s)
-attempt 9 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (2s)
-attempt 10 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiN98syqgZJZc5UzcvcKH"}
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (3s)
-proofread rejected (10 problems)
-  missing key: malayalam_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: post_to
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (10s)
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (22s)
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: False The image shows a standard MG dealership lot at night rather than an official news announcement or promotional event, an
+image match: False The photo is an AI-generated image showing gibberish banner text ('PIDA HEALTH CARE') and unnatural medical items, rathe
+image match check unavailable: gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.7-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-images made: 3 for 'December 2026 offers announced for MG He'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-1409","first":"MP-1051"}
+image match: False The image is a generic healthcare stock/AI illustration and does not show the seven doctors or their home clinic in Anak
+image match: False The photo is a generic close-up image of medical equipment (stethoscope, test tubes) on a desk, showing no seven doctors
+images made: 3 for 'Seven doctors from same family to open c'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-1511","first":"MP-1052"}
 posting job started at once
+write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 4 news waiting in the queue (written in priority order)
-candidate filter: collected=3, checked earlier=1
-to write: 1 Manjeri + 0 Kondotty + 2 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 2 Malappuram; time left 29 min
+write round: 28 news waiting in the queue (written in priority order)
+candidate filter: collected=17, not written=2, not written=2, not written=2, already filed=1, not written=1, not written=1, not written=1, not written=1
+to write: 3 Manjeri + 0 Kondotty + 14 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 3 Manjeri, 0 Kondotty, 14 Malappuram; time left 29 min
+try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ കുതിപ്പ് തുടരുന്നു; 22 കാരറ്റ് പവന് 
+try (N) manual=False: കഞ്ചാവുമായി ബീച്ചിലെത്തി; മലപ്പുറം സ്വദേശി പിടിയിൽ | Deepika
+try (N) manual=False: ക്രിസ്മസ് ദിനത്തിലും ആശ്വാസമില്ല; സ്വർണവില കുതിപ്പിൽ തുടരുന്
+skip (N) today's price is already filed: ക്രിസ്മസ് ദിനത്തിലും ആശ്വാസമില്ല; സ്വർണവില കുതിപ്പ
+try (N) manual=False: ദുബൈയിൽ സ്വർണവിലയിൽ നേരിയ തിരിച്ചുകയറ്റം; 22 കാരറ്റിന് 406 ദ
+skip (N) could not open: കഞ്ചാവുമായി ബീച്ചിലെത്തി; മലപ്പുറം സ്വദേശി പിടിയിൽ [https://www.deepika.com/kerala/police-case/ganja-arrest/man-] 403 Client Error: Forbidden for url: https://www.deepika.com/kerala/police-case/
+try (N) manual=False: ക്രിസ്മസ് ദിനത്തിലും ഉയർന്ന് സ്വർണവില; പവന് 200 രൂപ കൂടി
+skip (N) today's price is already filed: ക്രിസ്മസ് ദിനത്തിലും ഉയർന്ന് സ്വർണവില; പവന് 200 രൂ
+try (N) manual=False: പണം തട്ടാൻ ഡെപ്യൂട്ടി ഡയറക്ടർ ബോർഡ് വെച്ച് യാത്ര; ‘അക്ഷരത്തെ
+skip (N) similar to a filed story: പണം തട്ടാൻ ഡെപ്യൂട്ടി ഡയറക്ടർ ബോർഡ് വെച്ച് യാത്ര; 
+try (N) manual=False: ആഭരണപ്രേമികൾക്ക് വീണ്ടും തിരിച്ചടി; സ്വർണവില തുടർച്ചയായ മൂന്
+skip (N) today's price is already filed: ദുബൈയിൽ സ്വർണവിലയിൽ നേരിയ തിരിച്ചുകയറ്റം; 22 കാരറ്
 try (N) manual=False: സ്വർണവില ക്രിസ്മസ് ദിനത്തിലും കുതിച്ചു; അടുത്ത ആഴ്ചയോടെ വില 
-try (R) manual=False: മഞ്ചേരി December 2026 എംജി ഹെക്റ്റർ tomahawk phev ഓഫറുകൾ-എട്
-try (N) manual=False: വൻ കുതിപ്പിൽ സ്വർണം; ഇനിയൊരു തിരിച്ചുപോക്കില്ലേ? ഡിസംബർ 24-
 skip (N) today's price is already filed: സ്വർണവില ക്രിസ്മസ് ദിനത്തിലും കുതിച്ചു; അടുത്ത ആഴ്
+try (N) manual=False: കേരളത്തിൽ സ്വർണവില കൂടി; പവന് 93,120 രൂപയിലെത്തി
+skip (N) similar to a filed story: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ കുതിപ്പ് തുടരുന്നു; 22 കാര
+try (N) manual=False: 2026 ൽ സ്വർണവില ഇടിഞ്ഞത് 41000 രൂപയോളം:  നിക്ഷേപകരുടെ നെഞ്ചി
+skip (N) today's price is already filed: ആഭരണപ്രേമികൾക്ക് വീണ്ടും തിരിച്ചടി; സ്വർണവില തുടർച
+try (R) manual=False: കേന്ദ്ര വനം-പരിസ്ഥിതി മന്ത്രാലയം ഡെപ്യൂട്ടി ഡയറക്ടർ ചമഞ്ഞ് ത
+skip (N) today's price is already filed: കേരളത്തിൽ സ്വർണവില കൂടി; പവന് 93,120 രൂപയിലെത്തി
+try (R) manual=False: കേന്ദ്ര സർക്കാർ ഉദ്യോഗസ്ഥൻ ചമഞ്ഞ് തട്ടിപ്പ്, ബീക്കൺ ലൈറ്റുമാ
+skip (R) similar to a filed story: കേന്ദ്ര സർക്കാർ ഉദ്യോഗസ്ഥൻ ചമഞ്ഞ് തട്ടിപ്പ്, ബീക്ക
+try (N) manual=False: സെൻസസ് 2027:  ജനസംഖ്യ കണക്കെടുപ്പ് ജനുവരി 25 മുതൽ; സെൽഫ് എന്
+skip (N) could not open: സെൻസസ് 2027:  ജനസംഖ്യ കണക്കെടുപ്പ് ജനുവരി 25 മുതൽ; [https://www.mangalam.com/news/detail/889145-news-details.htm] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/889145
+try (R) manual=False: ഇത് സ്വന്തം ‘ഫാമിലി ക്ലിനിക്’! ഒരു വീട്ടിലെ അംഗങ്ങളായ 7 ഡോക്
+skip (N) today's price is already filed: 2026 ൽ സ്വർണവില ഇടിഞ്ഞത് 41000 രൂപയോളം:  നിക്ഷേപകര
+try (N) manual=False: തിരൂർ ജില്ല രൂപീകരിക്കണം; എസ്.ഡി.പി.ഐ. പദയാത്ര നടത്തി
+skip (N) could not open: തിരൂർ ജില്ല രൂപീകരിക്കണം; എസ്.ഡി.പി.ഐ. പദയാത്ര നടത [https://www.mangalam.com/news/detail/889336-news-details.htm] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/889336
+try (N) manual=False: ഭിന്നശേഷിക്കാരുമായി സ്നേഹസംവാദം സംഘടിപ്പിച്ചു
+skip (N) could not open: ഭിന്നശേഷിക്കാരുമായി സ്നേഹസംവാദം സംഘടിപ്പിച്ചു [https://www.mangalam.com/news/detail/889335-news-details.htm] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/889335
+try (N) manual=False: വൻ കുതിപ്പിൽ സ്വർണം; ഇനിയൊരു തിരിച്ചുപോക്കില്ലേ? ഡിസംബർ 24-
 skip (N) today's price is already filed: വൻ കുതിപ്പിൽ സ്വർണം; ഇനിയൊരു തിരിച്ചുപോക്കില്ലേ? 
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+skip (R) similar to a filed story: കേന്ദ്ര വനം-പരിസ്ഥിതി മന്ത്രാലയം ഡെപ്യൂട്ടി ഡയറക്ട
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
 posting job started at once
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 2, 'K': 0}, done={'R': 1, 'N': 0, 'K': 0}, time left 24 min
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 3, 'N': 14, 'K': 0}, done={'R': 1, 'N': 0, 'K': 0}, time left 22 min
 carousel for 0 of 1 stories, the rest reel only
 filed: 1 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":1} 
+queue: 4 news waiting to be written
+write_stories.yml started
+All News sheet: {"ok":true,"added":0,"updated":15} 
 stories: 1
