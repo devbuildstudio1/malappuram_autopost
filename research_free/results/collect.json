@@ -3,18 +3,17 @@
   "earlier stories still waiting for images: []",
   "instagram check: 100 recent posts read from all pages",
   "write round: 2 news waiting in the queue (written in priority order)",
-  "candidate filter: collected=2",
-  "to write: 0 Manjeri + 0 Kondotty + 2 other district candidates (max 200 + 200 + 200 stories)",
-  "candidates waiting: 0 Manjeri, 0 Kondotty, 2 Malappuram; time left 29 min",
-  "try (N) manual=False: ജില്ലയിൽ ക്ഷീരസാന്ത്വനം പദ്ധതി  | Deepika | The Largest Read",
+  "candidate filter: old=1, collected=1",
+  "to write: 0 Manjeri + 0 Kondotty + 1 other district candidates (max 200 + 200 + 200 stories)",
+  "candidates waiting: 0 Manjeri, 0 Kondotty, 1 Malappuram; time left 29 min",
   "try (N) manual=False: ‘പോരാടിയവരുടെ വേദന മറക്കരുത്’; അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻ",
-  "skip (N) could not open: ജില്ലയിൽ ക്ഷീരസാന്ത്വനം പദ്ധതി  | Deepika | The La [https://www.deepika.com/district-news/malappuram/ksheerasant] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap",
-  "NOT filed (N) ‘പോരാടിയവരുടെ വേദന മറക്കരുത്’; അജിത് കുമാറിന്റെ സസ: all free models failed: no usable answer from the models",
-  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 2, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min",
-  "carousel for 0 of 0 stories, the rest reel only",
-  "filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)",
-  "queue: 2 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":2}"
+  "auto images: 1 of 1 stories ({'pollinations': 5})",
+  "posting job started at once",
+  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 1, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 25 min",
+  "carousel for 0 of 1 stories, the rest reel only",
+  "filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)",
+  "queue: 0 news waiting to be written",
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
  "llm": [
   "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -27,23 +26,91 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no lo",
   "not available on this plan: gemini/gemini-2.5-flash",
   "fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
   "dead for this round: gemini/gemini-omni-1.2-flash",
   "fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
   "dead for this round: gemini/gemini-omni-1.1-flash",
+  "ok groq/openai/gpt-oss-120b (3s)",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your ",
   "dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
   "fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up y",
   "dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct",
   "fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"bill",
-  "not available on this plan: mistral/mistral-small-latest"
+  "not available on this plan: mistral/mistral-small-latest",
+  "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "malayalam_headline": "അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചതിനെതിരെ മുസ്ലിം യൂത്ത് ലീഗ്",
+   "english_headline": "Muslim Youth League opposes revocation of M.R. Ajith Kumar's suspension",
+   "category": "Government & Services",
+   "location": "Malappuram district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Malappuram 360 (collab: Manjeri 360)",
+   "slides_spec": {
+    "v": 3,
+    "cat": "രാഷ്ട്രീയം",
+    "loc": "മലപ്പുറം",
+    "hl1": "അജിത് കുമാറിനെ തിരിച്ചെടുത്തതിൽ",
+    "hl2": "യൂത്ത് ലീഗ് രംഗത്ത്",
+    "slides": [
+     {
+      "title": "എന്താണ് സംഭവം?",
+      "lines": [
+       "എം.ആർ. അജിത് കുമാറിന്റെ <b>സസ്പെൻഷൻ</b> പിൻവലിച്ചു",
+       "സർക്കാർ നടപടിക്കെതിരെ മുസ്ലിം യൂത്ത് ലീഗ്",
+       "വിമർശനവുമായി യൂത്ത് ലീഗ് സംസ്ഥാന പ്രസിഡന്റ്"
+      ]
+     },
+     {
+      "title": "ആരോപണങ്ങൾ",
+      "lines": [
+       "ആർഎസ്എസ്, ബിജെപി നേതാക്കളുമായുള്ള കൂടിക്കാഴ്ച",
+       "കരിപ്പൂർ സ്വർണക്കടത്ത് കേസിലെ ആരോപണങ്ങൾ",
+       "നവകേരള സദസ്സിലെ പോലീസ് അതിക്രമം"
+      ]
+     },
+     {
+      "title": "യൂത്ത് ലീഗ്",
+      "lines": [
+       "അന്വേഷണം തീരും മുൻപ് തിരിച്ചെടുത്തത് ശരിയല്ല",
+       "അന്വേഷണ ഫലം സുതാര്യമായി പുറത്തുവിടണം",
+       "പോരാടിയ പ്രവർത്തകരുടെ വേദന മറക്കരുത്"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചതിനെതിരെ മുസ്ലിം യൂത്ത് ലീഗ് രംഗത്ത്. എം ആർ അജിത് കുമാറിനെ സർവീസിൽ തിരിച്ചെടുത്ത സർക്കാർ നടപടിയെ യൂത്ത് ലീഗ് സംസ്ഥാന പ്രസിഡന്റ് വിമർശിച്ചു. ആർഎസ്എസ്, ബിജെപി നേതാക്കളുമായുള്ള കൂടിക്കാഴ്ചകൾ ഗൗരവമായി കാണണമെന്ന് അദ്ദേഹം പറഞ്ഞു. കരിപ്പൂർ സ്വർണക്കടത്ത് കേസിലെ ആരോപണങ്ങളും നവകേരള സദസ്സിലെ പോലീസ് അതിക്രമവും മറക്കരുതെന്നും അദ്ദേഹം ഓർമിപ്പിച്ചു. അന്വേഷണം തീരും മുൻപ് സസ്പെൻഷൻ പിൻവലിച്ചത് ശരിയല്ലെന്നാണ് യൂത്ത് ലീഗിന്റെ നിലപാട്. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
+   "caption": "🛑 അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചതിനെതിരെ മുസ്ലിം യൂത്ത് ലീഗ്\n\n📰 പൂർണ വിവരം:\nഎം.ആർ. അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻവലിച്ച സർക്കാർ നടപടിക്കെതിരെ മുസ്ലിം യൂത്ത് ലീഗ് രംഗത്തെത്തി. അജിത് കുമാറിനെ ചുറ്റിപ്പറ്റിയുള്ള വിവാദങ്ങൾ ഗൗരവത്തോടെ പരിശോധിക്കണമെന്ന് യൂത്ത് ലീഗ് സംസ്ഥാന പ്രസിഡന്റ് സയ്യിദ് മുഈനലി ശിഹാബ് തങ്ങൾ ആവശ്യപ്പെട്ടു. ആർഎസ്എസ്, ബിജെപി നേതാക്കളുമായി അജിത് കുമാർ നടത്തിയ കൂടിക്കാഴ്ചകൾ ഔദ്യോഗികമായി സ്ഥിരീകരിച്ചതാണെന്ന് അദ്ദേഹം ചൂണ്ടിക്കാട്ടി. കരിപ്പൂർ വിമാനത്താവളം കേന്ദ്രീകരിച്ചുള്ള സ്വർണക്കടത്ത് ആരോപണങ്ങളും നവകേരള സദസ്സിനിടെ യൂത്ത് കോൺഗ്രസ് പ്രവർത്തകർക്ക് നേരെയുണ്ടായ പോലീസ് അതിക്രമവും അദ്ദേഹം പരാമർശിച്ചു. അന്വേഷണം പൂർത്തിയാകുന്നതിന് മുൻപ് സസ്പെൻഷൻ പിൻവലിച്ചത് ശരിയല്ലെന്നും അന്വേഷണ ഫലങ്ങൾ സുതാര്യമായി പുറത്തുവിടണമെന്നും അദ്ദേഹം ആവശ്യപ്പെട്ടു.\n📍 സ്ഥലം: മലപ്പുറം\n👮 നടപടി: സസ്പെൻഷൻ പിൻവലിച്ചതിനെതിരെ പ്രതിഷേധം\nℹ️ ശ്രദ്ധിക്കുക: അന്വേഷണം തീരും മുൻപാണ് തിരിച്ചെടുത്തതെന്ന് യൂത്ത് ലീഗ്\nആവശ്യമുള്ളവർക്ക് Share ചെയ്യൂ\n\nMuslim Youth League against Ajith Kumar suspension revocation | Malappuram news\n📍 മലപ്പുറം | 26 ഡിസംബർ 2026\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #YouthLeague #AjithKumar #MalappuramNews",
+   "prompts": "A wide shot of the Malappuram Civil Station building under a clear sky, representing the district administration and government decisions. Same bright daylight and natural colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA person's hand holding a smartphone, scrolling through a Facebook post with Malayalam text, representing the statement made by the Youth League leader. Same bright daylight and natural colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a Kerala Police jeep parked near a government office, symbolic of the police department and the official involved. Same bright daylight and natural colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nThe entrance of Calicut International Airport (Karipur) with yellow taxis and passengers, symbolic of the gold smuggling allegations mentioned. Same bright daylight and natural colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA group of people holding green flags seen from behind, symbolic of the Muslim Youth League's political presence in Malappuram. Same bright daylight and natural colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.twentyfournews.com/2026/12/25/youth-league-against-govt-on-ajith-kumar-suspension-withdrawal.html",
+   "published": "2026-12-25T11:42:09+00:00",
+   "verification": "FREE-MODEL DRAFT (gemini/gemini-3-flash-preview) - not checked by Claude yet; validator problems: fact-check: First sentence of reel_script is grammatically incorrect and unclear in Malayalam; fact-check: Reel_script omits the league's demand that investigation findings be disclosed transparently",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 8.0,
+   "images": [
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1798224044/news360/d9bzgp3t7spf33zurmsb.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1798224139/news360/fxjjjy68oaridwuicvp9.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1798224093/news360/jvzcrn5xqbvitmaxmbeq.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1798224235/news360/hrei9hlp97ghnfx0ricb.jpg",
+    "https://res.cloudinary.com/v0qacyr7/image/upload/v1798224187/news360/yfqyrafycl3osevxjw1b.jpg"
+   ]
+  }
+ ]
 }
