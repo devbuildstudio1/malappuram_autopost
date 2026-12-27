@@ -5,24 +5,26 @@ fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-fail gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.8-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 503: {
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.7-flash
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (44s)
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
@@ -40,17 +42,6 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-ok groq/openai/gpt-oss-120b (5s)
-factcheck by groq/openai/gpt-oss-120b: 3 problems
-  Headline contains garbled/ungrammatical phrase "തല്ലിച്ചതച്ച" which is not meaningful Malayalam
-  Reel script incorrectly claims both suspects hiding in Tamil Nadu and Karnataka were caught after a 25 km chase from Kozhikode to Chavakkad; only one (Asfal) was caught that way, Taj Rehim was arrested in Edavanna
-  Slides "അറസ്റ്റ്" line "കോഴിക്കോട്ടുനിന്നും ചാവക്കാട്ടുനിന്നുമാണ് പിടിയിലായത്" misstates the arrest locations, implying both arrests came from Kozhikode and Chavakkad, which contradicts the article
-attempt 1 gemini/gemini-3.5-flash: 3 problems
-  fact-check: Headline contains garbled/ungrammatical phrase "തല്ലിച്ചതച്ച" which is not meaningful Malayalam
-  fact-check: Reel script incorrectly claims both suspects hiding in Tamil Nadu and Karnataka were caught after a 25 km chase from Kozhikode to Chavakkad; only one (Asfal) was caught that way, Taj Rehim was arrested in Edavanna
-  fact-check: Slides "അറസ്റ്റ്" line "കോഴിക്കോട്ടുനിന്നും ചാവക്കാട്ടുനിന്നുമാണ് പിടിയിലായത്" misstates the arrest locations, implying both arrests came from Kozhikode and Chavakkad, which contradicts the article
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
@@ -61,10 +52,8 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (6 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRx4kTHhqtcHKXnW3RVk"}
-proofread skipped: free models not efficient (6 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+free models unavailable: free models not efficient (15 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRzsxLCHSMprXhKcTAu3"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 1 news waiting in the queue (written in priority order)
@@ -72,8 +61,8 @@ candidate filter: collected=1
 to write: 1 Manjeri + 0 Kondotty + 0 other district candidates (max 200 + 200 + 200 stories)
 candidates waiting: 1 Manjeri, 0 Kondotty, 0 Malappuram; time left 29 min
 try (R) manual=False: ജീപ്പ്  ഓടിക്കാൻ തരുമോ? വാഹനം കൈമാറാൻ മടിച്ചപ്പോൾ തല്ലി കൈകാ
-NOT filed (R) ജീപ്പ്  ഓടിക്കാൻ തരുമോ? വാഹനം കൈമാറാൻ മടിച്ചപ്പോൾ : duplicate after write
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 0, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 24 min
+NOT filed (R) ജീപ്പ്  ഓടിക്കാൻ തരുമോ? വാഹനം കൈമാറാൻ മടിച്ചപ്പോൾ : all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 0, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 28 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
 queue: 1 news waiting to be written
