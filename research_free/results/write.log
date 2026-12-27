@@ -1,5 +1,5 @@
-writing [N]: ഓപ്പറേഷൻ തൂഫാൻ: ലഹരിവേട്ടയിൽ മലപ്പുറം മുന്നിൽ; ജില്ലയിൽ 1,88
 writing [N]: കുതിച്ചുയരാൻ സ്വർണം, റെക്കോർഡുകൾ തിരുത്തിക്കുറിക്കുമോ? ഡിസംബ
+writing [N]: ഓപ്പറേഷൻ തൂഫാൻ: ലഹരിവേട്ടയിൽ മലപ്പുറം മുന്നിൽ; ജില്ലയിൽ 1,88
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
@@ -74,8 +74,6 @@ fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.2-flash
-writing [N]: അമ്പതോളം പേർ പങ്കെടുത്ത ഒത്തുചേരലിനിടെ പൊലീസ് പരിശോധന; പങ്കാ
-free models unavailable: free models not efficient (14 failures in a row): using Claude
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
@@ -86,38 +84,37 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRd27NL1GjC1RwfmPzwh"}
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_writing [N]: അമ്പതോളം പേർ പങ്കെടുത്ത ഒത്തുചേരലിനിടെ പൊലീസ് പരിശോധന; പങ്കാ
+
+free models unavailable: free models not efficient (21 failures in a row): using Claude
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRferXP2Eq6evFWbjrmN"}
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 writing [N]: തുഞ്ചത്തെഴുത്തച്ഛന്റെ ജീവിതത്തിലൂടെ
-free models unavailable: free models not efficient (25 failures in a row): using Claude
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRd29dm8mjdEvBybJs8r"}
+free models unavailable: free models not efficient (26 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRfesga6GUhXi4QZ9LHt"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRd2AmDpu5dWKR4uEb8Z"}
 writing [N]: വ്യാജ സ്വർണപ്പണയ മാഫിയകൾക്കെതിരേ ശക്തമായ നടപടി സ്വീകരിക്കണം 
 free models unavailable: free models not efficient (27 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRd2C4cH2igDdcXYLVME"}
-writing [N]: ഭിന്നശേഷിക്കാർക്ക് സൈഡ്  വീൽ സ്കൂട്ടർ വിതരണം നാളെ  | Deepika
-free models unavailable: free models not efficient (27 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRfetdPEBXCxwtzNP7rK"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRfeu4BC4jx6oYmeW7h2"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRd2HQL11F4NirJbWgWa"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRd2HUHcTkE8p2S2t8EL"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRff1rCqCjrDXo6xxY9N"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 6 news waiting in the queue (written in priority order)
@@ -131,11 +128,11 @@ NOT filed (N) അമ്പതോളം പേർ പങ്കെടുത്ത 
 try (N) manual=False: തുഞ്ചത്തെഴുത്തച്ഛന്റെ ജീവിതത്തിലൂടെ
 NOT filed (N) തുഞ്ചത്തെഴുത്തച്ഛന്റെ ജീവിതത്തിലൂടെ: all free models failed: no usable answer from the models
 try (N) manual=False: ഭിന്നശേഷിക്കാർക്ക് സൈഡ്  വീൽ സ്കൂട്ടർ വിതരണം നാളെ  | Deepika
-NOT filed (N) കുതിച്ചുയരാൻ സ്വർണം, റെക്കോർഡുകൾ തിരുത്തിക്കുറിക്ക: all free models failed: no usable answer from the models
+skip (N) could not open: ഭിന്നശേഷിക്കാർക്ക് സൈഡ്  വീൽ സ്കൂട്ടർ വിതരണം നാളെ  [https://www.deepika.com/district-news/malappuram/side-wheel-] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
 try (N) manual=False: വ്യാജ സ്വർണപ്പണയ മാഫിയകൾക്കെതിരേ ശക്തമായ നടപടി സ്വീകരിക്കണം 
-NOT filed (N) വ്യാജ സ്വർണപ്പണയ മാഫിയകൾക്കെതിരേ ശക്തമായ നടപടി സ്വ: all free models failed: no usable answer from the models
-NOT filed (N) ഭിന്നശേഷിക്കാർക്ക് സൈഡ്  വീൽ സ്കൂട്ടർ വിതരണം നാളെ : all free models failed: no usable answer from the models
 NOT filed (N) ഓപ്പറേഷൻ തൂഫാൻ: ലഹരിവേട്ടയിൽ മലപ്പുറം മുന്നിൽ; ജില: all free models failed: no usable answer from the models
+NOT filed (N) വ്യാജ സ്വർണപ്പണയ മാഫിയകൾക്കെതിരേ ശക്തമായ നടപടി സ്വ: all free models failed: no usable answer from the models
+NOT filed (N) കുതിച്ചുയരാൻ സ്വർണം, റെക്കോർഡുകൾ തിരുത്തിക്കുറിക്ക: all free models failed: no usable answer from the models
 candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 6, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
