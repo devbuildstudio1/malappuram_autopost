@@ -1,140 +1,91 @@
+writing [N]: ഫാന്റസി വേൾഡിൽ കപ്പിൾ സ്വാപ്പിങ്; എറണാകുളം, മലപ്പുറം സ്വദേശി
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 writing [R]: ജീപ്പ്  ഓടിക്കാൻ തരുമോ? വാഹനം കൈമാറാൻ മടിച്ചപ്പോൾ തല്ലി കൈകാ
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.8-flash
-writing [N]: മലപ്പുറത്ത് വൻ ലഹരിവേട്ട; മൂന്ന് കിലോ എംഡിഎംഎ പിടികൂടി, ഒരാ
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.8-flash (33s)
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.8-flash
+fail gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.7-flash
+ok gemini/gemini-3.6-flash (30s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.7-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.6-flash (20s)
+factcheck by gemini/gemini-3.6-flash: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.5-flash (28s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.5-flash (32s)
+factcheck by gemini/gemini-3.5-flash: 0 problems
+attempt 1 gemini/gemini-3.8-flash: 0 problems
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.5-flash (13s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-writing [N]: ഫാന്റസി വേൾഡിൽ കപ്പിൾ സ്വാപ്പിങ്; എറണാകുളം, മലപ്പുറം സ്വദേശി
-free models unavailable: free models not efficient (5 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRw4ozUy5NvQUyPNUQT4"}
-writing [N]: കുതിച്ചുയരാൻ സ്വർണം, റെക്കോർഡുകൾ തിരുത്തിക്കുറിക്കുമോ? ഡിസംബ
-free models unavailable: free models not efficient (5 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRw4q1G32xA7WmfcL73f"}
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  not grounded: place word 'കോട്ടക്കലിൽ' is not in the article
-  not grounded: location 'കോട്ടക്കൽ' is not in the article
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 ok gemini/gemini-3-flash-preview (10s)
-attempt 2 gemini/gemini-3-flash-preview: 2 problems
-  not grounded: place word 'കോട്ടക്കലിൽ' is not in the article
-  not grounded: location 'കോട്ടക്കൽ' is not in the article
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+proofread by gemini/gemini-3.5-flash: 0 problems
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (22s)
-attempt 3 gemini/gemini-3-flash-preview: 2 problems
-  not grounded: place word 'കോട്ടക്കലിൽ' is not in the article
-  not grounded: location 'കോട്ടക്കൽ' is not in the article
+ok gemini/gemini-3-flash-preview (7s)
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (10s)
-attempt 4 gemini/gemini-3-flash-preview: 3 problems
-  source/outlet name or link appears: ഉറവിടം
-  not grounded: place word 'കോട്ടക്കലിൽ' is not in the article
-  not grounded: location 'കോട്ടക്കൽ' is not in the article
+ok gemini/gemini-3.5-flash (36s)
+factcheck by gemini/gemini-3.5-flash: 0 problems
+proofread by gemini/gemini-3.5-flash: 0 problems
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (10 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRw8xkhtnA8PsW1QXZ1B"}
-ok gemini/gemini-3-flash-preview (10s)
-attempt 5 gemini/gemini-3-flash-preview: 2 problems
-  not grounded: place word 'കോട്ടക്കലിൽ' is not in the article
-  not grounded: location 'കോട്ടക്കൽ' is not in the article
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiRw9VNxDdG1vQyW6eXX6"}
-proofread skipped: free models not efficient (3 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+ok gemini/gemini-3-flash-preview (9s)
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+ok gemini/gemini-3-flash-preview (12s)
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images NOT made for 'Major drug bust in Kottakkal: 2.87 kg MD': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261227-1413","first":"MP-1092"}
+image match: True The photo shows police officers outside the residential building in Kerala where the couple swapping racket was investig
+images NOT made for 'Couple swapping racket busted in Aluva; ': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261227-1418","first":"MP-1093"}
 posting job started at once
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 10 news waiting in the queue (written in priority order)
-candidate filter: collected=6, checked earlier=4
-to write: 1 Manjeri + 0 Kondotty + 5 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 5 Malappuram; time left 29 min
-try (N) manual=False: സംസ്ഥാനത്തെ ഏറ്റവും വലിയ രാസലഹരി വേട്ട: മലപ്പുറം കോട്ടക്കലിൽ
-try (N) manual=False: ഓപ്പറേഷൻ തൂഫാൻ: കോട്ടക്കലിൽ 5 കോടിയുടെ എംഡിഎംഎ പിടികൂടി; സംസ
+write round: 3 news waiting in the queue (written in priority order)
+candidate filter: collected=2, checked earlier=1
+to write: 1 Manjeri + 0 Kondotty + 1 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 1 Malappuram; time left 29 min
 try (R) manual=False: ജീപ്പ്  ഓടിക്കാൻ തരുമോ? വാഹനം കൈമാറാൻ മടിച്ചപ്പോൾ തല്ലി കൈകാ
-skip (N) similar to a filed story: സംസ്ഥാനത്തെ ഏറ്റവും വലിയ രാസലഹരി വേട്ട: മലപ്പുറം ക
-try (N) manual=False: മലപ്പുറത്ത് വൻ ലഹരിവേട്ട; മൂന്ന് കിലോ എംഡിഎംഎ പിടികൂടി, ഒരാ
-skip (N) similar to a filed story: ഓപ്പറേഷൻ തൂഫാൻ: കോട്ടക്കലിൽ 5 കോടിയുടെ എംഡിഎംഎ പിട
 try (N) manual=False: ഫാന്റസി വേൾഡിൽ കപ്പിൾ സ്വാപ്പിങ്; എറണാകുളം, മലപ്പുറം സ്വദേശി
-NOT filed (N) ഫാന്റസി വേൾഡിൽ കപ്പിൾ സ്വാപ്പിങ്; എറണാകുളം, മലപ്പു: all free models failed: no usable answer from the models
-try (N) manual=False: കുതിച്ചുയരാൻ സ്വർണം, റെക്കോർഡുകൾ തിരുത്തിക്കുറിക്കുമോ? ഡിസംബ
-NOT filed (N) കുതിച്ചുയരാൻ സ്വർണം, റെക്കോർഡുകൾ തിരുത്തിക്കുറിക്ക: all free models failed: no usable answer from the models
-NOT filed (R) ജീപ്പ്  ഓടിക്കാൻ തരുമോ? വാഹനം കൈമാറാൻ മടിച്ചപ്പോൾ : all free models failed: no usable answer from the models
-auto images failed for 'Major drug bust in Kottakkal: 2.87 kg MD': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
+auto images failed for 'Couple swapping racket busted in Aluva; ': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
 auto images: 0 of 1 stories ({'pollinations': 1})
 posting job started at once
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 5, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 28 min
+NOT filed (R) ജീപ്പ്  ഓടിക്കാൻ തരുമോ? വാഹനം കൈമാറാൻ മടിച്ചപ്പോൾ : duplicate after write
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 1, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 25 min
 carousel for 0 of 1 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
-queue: 3 news waiting to be written
+queue: 1 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":4} 
+All News sheet: {"ok":true,"added":0,"updated":2} 
 stories: 1
