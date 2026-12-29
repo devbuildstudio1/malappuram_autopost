@@ -1,76 +1,165 @@
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 664, in getresponse
-    httplib_response = super().getresponse()
-                       ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1443, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 337, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 298, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 718, in readinto
-    return self._sock.recv_into(b)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1327, in recv_into
-    return self.read(nbytes, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1179, in read
-    return self._sslobj.read(len, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
+writing [N]: വെങ്ങാടുനിന്ന് എംഡിഎംഎ പിടികൂടി | വെങ്ങാട് കാർ യാത്രികരിൽനിന
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.8-flash
+writing [N]: കെഎസ്ടിഎ "ഒന്നിച്ചൊന്നായ്' പദ്ധതി ഇന്നുമുതൽ
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please chegroq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+dead for this round: gemini/gemini-3.6-flash
 
-The above exception was the direct cause of the following exception:
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleaswriting [N]: ചരിത്രമെഴുതി പെൺതൂലികകൾ
 
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 1209, in <module>
-    main()
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 891, in main
-    rr = bridge("recent")
-         ^^^^^^^^^^^^^^^^
-  File "/home/runner/work/malappuram_autopost/malappuram_autopost/research_free/collect.py", line 121, in bridge
-    r = requests.get(BRIDGE_URL, params={"action": action, "key": BRIDGE_KEY, **kw}, timeout=120)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 87, in get
-    return request("get", url, params=params, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
-exit 1
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+free models unavailable: free models not efficient (11 failures in a row): using Claude
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqf97uiopVPbi3xjSC"}
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+writing [N]: ആലിപ്പറമ്പും അരക്കുപറമ്പും സർക്കാരിന്റെ സൗജന്യയാത്ര പദ്ധതിക്
+free models unavailable: free models not efficient (17 failures in a row): using Claude
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqgiNoQyvQtJ51F1Em"}
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
+dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+writing [N]: ഹാപ്പിനസ് കോർണറിലെ മൈലാഞ്ചിച്ചോപ്പ്
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqirN9ja3r2CPi4vfu"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqirrqZhScDLa4Dy19"}
+writing [N]: തനിമ നിലമ്പൂർ ‘സുകൃത സന്ധ്യ’ | എം.ടി.യുടെ സാഹിത്യവും സിനിമയു
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqjngMrZbMrvuh7n5m"}
+writing [N]: നഗരസഭയുടെ തനത് ഫണ്ട് വർധിപ്പിച്ച് വികസനപ്രവർത്തനങ്ങൾ വേഗത്തി
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqkjxrak1mggzVbp45"}
+writing [N]: ലിറ്ററേച്ചർ ഫെസ്റ്റിവൽ ‘സ’ നാളെ തുടങ്ങും | തിരൂരങ്ങാടി ലിറ്റ
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqmenuxzJ5xW1JRqdU"}
+writing [R]: സൂര്യകാന്തിയിലൂടെ കരുണയുടെ കാന്തിയുതിർത്ത് സീമാമു | Deepika 
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqnYcgHyTEEfikb1qv"}
+writing [N]: തോലു ബൊമ്മലാട്ടയുടെ നിറപ്പൊലിമ | സരസ് മേളയിൽ ശ്രദ്ധനേടി ആന്ധ
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqoRT3xt8Fp6MvSzDk"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+writing [N]: Kerala Malappuram News | Reporter Live Today Updates
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqqZBeNyY9CFdSrdHk"}
+free models unavailable: free models not efficient (25 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiWrqqzjVjTMwdaScm2bT"}
+earlier stories still waiting for images: []
+instagram check: 100 recent posts read from all pages
+write round: 27 news waiting in the queue (written in priority order)
+candidate filter: collected=15, not written=2, not written=2, not written=2, already filed=1, not written=1, not written=1, not written=1, not written=1, not written=1
+to write: 2 Manjeri + 0 Kondotty + 13 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 2 Manjeri, 0 Kondotty, 13 Malappuram; time left 29 min
+try (N) manual=False: വെങ്ങാടുനിന്ന് എംഡിഎംഎ പിടികൂടി | വെങ്ങാട് കാർ യാത്രികരിൽനിന
+try (R) manual=False: മലപ്പുറം മങ്കടയിൽ ലഹരിസംഘത്തിന്റെ അതിക്രമം; പെട്രോൾ പമ്പിൽ വ
+try (N) manual=False: കാറിലെ രഹസ്യ അറയിൽ 27 കിലോ കഞ്ചാവ്; പ്രതി പിടിയിൽ | കൊണ്ടോട്
+skip (N) similar to a filed story: കാറിലെ രഹസ്യ അറയിൽ 27 കിലോ കഞ്ചാവ്; പ്രതി പിടിയിൽ 
+try (N) manual=False: കെഎസ്ടിഎ "ഒന്നിച്ചൊന്നായ്' പദ്ധതി ഇന്നുമുതൽ
+skip (R) similar to a filed story: മലപ്പുറം മങ്കടയിൽ ലഹരിസംഘത്തിന്റെ അതിക്രമം; പെട്രോ
+try (N) manual=False: ചരിത്രമെഴുതി പെൺതൂലികകൾ
+NOT filed (N) ചരിത്രമെഴുതി പെൺതൂലികകൾ: all free models failed: no usable answer from the models
+try (N) manual=False: തുഞ്ചൻപറമ്പിൽ
+കെ. ജയകുമാർ അനുസ്മരണം ഇന്ന്.
+skip (N) could not open: തുഞ്ചൻപറമ്പിൽ
+കെ. ജയകുമാർ അനുസ്മരണം ഇന്ന്. [https://keralakaumudi.com/local/malappuram/local-news--malap] 403 Client Error: Forbidden for url: https://keralakaumudi.com/local/malappuram/
+try (N) manual=False: ആലിപ്പറമ്പും അരക്കുപറമ്പും സർക്കാരിന്റെ സൗജന്യയാത്ര പദ്ധതിക്
+NOT filed (N) ആലിപ്പറമ്പും അരക്കുപറമ്പും സർക്കാരിന്റെ സൗജന്യയാത്: all free models failed: no usable answer from the models
+try (N) manual=False: ഹാപ്പിനസ് കോർണറിലെ മൈലാഞ്ചിച്ചോപ്പ്
+NOT filed (N) കെഎസ്ടിഎ "ഒന്നിച്ചൊന്നായ്' പദ്ധതി ഇന്നുമുതൽ: all free models failed: no usable answer from the models
+try (R) manual=False: സൂര്യകാന്തിയിലൂടെ കരുണയുടെ കാന്തിയുതിർത്ത് സീമാമു | Deepika 
+NOT filed (N) ഹാപ്പിനസ് കോർണറിലെ മൈലാഞ്ചിച്ചോപ്പ്: all free models failed: no usable answer from the models
+try (N) manual=False: തനിമ നിലമ്പൂർ ‘സുകൃത സന്ധ്യ’ | എം.ടി.യുടെ സാഹിത്യവും സിനിമയു
+NOT filed (N) തനിമ നിലമ്പൂർ ‘സുകൃത സന്ധ്യ’ | എം.ടി.യുടെ സാഹിത്യവ: all free models failed: no usable answer from the models
+try (N) manual=False: നഗരസഭയുടെ തനത് ഫണ്ട് വർധിപ്പിച്ച് വികസനപ്രവർത്തനങ്ങൾ വേഗത്തി
+NOT filed (N) നഗരസഭയുടെ തനത് ഫണ്ട് വർധിപ്പിച്ച് വികസനപ്രവർത്തനങ്: all free models failed: no usable answer from the models
+try (N) manual=False: ലിറ്ററേച്ചർ ഫെസ്റ്റിവൽ ‘സ’ നാളെ തുടങ്ങും | തിരൂരങ്ങാടി ലിറ്റ
+NOT filed (N) ലിറ്ററേച്ചർ ഫെസ്റ്റിവൽ ‘സ’ നാളെ തുടങ്ങും | തിരൂരങ്: all free models failed: no usable answer from the models
+try (N) manual=False: Kerala Malappuram News | Reporter Live Today Updates
+NOT filed (R) സൂര്യകാന്തിയിലൂടെ കരുണയുടെ കാന്തിയുതിർത്ത് സീമാമു : all free models failed: no usable answer from the models
+try (N) manual=False: തോലു ബൊമ്മലാട്ടയുടെ നിറപ്പൊലിമ | സരസ് മേളയിൽ ശ്രദ്ധനേടി ആന്ധ
+NOT filed (N) തോലു ബൊമ്മലാട്ടയുടെ നിറപ്പൊലിമ | സരസ് മേളയിൽ ശ്രദ്: all free models failed: no usable answer from the models
+try (N) manual=False: ഉരുൾപൊട്ടലിന്റെ അതിജീവനവുമായി സരസ് മേളയിൽ സൃഷ്ടി
+NOT filed (N) വെങ്ങാടുനിന്ന് എംഡിഎംഎ പിടികൂടി | വെങ്ങാട് കാർ യാത: all free models failed: no usable answer from the models
+NOT filed (N) Kerala Malappuram News | Reporter Live Today Updat: all free models failed: no usable answer from the models
+skip (N) similar to a filed story: ഉരുൾപൊട്ടലിന്റെ അതിജീവനവുമായി സരസ് മേളയിൽ സൃഷ്ടി
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 2, 'N': 13, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+carousel for 0 of 0 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
+queue: 12 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":23} 
+stories: 0
