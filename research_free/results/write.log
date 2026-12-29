@@ -1,19 +1,11 @@
 writing [N]: വിറ്റുവരവ് നാലുകോടിയിലേക്ക്; വേങ്ങര കൂരിയാട് ദേശീയ സരസ് മേളയ
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: ദുബായിൽ സ്വർണവില ഇടിഞ്ഞു; 24 കാരറ്റിന് 436 ദിർഹം, 2013-ന് ശേ
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
@@ -24,16 +16,6 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -61,56 +43,45 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
 dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 writing [N]: ചാലിയാറിൽ തെരുവുനായകൾ കാട്ടുപന്നിയെ കടിച്ചുകൊന്നു | Deepika 
-free models unavailable: free models not efficient (12 failures in a row): using Claude
+free models unavailable: free models not efficient (9 failures in a row): using Claude
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZKyEjWoyNL3T7zU5Lv"}
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-writing [N]: സ്വർണവില ഇനിയും തകർന്ന് താഴേക്ക്..കോളടിച്ചു..സ്വർണവ്യാപാരി പ
-free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5SCNiL6C67izbU2p7"}
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZKz6L6K9vCUcfeYRxW"}
+writing [N]: സ്വർണവില ഇനിയും തകർന്ന് താഴേക്ക്..കോളടിച്ചു..സ്വർണവ്യാപാരി പ
+free models unavailable: free models not efficient (12 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5TRoNJxMuM9CRCaMx"}
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
+writing [N]: ദുബായിൽ സ്വർണവില ഇടിഞ്ഞു; 24 കാരറ്റിന് 436 ദിർഹം, 2013-ന് ശേ
+free models unavailable: free models not efficient (13 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5UCBK3qQqF8JXbh72"}
 writing [N]: ‘ഫാന്റസി വേൾഡി’ന്റെ ഒത്തുചേരലുകൾ പതിവ്; പകൽ സൗഹൃദംപങ്കിടൽ, ര
-free models unavailable: free models not efficient (16 failures in a row): using Claude
+free models unavailable: free models not efficient (13 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5Uq8LySf2T2RZ6N2L"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZL1k3dyBsD4LzmWY1n"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZL23u9NkDSG2eVtDgY"}
 writing [N]: തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും | തൃശ്ശൂർ–
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZL2tVjvWPVYQG6xN4a"}
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5VdzKYJx3Yj6zKuYv"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5VoAmb9iLd4pdwZ9a"}
 writing [N]: വെളിച്ചം ചാരിറ്റിക്ക് ആംബുലൻസ് കൈമാറി | തേഞ്ഞിപ്പലം വെളിച്ചം
-free models unavailable: free models not efficient (17 failures in a row): using Claude
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5WcnTKVND7VwPdvNK"}
 writing [N]: അഡീഷണൽ ഡിഎംഒക്ക് ‘വെട്ട്’ തസ്തിക നിലമ്പൂരിലെത്തി
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZL3hd4zC6eQw513Pdd"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZL43TR8NoM8uQdF9Zp"}
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5XpDT9hcnXM7bqfwe"}
 writing [N]: തുഞ്ചന്റെ മണ്ണിൽ  പെണ്ണെഴുത്തിന്റെ കരുത്ത്
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZL6TpHY8BvDdw8TxuJ"}
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5Zdrmb8M97DWTe17d"}
 writing [N]: സാങ്കേതിക വിദ്യയുടെ കരുത്തിൽ കോഫി ക്യൂബ്; നൂതന ഉത്പന്നവുമായ
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZL8aJkwELQR2Nvv3ow"}
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5b2C7QRv8g8iHuZRp"}
 writing [N]: ദേശീയ സരസ് മേളയിൽ 3.97 കോടിയുടെ വിറ്റുവരവ്; പ്രതിദിനം 1.5 ല
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZLAnm1StkS4gFKT5hQ"}
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  numbers not found in the article: 18, 21, 22
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 9 ('ആഗോള വിപണിയിൽ തിങ്കളാഴ്ച രാവിലെ 9.11-ന് സ്പോട്ട് സ്വർണവില 0.'); 11 ('ആഗോള വിപണിയിൽ തിങ്കളാഴ്ച രാവിലെ 9.11-ന് സ്പോട്ട് സ്വർണവില 0.'); 85 ('ജനുവരിയിൽ യുഎസ് ഫെഡറൽ റിസർവ് പലിശ നിരക്ക് വീണ്ടും ഉയർത്താനുള'); 13 ('ഈ പാദത്തിൽ മാത്രം വിലയിൽ 13 ശതമാനത്തിലധികം ഇടിവുണ്ടായി.'); 9 ('ആഗോള സ്പോട്ട് സ്വർണം (രാവിലെ 9:11): $3,613.99 / ഔൺസ് 0.69% ഇ'); 11 ('ആഗോള സ്പോട്ട് സ്വർണം (രാവിലെ 9:11): $3,613.99 / ഔൺസ് 0.69% ഇ')
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVZLssYa4vqTzke8S6Vh"}
-proofread skipped: free models not efficient (3 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+free models unavailable: free models not efficient (14 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiVe5byzJuhaV97JGmgd2"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 11 news waiting in the queue (written in priority order)
@@ -124,21 +95,21 @@ NOT filed (N) ചാലിയാറിൽ തെരുവുനായകൾ ക�
 try (N) manual=False: സ്വർണവില ഇനിയും തകർന്ന് താഴേക്ക്..കോളടിച്ചു..സ്വർണവ്യാപാരി പ
 NOT filed (N) സ്വർണവില ഇനിയും തകർന്ന് താഴേക്ക്..കോളടിച്ചു..സ്വർണ: all free models failed: no usable answer from the models
 try (N) manual=False: ‘ഫാന്റസി വേൾഡി’ന്റെ ഒത്തുചേരലുകൾ പതിവ്; പകൽ സൗഹൃദംപങ്കിടൽ, ര
-NOT filed (N) ‘ഫാന്റസി വേൾഡി’ന്റെ ഒത്തുചേരലുകൾ പതിവ്; പകൽ സൗഹൃദം: all free models failed: no usable answer from the models
+NOT filed (N) ദുബായിൽ സ്വർണവില ഇടിഞ്ഞു; 24 കാരറ്റിന് 436 ദിർഹം, : all free models failed: no usable answer from the models
 try (N) manual=False: അഡീഷണൽ ഡിഎംഒക്ക് ‘വെട്ട്’ തസ്തിക നിലമ്പൂരിലെത്തി
-NOT filed (N) വിറ്റുവരവ് നാലുകോടിയിലേക്ക്; വേങ്ങര കൂരിയാട് ദേശീയ: all free models failed: no usable answer from the models
+NOT filed (N) ‘ഫാന്റസി വേൾഡി’ന്റെ ഒത്തുചേരലുകൾ പതിവ്; പകൽ സൗഹൃദം: all free models failed: no usable answer from the models
 try (N) manual=False: തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും | തൃശ്ശൂർ–
-NOT filed (N) തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും : all free models failed: no usable answer from the models
+NOT filed (N) വിറ്റുവരവ് നാലുകോടിയിലേക്ക്; വേങ്ങര കൂരിയാട് ദേശീയ: all free models failed: no usable answer from the models
 try (N) manual=False: വെളിച്ചം ചാരിറ്റിക്ക് ആംബുലൻസ് കൈമാറി | തേഞ്ഞിപ്പലം വെളിച്ചം
-NOT filed (N) വെളിച്ചം ചാരിറ്റിക്ക് ആംബുലൻസ് കൈമാറി | തേഞ്ഞിപ്പല: all free models failed: no usable answer from the models
+NOT filed (N) തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും : all free models failed: no usable answer from the models
 try (N) manual=False: തുഞ്ചന്റെ മണ്ണിൽ  പെണ്ണെഴുത്തിന്റെ കരുത്ത്
-NOT filed (N) അഡീഷണൽ ഡിഎംഒക്ക് ‘വെട്ട്’ തസ്തിക നിലമ്പൂരിലെത്തി: all free models failed: no usable answer from the models
+NOT filed (N) വെളിച്ചം ചാരിറ്റിക്ക് ആംബുലൻസ് കൈമാറി | തേഞ്ഞിപ്പല: all free models failed: no usable answer from the models
 try (N) manual=False: സാങ്കേതിക വിദ്യയുടെ കരുത്തിൽ കോഫി ക്യൂബ്; നൂതന ഉത്പന്നവുമായ
-NOT filed (N) തുഞ്ചന്റെ മണ്ണിൽ  പെണ്ണെഴുത്തിന്റെ കരുത്ത്: all free models failed: no usable answer from the models
+NOT filed (N) അഡീഷണൽ ഡിഎംഒക്ക് ‘വെട്ട്’ തസ്തിക നിലമ്പൂരിലെത്തി: all free models failed: no usable answer from the models
 try (N) manual=False: ദേശീയ സരസ് മേളയിൽ 3.97 കോടിയുടെ വിറ്റുവരവ്; പ്രതിദിനം 1.5 ല
+NOT filed (N) തുഞ്ചന്റെ മണ്ണിൽ  പെണ്ണെഴുത്തിന്റെ കരുത്ത്: all free models failed: no usable answer from the models
 NOT filed (N) സാങ്കേതിക വിദ്യയുടെ കരുത്തിൽ കോഫി ക്യൂബ്; നൂതന ഉത: all free models failed: no usable answer from the models
 NOT filed (N) ദേശീയ സരസ് മേളയിൽ 3.97 കോടിയുടെ വിറ്റുവരവ്; പ്രതി: all free models failed: no usable answer from the models
-NOT filed (N) ദുബായിൽ സ്വർണവില ഇടിഞ്ഞു; 24 കാരറ്റിന് 436 ദിർഹം, : stale: price news from 28 Dec, not today
 candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 11, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
