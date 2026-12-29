@@ -1,5 +1,5 @@
-writing [N]: Gold Rate Today: ഒരു ലക്ഷത്തിന് താഴെ 'നില' ഉറപ്പിച്ചോ ? ; അറ
 writing [N]: രണ്ടുകിലോയോളം കഞ്ചാവുമായി പശ്ചിമബംഗാൾ സ്വദേശികൾ പിടിയിൽ | വള
+writing [N]: Gold Rate Today: ഒരു ലക്ഷത്തിന് താഴെ 'നില' ഉറപ്പിച്ചോ ? ; അറ
 writing [N]: വെളിച്ചം ചാരിറ്റിക്ക് ആംബുലൻസ് കൈമാറി | തേഞ്ഞിപ്പലം വെളിച്ചം
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
@@ -72,36 +72,16 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no lo
-not available on this plan: gemini/gemini-2.5-flash
-fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.2-flash
 fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
   "error": {
     "code": 429,
@@ -122,26 +102,16 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
-fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-dead for this round: gemini/gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
@@ -149,82 +119,97 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PmKNhAPfViVQMBcXm"}
+free models unavailable: free models not efficient (30 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3PyP3Dz5RdCcp5MS3P"}
 writing [N]: ആറുവയസ്സുകാരിക്കെതിരെ ലൈംഗികാതിക്രമം: പ്രതിക്ക് 20 വർഷം തടവ്
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PnJQpkWT278Po4bBf"}
+free models unavailable: free models not efficient (30 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3PzVFZnwp8HJwNLUnT"}
 writing [N]: പരിമിതികളുടെ അതിരുകളില്ലാതെ 'സജീവചക്രങ്ങൾ' | മലപ്പുറത്ത് ഭിന
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2Pozs8motViqfobkJv"}
+free models unavailable: free models not efficient (30 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3Q2ZmcopBpbbvjTAP3"}
 writing [N]: മനംകവർന്ന് ചൊവ്വാണ വഴിയോരം | ചൊവ്വാണ വഴിയോരപ്പൂന്തോട്ടം സന്ദ
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PpsSbggDTJD9cCESx"}
+free models unavailable: free models not efficient (30 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3Q3cH7AFr581cUTTjK"}
 writing [N]: സ്വർണവില ഇനിയും കുറയും, അത് കഴിഞ്ഞ് പഴയത് പോലെ ഉയരും, ഖനനം ക
-free models unavailable: free models not efficient (39 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PripZtpbq9dYY8RJb"}
+free models unavailable: free models not efficient (30 failures in a row): using Claude
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PsNG55Hn1UyiC7Xgd"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PsVxXFuaKJKdyXeLH"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3Q5iHQQ3Jc9kMywKRj"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3Q66qkGXbLGU2AVoBp"}
 writing [N]: പ്രതിഭ ക്ലാസിക് ലൈബ്രറി പദവിയിലേക്ക് പുസ്തകശേഖരണം തുടങ്ങി | 
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3Q7DKrxsVWysdpTtFW"}
 writing [N]: ഗ്രാമീണബാങ്ക് ശാഖ പുതിയ കെട്ടിടത്തിൽ പ്രവർത്തനം തുടങ്ങി | കേ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PtNnHQLma2J1Z6YcR"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PtYTsgMmMhJk7ufsg"}
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3Q8Ko9Yc4YQRaTdXaD"}
 writing [R]: കെ.കെ. വിജയൻ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-writing [N]: തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും | തൃശ്ശൂർ–
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PuFsXpmy96JqX73Rj"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PuRYX5Ch13BEJC6DF"}
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3Q9Frkxz2SmsrXXzDc"}
 writing [N]: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ ഇടിവ്: പവന് 960 രൂപ കുറഞ്ഞ് 92,36
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+writing [N]: തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും | തൃശ്ശൂർ–
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QAFPXWSnwGFkc7iGV"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QAYVn1p9JeJhEmB4e"}
 writing [N]: ജയകുമാറിന്റെ ഓർമ്മകളുമായി ഉള്ളാട്ടിൽ അച്ചു | കെ.ജയകുമാറിൻ്റെ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-writing [N]: തീരദേശ ജനവാസമേഖലയിൽ റിസർവ് ഫോറസ്റ്റ് നടപ്പാക്കരുത്- സി.എം.പിclaude rewrite failed:
- anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2Pv9x5D9RpbrmEGcnn"}
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PvK89SeHbrNFpWw8G"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PvbELErpLpBhuMJoD"}
-writing [N]: അംഗപരിമിതരുടെ സംഗമം: അവകാശപ്രഖ്യാപന റാലി | നിലമ്പൂരിൽ ഭിന്നശ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QBNc6daXP3RJqZ3MV"}
+writing [N]: തീരദേശ ജനവാസമേഖലയിൽ റിസർവ് ഫോറസ്റ്റ് നടപ്പാക്കരുത്- സി.എം.പി
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QBy4srAEdsmyRktin"}
 writing [N]: ഐക്കൺ ഇന്റലക്ച്വൽ കോൺക്ലേവിന് തുടക്കം | മഅദിൻ ഇന്റലക്ച്വൽ കോ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PwgyDaze57q5NqicC"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PwmRaifK4ymn8UCR5"}
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+writing [N]: അംഗപരിമിതരുടെ സംഗമം: അവകാശപ്രഖ്യാപന റാലി | നിലമ്പൂരിൽ ഭിന്നശ
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QDnhwvkAZdw3K8xGp"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QDrRYggyrcXe3dxPj"}
 writing [N]: കൂടപ്പിറപ്പുപോലെ സിറാജുദ്ദീൻ | കെ. ജയകുമാറിൻ്റെ ഓർമകളിൽ സഹായ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-writing [N]: കെ. ജയകുമാറിന്റെ വിയോഗം തീരാനഷ്ടം -നജീബ് കാന്തപുരം | കെ ജയകു
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QEx9dycbGCfxTM48C"}
 writing [N]: വേങ്ങശ്ശേരി എൻ എസ് എസ് ഹൈസ്കൂളിൽ ടീൻസ് ക്ളബ്ബിൻ്റെ ആഭിമുഖ്യത
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PxohKeR57qKAmeYcW"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2Py35wY6Miri45trie"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2PyAGz4eqvekudSvPn"}
-writing [N]: 'കമ്യൂണിസത്തോട് സാമ്രാജ്യത്വത്തിന് അടങ്ങാത്ത പകയാണ്, ആ പകയാണ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QFc6Z81qYzyvKsoSZ"}
+writing [N]: കെ. ജയകുമാറിന്റെ വിയോഗം തീരാനഷ്ടം -നജീബ് കാന്തപുരം | കെ ജയകു
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QGHXezCqcW1sGucqS"}
 writing [N]: അൽമനാർ 'പ്രകൃതിപാഠം' യാത്ര | രണ്ടത്താണി അൽമനാർ സ്കൂളിൽ മാതൃഭ
-free models unavailable: free models not efficient (41 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2Pywerifaay24z6BB6"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV2Pz4M2r4KcxzECgFXM"}
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+writing [N]: 'കമ്യൂണിസത്തോട് സാമ്രാജ്യത്വത്തിന് അടങ്ങാത്ത പകയാണ്, ആ പകയാണ
+free models unavailable: free models not efficient (31 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QHcPrGeu8ZCY1VK6c"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3QHqnqnduYXLr5cZPm"}
+ok gemini/gemini-3-flash-preview (18s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  numbers not found in the article: 9
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (3 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiV3RKTJNtt2E7G3h15xC"}
+proofread skipped: free models not efficient (3 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images NOT made for 'Two West Bengal natives arrested with 1.': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0537","first":"MP-1128"}
+posting job started at once
+write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 42 news waiting in the queue (written in priority order)
-candidate filter: collected=29, not written=4, not written=3, already filed=2, not written=2, not written=1, not written=1
-to write: 1 Manjeri + 0 Kondotty + 28 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 1 Manjeri, 0 Kondotty, 28 Malappuram; time left 29 min
-try (N) manual=False: പ്രായപൂർത്തിയാവാത്ത കുട്ടികൾക്ക് വിൽപന ലക്ഷ്യം; മലപ്പുറത്ത് 
+write round: 27 news waiting in the queue (written in priority order)
+candidate filter: collected=27
+to write: 1 Manjeri + 0 Kondotty + 26 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 26 Malappuram; time left 29 min
 try (N) manual=False: Gold Rate Today: ഒരു ലക്ഷത്തിന് താഴെ 'നില' ഉറപ്പിച്ചോ ? ; അറ
 try (N) manual=False: രണ്ടുകിലോയോളം കഞ്ചാവുമായി പശ്ചിമബംഗാൾ സ്വദേശികൾ പിടിയിൽ | വള
-skip (N) similar to a filed story: പ്രായപൂർത്തിയാവാത്ത കുട്ടികൾക്ക് വിൽപന ലക്ഷ്യം; മല
 try (N) manual=False: വെളിച്ചം ചാരിറ്റിക്ക് ആംബുലൻസ് കൈമാറി | തേഞ്ഞിപ്പലം വെളിച്ചം
-NOT filed (N) രണ്ടുകിലോയോളം കഞ്ചാവുമായി പശ്ചിമബംഗാൾ സ്വദേശികൾ പി: all free models failed: no usable answer from the models
+NOT filed (N) Gold Rate Today: ഒരു ലക്ഷത്തിന് താഴെ 'നില' ഉറപ്പിച: all free models failed: no usable answer from the models
 try (N) manual=False: ആറുവയസ്സുകാരിക്കെതിരെ ലൈംഗികാതിക്രമം: പ്രതിക്ക് 20 വർഷം തടവ്
 NOT filed (N) ആറുവയസ്സുകാരിക്കെതിരെ ലൈംഗികാതിക്രമം: പ്രതിക്ക് 20: all free models failed: no usable answer from the models
 try (N) manual=False: ക്രിസ്മസ് തിരക്ക് ഒഴിഞ്ഞു; ബംഗളൂരു ബസ് നിരക്കും കുറഞ്ഞു
@@ -242,48 +227,49 @@ NOT filed (N) സ്വർണവില ഇനിയും കുറയും, �
 try (N) manual=False: സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ ഇടിവ്: പവന് 960 രൂപ കുറഞ്ഞ് 92,36
 NOT filed (N) വെളിച്ചം ചാരിറ്റിക്ക് ആംബുലൻസ് കൈമാറി | തേഞ്ഞിപ്പല: all free models failed: no usable answer from the models
 try (N) manual=False: പ്രതിഭ ക്ലാസിക് ലൈബ്രറി പദവിയിലേക്ക് പുസ്തകശേഖരണം തുടങ്ങി | 
-NOT filed (N) Gold Rate Today: ഒരു ലക്ഷത്തിന് താഴെ 'നില' ഉറപ്പിച: all free models failed: no usable answer from the models
-try (N) manual=False: ഗ്രാമീണബാങ്ക് ശാഖ പുതിയ കെട്ടിടത്തിൽ പ്രവർത്തനം തുടങ്ങി | കേ
 NOT filed (N) പ്രതിഭ ക്ലാസിക് ലൈബ്രറി പദവിയിലേക്ക് പുസ്തകശേഖരണം : all free models failed: no usable answer from the models
-try (R) manual=False: കെ.കെ. വിജയൻ
+try (N) manual=False: ഗ്രാമീണബാങ്ക് ശാഖ പുതിയ കെട്ടിടത്തിൽ പ്രവർത്തനം തുടങ്ങി | കേ
 NOT filed (N) ഗ്രാമീണബാങ്ക് ശാഖ പുതിയ കെട്ടിടത്തിൽ പ്രവർത്തനം തു: all free models failed: no usable answer from the models
-try (N) manual=False: തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും | തൃശ്ശൂർ–
+try (R) manual=False: കെ.കെ. വിജയൻ
 NOT filed (R) കെ.കെ. വിജയൻ: all free models failed: no usable answer from the models
+try (N) manual=False: തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും | തൃശ്ശൂർ–
+NOT filed (N) സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ ഇടിവ്: പവന് 960 രൂപ കുറ: all free models failed: no usable answer from the models
 try (N) manual=False: ജയകുമാറിന്റെ ഓർമ്മകളുമായി ഉള്ളാട്ടിൽ അച്ചു | കെ.ജയകുമാറിൻ്റെ
 NOT filed (N) തൃശ്ശൂർ-പൊന്നാനി കോൾവികസനം; സംയുക്തയോഗം വിളിക്കും : all free models failed: no usable answer from the models
 try (N) manual=False: തീരദേശ ജനവാസമേഖലയിൽ റിസർവ് ഫോറസ്റ്റ് നടപ്പാക്കരുത്- സി.എം.പി
-NOT filed (N) സംസ്ഥാനത്ത് സ്വർണവിലയിൽ വൻ ഇടിവ്: പവന് 960 രൂപ കുറ: all free models failed: no usable answer from the models
-try (N) manual=False: സരസ് മേളയിൽ ശ്രദ്ധേയമായി നാട്ടങ്ങാടി
 NOT filed (N) ജയകുമാറിന്റെ ഓർമ്മകളുമായി ഉള്ളാട്ടിൽ അച്ചു | കെ.ജയ: all free models failed: no usable answer from the models
+try (N) manual=False: സരസ് മേളയിൽ ശ്രദ്ധേയമായി നാട്ടങ്ങാടി
+skip (N) could not open: സരസ് മേളയിൽ ശ്രദ്ധേയമായി നാട്ടങ്ങാടി [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
 try (N) manual=False: ഹനുമാൻ കാവിൽ
 മണ്ഡല മഹോത്സവം സമാപിച്ചു
 NOT filed (N) തീരദേശ ജനവാസമേഖലയിൽ റിസർവ് ഫോറസ്റ്റ് നടപ്പാക്കരുത്: all free models failed: no usable answer from the models
 try (N) manual=False: കേരനാട്ടിൽ വിളവ്  
 കുറഞ്ഞ് നാളികേരം
-skip (N) could not open: സരസ് മേളയിൽ ശ്രദ്ധേയമായി നാട്ടങ്ങാടി [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
+skip (N) could not open: കേരനാട്ടിൽ വിളവ്  
+കുറഞ്ഞ് നാളികേരം [https://www.keralakaumudi.com/kerala/general/coconut-yield-d] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/kerala/genera
 try (N) manual=False: ഐക്കൺ ഇന്റലക്ച്വൽ കോൺക്ലേവിന് തുടക്കം | മഅദിൻ ഇന്റലക്ച്വൽ കോ
 skip (N) could not open: ഹനുമാൻ കാവിൽ
 മണ്ഡല മഹോത്സവം സമാപിച്ചു [https://www.keralakaumudi.com/local/malappuram/local-news--m] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
 try (N) manual=False: അംഗപരിമിതരുടെ സംഗമം: അവകാശപ്രഖ്യാപന റാലി | നിലമ്പൂരിൽ ഭിന്നശ
-skip (N) could not open: കേരനാട്ടിൽ വിളവ്  
-കുറഞ്ഞ് നാളികേരം [https://www.keralakaumudi.com/kerala/general/coconut-yield-d] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/kerala/genera
-try (N) manual=False: കാർഷികമേള ലോഗോ പ്രകാശനംചെയ്തു | കാളികാവിൽ കതിരൊളി കാർഷികമേള:
-NOT filed (N) അംഗപരിമിതരുടെ സംഗമം: അവകാശപ്രഖ്യാപന റാലി | നിലമ്പൂ: all free models failed: no usable answer from the models
-try (N) manual=False: വേങ്ങശ്ശേരി എൻ എസ് എസ് ഹൈസ്കൂളിൽ ടീൻസ് ക്ളബ്ബിൻ്റെ ആഭിമുഖ്യത
-skip (N) similar to a filed story: കാർഷികമേള ലോഗോ പ്രകാശനംചെയ്തു | കാളികാവിൽ കതിരൊളി 
-try (N) manual=False: കൂടപ്പിറപ്പുപോലെ സിറാജുദ്ദീൻ | കെ. ജയകുമാറിൻ്റെ ഓർമകളിൽ സഹായ
 NOT filed (N) ഐക്കൺ ഇന്റലക്ച്വൽ കോൺക്ലേവിന് തുടക്കം | മഅദിൻ ഇന്റ: all free models failed: no usable answer from the models
-try (N) manual=False: കെ. ജയകുമാറിന്റെ വിയോഗം തീരാനഷ്ടം -നജീബ് കാന്തപുരം | കെ ജയകു
+try (N) manual=False: വേങ്ങശ്ശേരി എൻ എസ് എസ് ഹൈസ്കൂളിൽ ടീൻസ് ക്ളബ്ബിൻ്റെ ആഭിമുഖ്യത
+NOT filed (N) അംഗപരിമിതരുടെ സംഗമം: അവകാശപ്രഖ്യാപന റാലി | നിലമ്പൂ: all free models failed: no usable answer from the models
+try (N) manual=False: കൂടപ്പിറപ്പുപോലെ സിറാജുദ്ദീൻ | കെ. ജയകുമാറിൻ്റെ ഓർമകളിൽ സഹായ
 NOT filed (N) കൂടപ്പിറപ്പുപോലെ സിറാജുദ്ദീൻ | കെ. ജയകുമാറിൻ്റെ ഓർ: all free models failed: no usable answer from the models
+try (N) manual=False: കെ. ജയകുമാറിന്റെ വിയോഗം തീരാനഷ്ടം -നജീബ് കാന്തപുരം | കെ ജയകു
+NOT filed (N) വേങ്ങശ്ശേരി എൻ എസ് എസ് ഹൈസ്കൂളിൽ ടീൻസ് ക്ളബ്ബിൻ്റെ: all free models failed: no usable answer from the models
 try (N) manual=False: 'കമ്യൂണിസത്തോട് സാമ്രാജ്യത്വത്തിന് അടങ്ങാത്ത പകയാണ്, ആ പകയാണ
 NOT filed (N) കെ. ജയകുമാറിന്റെ വിയോഗം തീരാനഷ്ടം -നജീബ് കാന്തപുരം: all free models failed: no usable answer from the models
 try (N) manual=False: അൽമനാർ 'പ്രകൃതിപാഠം' യാത്ര | രണ്ടത്താണി അൽമനാർ സ്കൂളിൽ മാതൃഭ
-NOT filed (N) വേങ്ങശ്ശേരി എൻ എസ് എസ് ഹൈസ്കൂളിൽ ടീൻസ് ക്ളബ്ബിൻ്റെ: all free models failed: no usable answer from the models
-NOT filed (N) 'കമ്യൂണിസത്തോട് സാമ്രാജ്യത്വത്തിന് അടങ്ങാത്ത പകയാണ: all free models failed: no usable answer from the models
 NOT filed (N) അൽമനാർ 'പ്രകൃതിപാഠം' യാത്ര | രണ്ടത്താണി അൽമനാർ സ്ക: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 28, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
-carousel for 0 of 0 stories, the rest reel only
-filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 27 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":38} 
-stories: 0
+NOT filed (N) 'കമ്യൂണിസത്തോട് സാമ്രാജ്യത്വത്തിന് അടങ്ങാത്ത പകയാണ: all free models failed: no usable answer from the models
+auto images failed for 'Two West Bengal natives arrested with 1.': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
+auto images: 0 of 1 stories ({'pollinations': 1})
+posting job started at once
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 26, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 29 min
+carousel for 0 of 1 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
+queue: 26 news waiting to be written
+write_stories.yml started
+All News sheet: {"ok":true,"added":0,"updated":27} 
+stories: 1
