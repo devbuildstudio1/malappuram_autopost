@@ -21,6 +21,9 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (11s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -41,18 +44,150 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 2 problems
+  Slide 3 contains an incomplete/unclear Malayalam line "മൊറയൂർ അരിമ്പ്ര<|message|>" which is ungrammatical and has no clear meaning
+  Reel script omits the article’s important detail that Rafeeq Olikkathodi is the son of the late Alavi Musliyar and Sainaba (and that his mother’s support was crucial)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  fact-check: Slide 3 contains an incomplete/unclear Malayalam line "മൊറയൂർ അരിമ്പ്ര<|message|>" which is ungrammatical and has no clear meaning
+  fact-check: Reel script omits the article’s important detail that Rafeeq Olikkathodi is the son of the late Alavi Musliyar and Sainaba (and that his mother’s support was crucial)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
-dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
-dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
-not available on this plan: mistral/mistral-small-latest
-prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiXsjfzRk5qKkwkhjiBvZ"}
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (11s)
+attempt 2 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (10s)
+attempt 3 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (9s)
+attempt 4 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (8s)
+attempt 5 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (8s)
+attempt 6 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (2s)
+attempt 7 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (10s)
+attempt 8 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (8s)
+attempt 9 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (2s)
+attempt 10 cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: 9 problems
+  missing key: malayalam_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiXvom6xdNYa8qxF8qc54"}
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (20s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast (11s)
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images NOT made for 'Malappuram NRI businessman Rafeeq Olikka': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1812","first":"MP-1165"}
+posting job started at once
+write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
 write round: 3 news waiting in the queue (written in priority order)
@@ -68,10 +203,13 @@ skip (N) could not open: ഇനി തങ്ങളെന്ന്
 വിളിക്കില്ലെന്ന്
 കെ.ടി. ജലീൽ [https://www.keralakaumudi.com/kerala/general/kerala-1842420] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/kerala/genera
 skip (N) could not open: കോയമ്പത്തൂരിൽ കാറിൽ കടത്തിയ 110 കിലോ കഞ്ചാവ് പിടിക [https://timeskerala.com/national/coimbatore-110kg-marijuana-] 429 Client Error: Too Many Requests for url: https://timeskerala.com/national/co
-NOT filed (N) പ്രതിസന്ധികളെ അതിജീവിച്ച് റഫീഖ് ഒലിക്കത്തൊടിക്ക് ഡ: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 3, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
-carousel for 0 of 0 stories, the rest reel only
-filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 3 news waiting to be written
+auto images failed for 'Malappuram NRI businessman Rafeeq Olikka': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+posting job started at once
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 3, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 27 min
+carousel for 0 of 1 stories, the rest reel only
+filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
+queue: 2 news waiting to be written
+write_stories.yml started
 All News sheet: {"ok":true,"added":0,"updated":3} 
-stories: 0
+stories: 1
