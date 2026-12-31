@@ -1,4 +1,4 @@
-writing [N]: നവജാതശിശുക്കൾക്കായി മെഗാ തീവ്രപരിചരണ വിഭാഗവുമായി ശിഹാബ് തങ്ങ
+writing [N]: പോലീസിലെ ഒരു വിഭാഗത്തെ ഇപ്പോഴും നിയന്ത്രിക്കുന്നത് അജിത്കുമാ
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
@@ -6,11 +6,19 @@ fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
+writing [N]: മൂന്ന് പതിറ്റാണ്ടിലേറെ നീണ്ട പ്രവാസത്തിന് വിരാമം; അബ്ദുൽ അസീ
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.7-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -21,11 +29,29 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+writing [R]: സൂചനാ ബോർഡുകൾ സ്ഥാപിക്കാൻ നിർദേശം | Deepika | The Largest R
+free models unavailable: free models not efficient (6 failures in a row): using Claude
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleafail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+
+dead for this round: gemini/gemini-3-flash-preview
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZKCVTpeF8H1vkCrM7cs"}
+fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no lo
+not available on this plan: gemini/gemini-2.5-flash
 fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {
   "error": {
     "code": 404,
@@ -36,46 +62,87 @@ fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.2-flash
+fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+dead for this round: gemini/gemini-omni-1.1-flash
 fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
+dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (14 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZH9SfLibEfN7GzkraJj"}
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: writing [N]: തുഞ്ചത്തെഴുത്തച്ഛന് 108 അടി ഉയരമുള്ള പ്രതിമ പ്രഖ്യാപിച്ചു
+anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZKCcBtosNYwY9aiZ75k"}
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZKCcym7FHVWJy6tzxup"}
+writing [N]: കാലിക്കറ്റിന് യോഗ്യത
+free models unavailable: free models not efficient (24 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZKCggGkcLK1PEpRkve7"}
+fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
+not available on this plan: mistral/mistral-small-latest
+free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZKCiyRfQv8aiyKQDXBa"}
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 7 news waiting in the queue (written in priority order)
-candidate filter: collected=7
-to write: 0 Manjeri + 0 Kondotty + 7 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 7 Malappuram; time left 29 min
-try (N) manual=False: നിലന്പൂരിൽ വ്യാജപാസിൽ മണ്ണ് ഖനനം: കേസ് ഒതുക്കാൻ നീക്കം | Dee
-try (N) manual=False: സംസ്ഥാന ബീച്ച് സോക്കർ; മലപ്പുറം ജേതാക്കൾ
-try (N) manual=False: നവജാതശിശുക്കൾക്കായി മെഗാ തീവ്രപരിചരണ വിഭാഗവുമായി ശിഹാബ് തങ്ങ
-skip (N) could not open: സംസ്ഥാന ബീച്ച് സോക്കർ; മലപ്പുറം ജേതാക്കൾ [https://www.deshabhimani.com/sports/more-sports-deshabhimani] 403 Client Error: Forbidden for url: https://www.deshabhimani.com/sports/more-sp
-try (N) manual=False: കീഴാറ്റൂർ താലപ്പൊലി മഹോത്സവം നാളെ മുതൽ
-skip (N) could not open: നിലന്പൂരിൽ വ്യാജപാസിൽ മണ്ണ് ഖനനം: കേസ് ഒതുക്കാൻ നീ [https://www.deepika.com/district-news/malappuram/soil-mining] 403 Client Error: Forbidden for url: https://www.deepika.com/district-news/malap
+write round: 27 news waiting in the queue (written in priority order)
+candidate filter: collected=15, not written=4, not written=3, already filed=2, not written=1, not written=1, not written=1
+to write: 1 Manjeri + 0 Kondotty + 14 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 1 Manjeri, 0 Kondotty, 14 Malappuram; time left 29 min
+try (N) manual=False: ജനുവരിക്ക് മുൻപേ 'ഷോക്ക്' ട്രീറ്റ്മെന്റ്; സ്വർണവിലയിൽ വമ്പൻ 
+try (N) manual=False: 2026ലെ അവസാന ദിനം കേരളത്തിൽ സ്വർണവിലയിൽ വർധന, ആഗോള വിപണി 201
+try (N) manual=False: വർഷാവസാന ദിനത്തിൽ സ്വർണവില ഉയർന്നു: പവന് 520 രൂപ കൂടി 92,400
+skip (N) today's price is already filed: വർഷാവസാന ദിനത്തിൽ സ്വർണവില ഉയർന്നു: പവന് 520 രൂപ ക
+try (N) manual=False: വർഷാവസാനം സ്വർണം പണി തന്നു! വില മേലോട്ട്, ഡിസംബർ 31-ലെ നിരക്
+skip (N) today's price is already filed: വർഷാവസാനം സ്വർണം പണി തന്നു! വില മേലോട്ട്, ഡിസംബർ 3
+try (N) manual=False: വർഷാവസാന ദിനത്തിൽ സ്വർണവില വീണ്ടും ഉയർന്നു; 2027ൽ വില കുറയുമ
+skip (N) today's price is already filed: ജനുവരിക്ക് മുൻപേ 'ഷോക്ക്' ട്രീറ്റ്മെന്റ്; സ്വർണവില
+try (N) manual=False: സ്വർണവില ഇന്ന് കൂടി; പവന് ₹520 ഉയർന്ന് ₹92,400 ആയി
+skip (N) today's price is already filed: 2026ലെ അവസാന ദിനം കേരളത്തിൽ സ്വർണവിലയിൽ വർധന, ആഗോള
+try (N) manual=False: സ്വർണവില ഒരു മാസത്തെ ഏറ്റവും കുറഞ്ഞ നിലയിൽ; ഇന്ന് പവന് ₹1,36
+skip (N) similar to a filed story: സ്വർണവില ഒരു മാസത്തെ ഏറ്റവും കുറഞ്ഞ നിലയിൽ; ഇന്ന് 
+try (N) manual=False: സ്വർണവില മുന്നേറി; വർഷാവസാന ദിനത്തിൽ മഞ്ഞലോഹം തിളങ്ങി, പവൻ, 
+skip (N) today's price is already filed: വർഷാവസാന ദിനത്തിൽ സ്വർണവില വീണ്ടും ഉയർന്നു; 2027ൽ 
+try (N) manual=False: സ്വർണവിലയിൽ ചരിത്രത്തിലെ ഏറ്റവും വലിയ കയറ്റിറക്കം; റെക്കോർഡ്
+skip (N) today's price is already filed: സ്വർണവില മുന്നേറി; വർഷാവസാന ദിനത്തിൽ മഞ്ഞലോഹം തിളങ
+try (N) manual=False: സ്വർണം വെറുതെ കൊതിപ്പിച്ചു; ഇടിയുമെന്ന പ്രതീക്ഷയ്ക്കിടെ കുതി
+skip (N) today's price is already filed: സ്വർണവില ഇന്ന് കൂടി; പവന് ₹520 ഉയർന്ന് ₹92,400 ആയി
+try (N) manual=False: പോലീസിലെ ഒരു വിഭാഗത്തെ ഇപ്പോഴും നിയന്ത്രിക്കുന്നത് അജിത്കുമാ
+skip (N) today's price is already filed: സ്വർണം വെറുതെ കൊതിപ്പിച്ചു; ഇടിയുമെന്ന പ്രതീക്ഷയ്ക
+try (R) manual=False: സൂചനാ ബോർഡുകൾ സ്ഥാപിക്കാൻ നിർദേശം | Deepika | The Largest R
+skip (N) today's price is already filed: സ്വർണവിലയിൽ ചരിത്രത്തിലെ ഏറ്റവും വലിയ കയറ്റിറക്കം;
+try (N) manual=False: മൂന്ന് പതിറ്റാണ്ടിലേറെ നീണ്ട പ്രവാസത്തിന് വിരാമം; അബ്ദുൽ അസീ
+NOT filed (R) സൂചനാ ബോർഡുകൾ സ്ഥാപിക്കാൻ നിർദേശം | Deepika | The: all free models failed: no usable answer from the models
 try (N) manual=False: തുഞ്ചത്തെഴുത്തച്ഛന് 108 അടി ഉയരമുള്ള പ്രതിമ പ്രഖ്യാപിച്ചു
-skip (N) could not open: കീഴാറ്റൂർ താലപ്പൊലി മഹോത്സവം നാളെ മുതൽ [https://www.mangalam.com/news/detail/890255-news-details.htm] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/890255
-try (N) manual=False: വായനക്കാരാണ് സാഹിത്യകൃതിയുടെ യഥാർഥ വിധികർത്താക്കൾ: ഷിബു ചക്ര
-skip (N) could not open: തുഞ്ചത്തെഴുത്തച്ഛന് 108 അടി ഉയരമുള്ള പ്രതിമ പ്രഖ്യ [https://www.mangalam.com/news/detail/890250-news-details.htm] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/890250
+NOT filed (N) പോലീസിലെ ഒരു വിഭാഗത്തെ ഇപ്പോഴും നിയന്ത്രിക്കുന്നത്: all free models failed: no usable answer from the models
 try (N) manual=False: കാലിക്കറ്റിന് യോഗ്യത
-skip (N) could not open: വായനക്കാരാണ് സാഹിത്യകൃതിയുടെ യഥാർഥ വിധികർത്താക്കൾ: [https://www.mangalam.com/news/detail/890253-news-details.htm] 403 Client Error: Forbidden for url: https://www.mangalam.com/news/detail/890253
-skip (N) could not open: കാലിക്കറ്റിന് യോഗ്യത [https://www.mangalam.com/en-news/detail/890225-news-details.] 403 Client Error: Forbidden for url: https://www.mangalam.com/en-news/detail/890
-NOT filed (N) നവജാതശിശുക്കൾക്കായി മെഗാ തീവ്രപരിചരണ വിഭാഗവുമായി ശ: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 7, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
+NOT filed (N) തുഞ്ചത്തെഴുത്തച്ഛന് 108 അടി ഉയരമുള്ള പ്രതിമ പ്രഖ്യ: all free models failed: no usable answer from the models
+NOT filed (N) കാലിക്കറ്റിന് യോഗ്യത: all free models failed: no usable answer from the models
+NOT filed (N) മൂന്ന് പതിറ്റാണ്ടിലേറെ നീണ്ട പ്രവാസത്തിന് വിരാമം; : all free models failed: no usable answer from the models
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 1, 'N': 14, 'K': 0}, done={'R': 0, 'N': 0, 'K': 0}, time left 29 min
 carousel for 0 of 0 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 0 Malappuram (targets 200 + 200 + 200)
-queue: 7 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":7} 
+queue: 5 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":15} 
 stories: 0
