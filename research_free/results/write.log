@@ -1,8 +1,8 @@
 writing [N]: നിലമ്പൂർ സ്വദേശി അബൂബക്കർ വാഹനാപകടത്തിൽ മരണപ്പെട്ടു
-writing [N]: പുതുവർഷാഘോഷം സംഘടിപ്പിച്ചു. | ചേലേമ്പ്ര പൂളപ്പൊയിൽ അങ്കണവാടി
+writing [N]: ഫാത്തിമ ഹന്നയ്ക്ക് ദേശീയ എൻ.എസ്.എസ്. ക്യാമ്പിൽ സെലക്ഷൻ | ദേശ
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: ഇനി കരിപ്പൂരിലേക്കുള്ള യാത്ര രാജകീയമാകും; 19.45 കോടിയുടെ പ്ര
+writing [N]: സാംസ്കാരിക സായാഹ്നം | അയിലക്കാട് സംഘവേദി ഗ്രന്ഥാലയത്തിൽ സാംസ
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
@@ -16,17 +16,12 @@ fail gemini/gemini-3.8-flash: gemini gemini-3.8-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.8-flash
+fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.7-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
-fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.7-flash
 fail gemini/gemini-3.7-flash: gemini gemini-3.7-flash 429: {
   "error": {
     "code": 429,
@@ -62,18 +57,6 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (8s)
-ok gemini/gemini-3-flash-preview (8s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  numbers not found in the article: 01numbers not found in the article: 01
-
-  not grounded: location 'കൊണ്ടോട്ടി' is not in the article
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): 26 ('2025–26 സാമ്പത്തിക വർഷത്തെ ബജറ്റ് ചർച്ചയിൽ പങ്കെടുത്ത് സംസാര'); 12 ('തുടർന്ന് ധനമന്ത്രി മറുപടി പ്രസംഗത്തിൽ നൽകിയ ഉറപ്പ് പാലിച്ച് '); 10 ('തുടർന്ന് ധനമന്ത്രി മറുപടി പ്രസംഗത്തിൽ നൽകിയ ഉറപ്പ് പാലിച്ച് '); 6 ('തുടർന്ന് ധനമന്ത്രി മറുപടി പ്രസംഗത്തിൽ നൽകിയ ഉറപ്പ് പാലിച്ച് '); 35 ('തുടർന്ന് ധനമന്ത്രി മറുപടി പ്രസംഗത്തിൽ നൽകിയ ഉറപ്പ് പാലിച്ച് '); 1 ('തുടർന്ന് ധനമന്ത്രി മറുപടി പ്രസംഗത്തിൽ നൽകിയ ഉറപ്പ് പാലിച്ച് ')
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -104,19 +87,14 @@ dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (10 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbjSPGPDMRzxYx7M6rq"}
-proofread skipped: free models not efficient (10 failures in a row): using Claude
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images NOT made for 'New Year celebration held at Poolappoyil': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
+free models unavailable: free models not efficient (20 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbrgVXx3mxH13FnWDnb"}
+writing [N]: പുലരട്ടെ, പുതുയുവ സ്വപ്നങ്ങൾ | മലപ്പുറത്തിന്റെ പുതുവർഷ പ്രതീ
+free models unavailable: free models not efficient (20 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbrhgUTAN94BXgcRBgN"}
 ok gemini/gemini-3-flash-preview (10s)
-attempt 2 gemini/gemini-3-flash-preview: 2 problems
-  numbers not found in the article: 01
-  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): കരിപ്പൂർ ('കേരള എക്സ്പ്രസ് കൊങ്കൺ വഴിയാക്കണം; വടക്കൻ കേരളത്തിന് വമ്പൻ റ'); കരിപ്പൂർ ('ഇനി കരിപ്പൂരിലേക്കുള്ള യാത്ര രാജകീയമാകും; 19.45 കോടിയുടെ പ്ര')
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  numbers not found in the article: 01, 8
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
@@ -124,99 +102,78 @@ fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Requ
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
 free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbkAFvx286ZTqqYwhPC"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbsRxwzD7wDWMdC6shS"}
 proofread skipped: free models not efficient (3 failures in a row): using Claude
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1644","first":"MP-1203"}
-posting job started at once
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-writing [N]: ഫാത്തിമ ഹന്നയ്ക്ക് ദേശീയ എൻ.എസ്.എസ്. ക്യാമ്പിൽ സെലക്ഷൻ | ദേശ
-free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbkGNY26WPVvfabMmzs"}
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images NOT made for 'Fatima Hanna from Tanur selected for Nat': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1646","first":"MP-1205"}
+ok gemini/gemini-3-flash-preview (20s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  numbers not found in the article: 01
+gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+posting job started at once
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
-free models unavailable: free models not efficient (7 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Cibbo9xuzPS2aMNuxo4Tv"}
+free models unavailable: free models not efficient (3 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbtAX3BZ6ZYcy8KiGg4"}
+proofread skipped: free models not efficient (3 failures in a row): using Claude
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
+image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images NOT made for 'Karipur Airport road upgrade begins: 19.': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1645","first":"MP-1204"}
-writing [N]: പുലരട്ടെ, പുതുയുവ സ്വപ്നങ്ങൾ | മലപ്പുറത്തിന്റെ പുതുവർഷ പ്രതീ
-free models unavailable: free models not efficient (7 failures in a row): using Claude
-writing [N]: സാംസ്കാരിക സായാഹ്നം | അയിലക്കാട് സംഘവേദി ഗ്രന്ഥാലയത്തിൽ സാംസ
-free models unavailable: free models not efficient (7 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbofZdqwHzAAmDzRfWr"}
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibbofdbtzViN4YLdfE8q"}
+images NOT made for '56-year-old Nilambur native dies in road': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1647","first":"MP-1206"}
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 43 news waiting in the queue (written in priority order)
-candidate filter: collected=24, not written=6, not written=3, already filed=2, not written=2, not written=2, not written=1, not written=1, not written=1, not written=1
-to write: 0 Manjeri + 0 Kondotty + 24 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 24 Malappuram; time left 29 min
+write round: 13 news waiting in the queue (written in priority order)
+candidate filter: collected=13
+to write: 0 Manjeri + 0 Kondotty + 13 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 13 Malappuram; time left 29 min
 try (N) manual=False: പ്രമോഷനും ആനുകൂല്യവുമില്ലാതെ 6,600 കണ്ടിൻജന്റ്  ജീവനക്കാർ
-try (N) manual=False: ഫർണിച്ചർ കച്ചവടത്തിന്റെ മറവിൽ വൻ ലഹരിക്കടത്ത്; കൽപകഞ്ചേരി സ്
 try (N) manual=False: അനുസ്മരണം നടത്തി
-skip (N) could not open: പ്രമോഷനും ആനുകൂല്യവുമില്ലാതെ 6,600 കണ്ടിൻജന്റ്  ജീ [https://www.keralakaumudi.com/kerala/general/6600-contingent] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/kerala/genera
 try (N) manual=False: ചോക്കാട് പുല്ലങ്കോട് എസ്റ്റേറ്റിൽ വീണ്ടും കാട്ടാനകൾ ഇറങ്ങി :
-skip (N) could not open: അനുസ്മരണം നടത്തി [https://www.keralakaumudi.com/local/malappuram/sss-1843306] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
-try (N) manual=False: Gold price today ;ന്യൂ ഇയർ തുടങ്ങി, സ്വർണവില താഴേക്ക്!
 skip (N) could not open: ചോക്കാട് പുല്ലങ്കോട് എസ്റ്റേറ്റിൽ വീണ്ടും കാട്ടാനക [https://www.keralakaumudi.com/local/malappuram/ddd-1843301] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
-try (N) manual=False: സ്വർണവില ഇന്ന് കുറഞ്ഞു; പവന് ₹120 താഴ്ന്ന് ₹92,280 ആയി
-skip (N) today's price is already filed: Gold price today ;ന്യൂ ഇയർ തുടങ്ങി, സ്വർണവില താഴേക
 try (N) manual=False: പുതുവർഷത്തിൽ സ്വർണവില എങ്ങോട്ട്? ഇന്നത്തെ നിരക്ക് അറിയാം
-skip (N) could not open: പുതുവർഷത്തിൽ സ്വർണവില എങ്ങോട്ട്? ഇന്നത്തെ നിരക്ക്  [https://www.kairalinewsonline.com/ml/news/kerala/gold-price-] 403 Client Error: Forbidden for url: https://www.kairalinewsonline.com/ml/news/k
+skip (N) could not open: അനുസ്മരണം നടത്തി [https://www.keralakaumudi.com/local/malappuram/sss-1843306] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
 try (N) manual=False: പുതുവർഷത്തിൽ സ്വർണവില താഴേക്ക്; പവൻ വില 90,000ലേക്ക് എത്തുമോ
-skip (N) similar to a filed story: ഫർണിച്ചർ കച്ചവടത്തിന്റെ മറവിൽ വൻ ലഹരിക്കടത്ത്; കൽപ
+skip (N) could not open: പ്രമോഷനും ആനുകൂല്യവുമില്ലാതെ 6,600 കണ്ടിൻജന്റ്  ജീ [https://www.keralakaumudi.com/kerala/general/6600-contingent] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/kerala/genera
 try (N) manual=False: 270 ലിറ്റർ വാഷ് പിടികൂടി
 skip (N) could not open: പുതുവർഷത്തിൽ സ്വർണവില താഴേക്ക്; പവൻ വില 90,000ലേക് [https://www.keralakaumudi.com/news-360/business/gold-price-k] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/news-360/busi
 try (N) manual=False: പുതുവർഷത്തിൽ കേരളത്തിലെ സ്വർണവിലയിൽ നേരിയ ഇടിവ്: പവന് ഇന്ന് 
 skip (N) could not open: 270 ലിറ്റർ വാഷ് പിടികൂടി [https://www.keralakaumudi.com/local/malappuram/ggg-1843303] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
-try (N) manual=False: രാജ്യാന്തര വിപണിയിൽ സ്വർണവില ഉയർന്നു; കേരളത്തിൽ പുതുവർഷത്തുട
-skip (N) could not open: പുതുവർഷത്തിൽ കേരളത്തിലെ സ്വർണവിലയിൽ നേരിയ ഇടിവ്: പ [https://timeskerala.com/kerala/kerala-gold-price-today-sligh] 429 Client Error: Too Many Requests for url: https://timeskerala.com/kerala/kera
-try (N) manual=False: TODAY'S GOLD RATE|സ്വർണവിലയിൽ വർധന; പവന് 520 രൂപ ഉയർന്നു | S
-skip (N) today's price is already filed: രാജ്യാന്തര വിപണിയിൽ സ്വർണവില ഉയർന്നു; കേരളത്തിൽ പു
 try (N) manual=False: ശാപംമോക്ഷംലഭിക്കാതെ കാലിക്കറ്റ് മൾട്ടിഡി സിപ്ലിനറിമ്യൂസിയം
-skip (N) could not open: ശാപംമോക്ഷംലഭിക്കാതെ കാലിക്കറ്റ് മൾട്ടിഡി സിപ്ലിനറി [https://www.keralakaumudi.com/local/malappuram/dddd-1843305] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
-try (N) manual=False: പുതുവർഷാരംഭത്തിൽ എങ്കിലും അൽപം പൊന്ന്! ജനുവരി ഒന്നിലെ സ്വർണവ
-skip (N) similar to a filed story: സ്വർണവില ഇന്ന് കുറഞ്ഞു; പവന് ₹120 താഴ്ന്ന് ₹92,280
-try (N) manual=False: 2027-ന്റെ തുടക്കം തന്നെ സ്വർണ വിലയിൽ ഇടിവ്; ഇന്ന് പവന് ₹120 
-skip (N) today's price is already filed: പുതുവർഷാരംഭത്തിൽ എങ്കിലും അൽപം പൊന്ന്! ജനുവരി ഒന്ന
-try (N) manual=False: സ്വർണവിലയിൽ ചരിത്രത്തിലെ ഏറ്റവും വലിയ കയറ്റിറക്കം; റെക്കോർഡ്
-skip (N) today's price is already filed: 2027-ന്റെ തുടക്കം തന്നെ സ്വർണ വിലയിൽ ഇടിവ്; ഇന്ന് 
-try (N) manual=False: കരിപ്പൂരിൽ 9 ഇതര സംസ്ഥാന തൊഴിലാളികൾക്ക് മന്തുരോഗം സ്ഥിരീകരിച
-skip (N) similar to a filed story: കരിപ്പൂരിൽ 9 ഇതര സംസ്ഥാന തൊഴിലാളികൾക്ക് മന്തുരോഗം 
+skip (N) could not open: പുതുവർഷത്തിൽ സ്വർണവില എങ്ങോട്ട്? ഇന്നത്തെ നിരക്ക്  [https://www.kairalinewsonline.com/ml/news/kerala/gold-price-] 403 Client Error: Forbidden for url: https://www.kairalinewsonline.com/ml/news/k
 try (N) manual=False: നിലമ്പൂർ സ്വദേശി അബൂബക്കർ വാഹനാപകടത്തിൽ മരണപ്പെട്ടു
-skip (N) today's price is already filed: TODAY'S GOLD RATE|സ്വർണവിലയിൽ വർധന; പവന് 520 രൂപ ഉ
-try (N) manual=False: പുതുവർഷാഘോഷം സംഘടിപ്പിച്ചു. | ചേലേമ്പ്ര പൂളപ്പൊയിൽ അങ്കണവാടി
-skip (N) today's price is already filed: സ്വർണവിലയിൽ ചരിത്രത്തിലെ ഏറ്റവും വലിയ കയറ്റിറക്കം;
-try (N) manual=False: ഇനി കരിപ്പൂരിലേക്കുള്ള യാത്ര രാജകീയമാകും; 19.45 കോടിയുടെ പ്ര
-auto images failed for 'New Year celebration held at Poolappoyil': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
-auto images: 0 of 1 stories ({'pollinations': 1})
-posting job started at once
+skip (N) could not open: ശാപംമോക്ഷംലഭിക്കാതെ കാലിക്കറ്റ് മൾട്ടിഡി സിപ്ലിനറി [https://www.keralakaumudi.com/local/malappuram/dddd-1843305] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
 try (N) manual=False: ഫാത്തിമ ഹന്നയ്ക്ക് ദേശീയ എൻ.എസ്.എസ്. ക്യാമ്പിൽ സെലക്ഷൻ | ദേശ
-auto images failed for 'Karipur Airport road upgrade begins: 19.': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
-auto images: 0 of 1 stories ({'pollinations': 2})
+skip (N) could not open: പുതുവർഷത്തിൽ കേരളത്തിലെ സ്വർണവിലയിൽ നേരിയ ഇടിവ്: പ [https://timeskerala.com/kerala/kerala-gold-price-today-sligh] 429 Client Error: Too Many Requests for url: https://timeskerala.com/kerala/kera
 try (N) manual=False: സാംസ്കാരിക സായാഹ്നം | അയിലക്കാട് സംഘവേദി ഗ്രന്ഥാലയത്തിൽ സാംസ
-NOT filed (N) ഫാത്തിമ ഹന്നയ്ക്ക് ദേശീയ എൻ.എസ്.എസ്. ക്യാമ്പിൽ സെല: all free models failed: no usable answer from the models
-NOT filed (N) നിലമ്പൂർ സ്വദേശി അബൂബക്കർ വാഹനാപകടത്തിൽ മരണപ്പെട്ട: all free models failed: no usable answer from the models
+NOT filed (N) സാംസ്കാരിക സായാഹ്നം | അയിലക്കാട് സംഘവേദി ഗ്രന്ഥാലയ: all free models failed: no usable answer from the models
 try (N) manual=False: ബി.ആർ.സിക്ക് 
 സ്വന്തം കെട്ടിടം;
 ഉദ്യോഗസ്ഥതല മീറ്റിംഗ്
 ഉടൻ
-try (N) manual=False: പുലരട്ടെ, പുതുയുവ സ്വപ്നങ്ങൾ | മലപ്പുറത്തിന്റെ പുതുവർഷ പ്രതീ
 skip (N) could not open: ബി.ആർ.സിക്ക് 
 സ്വന്തം കെട്ടിടം;
 ഉദ്യോഗസ്ഥതല മീറ് [https://www.keralakaumudi.com/local/malappuram/jjj-1843302] 403 Client Error: Forbidden for url: https://www.keralakaumudi.com/local/malappu
+try (N) manual=False: പുലരട്ടെ, പുതുയുവ സ്വപ്നങ്ങൾ | മലപ്പുറത്തിന്റെ പുതുവർഷ പ്രതീ
 NOT filed (N) പുലരട്ടെ, പുതുയുവ സ്വപ്നങ്ങൾ | മലപ്പുറത്തിന്റെ പുത: all free models failed: no usable answer from the models
-NOT filed (N) സാംസ്കാരിക സായാഹ്നം | അയിലക്കാട് സംഘവേദി ഗ്രന്ഥാലയ: all free models failed: no usable answer from the models
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 24, 'K': 0}, done={'R': 0, 'N': 2, 'K': 0}, time left 28 min
+auto images failed for 'Fatima Hanna from Tanur selected for Nat': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
+auto images: 0 of 1 stories ({'pollinations': 1})
+posting job started at once
+auto images failed for '56-year-old Nilambur native dies in road': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
+auto images: 0 of 1 stories ({'pollinations': 2})
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 13, 'K': 0}, done={'R': 0, 'N': 2, 'K': 0}, time left 28 min
 carousel for 0 of 2 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 2 Malappuram (targets 200 + 200 + 200)
-queue: 13 news waiting to be written
+queue: 11 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":32} 
+All News sheet: {"ok":true,"added":0,"updated":13} 
 stories: 2
