@@ -2,22 +2,19 @@
  "log": [
   "earlier stories still waiting for images: []",
   "instagram check: 100 recent posts read from all pages",
-  "write round: 2 news waiting in the queue (written in priority order)",
-  "candidate filter: collected=2",
-  "to write: 0 Manjeri + 0 Kondotty + 2 other district candidates (max 200 + 200 + 200 stories)",
-  "candidates waiting: 0 Manjeri, 0 Kondotty, 2 Malappuram; time left 29 min",
+  "write round: 1 news waiting in the queue (written in priority order)",
+  "candidate filter: collected=1",
+  "to write: 0 Manjeri + 0 Kondotty + 1 other district candidates (max 200 + 200 + 200 stories)",
+  "candidates waiting: 0 Manjeri, 0 Kondotty, 1 Malappuram; time left 29 min",
   "try (N) manual=False: മുറ്റംനിറച്ച് മണിമുല്ല; കൗതുക കാഴ്ച്ചയൊരുക്കി രാമകൃഷ്ണ ഭവനം ",
-  "try (N) manual=False: പുതുവർഷാഘോഷവും ഡയറിപ്രകാശനവും",
-  "NOT filed (N) മുറ്റംനിറച്ച് മണിമുല്ല; കൗതുക കാഴ്ച്ചയൊരുക്കി രാമക: all free models failed: no usable answer from the models",
-  "auto images failed for 'New Year celebration and Diary release h': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email",
+  "auto images failed for 'Rare Manimulla flowers bloom at a house ': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email",
   "auto images: 0 of 1 stories ({'pollinations': 1})",
   "posting job started at once",
-  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 2, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 27 min",
+  "candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 1, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 28 min",
   "carousel for 0 of 1 stories, the rest reel only",
   "filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)",
-  "queue: 1 news waiting to be written",
-  "write_stories.yml started",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":2}"
+  "queue: 0 news waiting to be written",
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
  "llm": [
   "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -30,11 +27,11 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (10s)",
+  "ok gemini/gemini-3-flash-preview (13s)",
   "gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-2.5-flash: gemini gemini-2.5-flash 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no lo",
   "not available on this plan: gemini/gemini-2.5-flash",
   "fail gemini/gemini-omni-1.2-flash: gemini gemini-omni-1.2-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, pleas",
@@ -54,57 +51,57 @@
  ],
  "stories": [
   {
-   "malayalam_headline": "മലപ്പുറം പ്രസ്സ് ക്ലബ്ബിൽ പുതുവർഷാഘോഷവും ഡയറി പ്രകാശനവും നടന്നു",
-   "english_headline": "New Year celebration and Diary release held at Malappuram Press Club",
-   "category": "Temples & Events",
-   "location": "Malappuram Press Club, Malappuram district",
-   "importance": "Medium",
+   "malayalam_headline": "പൂക്കോട്ടുംപാടത്ത് മുറ്റം നിറയെ മണിമുല്ല പൂത്തുലഞ്ഞു; കൗതുക കാഴ്ചയൊരുക്കി കൂറ്റമ്പാറയിലെ വീട്",
+   "english_headline": "Rare Manimulla flowers bloom at a house in Pookkottumpadam, attracting visitors",
+   "category": "Weather & Agriculture",
+   "location": "Mele Koottambara, Pookkottumpadam, Malappuram district",
+   "importance": "Low",
    "scope": "local",
    "post_to": "Malappuram 360",
    "slides_spec": {
     "v": 3,
-    "cat": "ആഘോഷം",
-    "loc": "മലപ്പുറം",
-    "hl1": "പ്രസ്സ് ക്ലബ്ബിൽ പുതുവർഷാഘോഷം",
-    "hl2": "ഡയറി, കലണ്ടർ പ്രകാശനം",
+    "cat": "മനോഹര കാഴ്ച",
+    "loc": "പൂക്കോട്ടുംപാടം",
+    "hl1": "പൂക്കോട്ടുംപാടത്ത് മണിമുല്ല പൂത്തുലഞ്ഞു",
+    "hl2": "മുറ്റം നിറയെ വെളുത്ത പൂക്കൾ",
     "slides": [
      {
-      "title": "ഉദ്ഘാടനം",
+      "title": "എവിടെ?",
       "lines": [
-       "മലപ്പുറം പ്രസ്സ് ക്ലബ്ബിൽ ആഘോഷം നടന്നു",
-       "ജില്ലാ പോലീസ് മേധാവി ഉദ്ഘാടനം ചെയ്തു",
-       "ഡയറി, കലണ്ടർ എന്നിവ പ്രകാശനം ചെയ്തു"
+       "അമരമ്പലം കൂറ്റമ്പാറയിലെ വീട്ടുമുറ്റത്ത്",
+       "അപൂർവയിനം <b>മണിമുല്ല</b> പൂത്തുലഞ്ഞു",
+       "നാട്ടുകാർക്ക് മനോഹര കാഴ്ചയായി"
       ]
      },
      {
-      "title": "പ്രത്യേകതകൾ",
+      "title": "പ്രത്യേകത",
       "lines": [
-       "ഫോട്ടോ ജേർണലിസ്റ്റുകളുടെ ചിത്രങ്ങൾ",
-       "കലണ്ടറിൽ ചിത്രങ്ങൾ ഉൾപ്പെടുത്തി",
-       "അഡ്വ. കെ. മോഹൻദാസ് ഡയറി പ്രകാശനം ചെയ്തു"
+       "ഡിസംബർ, ജനുവരി മാസങ്ങളിൽ പൂവിടുന്നു",
+       "തണുപ്പുള്ള കാലാവസ്ഥയിൽ മാത്രം",
+       "<b>2</b> വർഷം മുൻപ് വയനാട്ടിൽ നിന്ന് കൊണ്ടുവന്നത്"
       ]
      },
      {
-      "title": "മറ്റ് ചടങ്ങുകൾ",
+      "title": "കാഴ്ചക്കാർ",
       "lines": [
-       "വ്യവസായി മലയിൽ ഗദ്ദാഫിക്ക് ഉപഹാരം നൽകി",
-       "ഫിറോസ്-നൗറ സംഘത്തിന്റെ സംഗീതസന്ധ്യ",
-       "വിമൽ കോട്ടക്കൽ അധ്യക്ഷത വഹിച്ചു"
+       "കാണാൻ നിരവധി പേർ എത്തുന്നു",
+       "മഞ്ഞുകാലത്തെ പുലർവേളകളിൽ മുറ്റം നിറയും",
+       "ചിത്രങ്ങൾ പകർത്താനും തിരക്ക്"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "മലപ്പുറം പ്രസ്സ് ക്ലബ്ബിൽ പുതുവർഷാഘോഷവും ഡയറി പ്രകാശനവും നടന്നു. ജില്ലാ പോലീസ് മേധാവി ചൈത്ര തെരേസ്സ ജോൺ ആണ് ആഘോഷങ്ങൾ ഉദ്ഘാടനം ചെയ്തത്. ഫോട്ടോ ജേർണലിസ്റ്റുകൾ എടുത്ത മനോഹരമായ ചിത്രങ്ങളാണ് ഇത്തവണത്തെ കലണ്ടറിൽ ഉപയോഗിച്ചിരിക്കുന്നത്. ഡയറിയുടെ പ്രകാശനം ജില്ലാ ഉപഭോക്തൃ കമ്മീഷൻ പ്രസിഡന്റ് അഡ്വക്കേറ്റ് കെ. മോഹൻദാസ് നിർവഹിച്ചു. ചടങ്ങിൽ വ്യവസായി മലയിൽ ഗദ്ദാഫിക്ക് പ്രസ്സ് ക്ലബ്ബിന്റെ സ്നേഹോപഹാരം നൽകി. ഫിറോസ്-നൗറ സംഘത്തിന്റെ സംഗീത പരിപാടിയും ഇതോടൊപ്പം ഉണ്ടായിരുന്നു. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
-   "caption": "🎉 മലപ്പുറം പ്രസ്സ് ക്ലബ്ബിൽ പുതുവർഷാഘോഷവും ഡയറി പ്രകാശനവും നടന്നു\n\n📰 പൂർണ വിവരം:\nമലപ്പുറം പ്രസ്സ് ക്ലബ്ബിന്റെ പുതുവർഷാഘോഷവും ഡയറി-കലണ്ടർ പ്രകാശനവും പ്രസ്സ് ക്ലബ്ബിൽ വെച്ച് നടന്നു. ജില്ലാ പോലീസ് മേധാവി ചൈത്ര തെരേസ്സ ജോൺ ആഘോഷങ്ങൾ ഉദ്ഘാടനം ചെയ്തു. ഫോട്ടോ ജേർണലിസ്റ്റുകൾ എടുത്ത ചിത്രങ്ങളാണ് ഇത്തവണത്തെ കലണ്ടറിൽ ഉൾപ്പെടുത്തിയിരിക്കുന്നത്. ഡയറിയുടെ പ്രകാശനം ജില്ലാ ഉപഭോക്തൃ കമ്മീഷൻ പ്രസിഡന്റ് അഡ്വ. കെ. മോഹൻദാസ് നിർവഹിച്ചു. പ്രസ്സ് ക്ലബ്ബ് പ്രസിഡന്റ് വിമൽ കോട്ടക്കൽ ചടങ്ങിൽ അധ്യക്ഷത വഹിച്ചു. വ്യവസായി മലയിൽ ഗദ്ദാഫിക്ക് പ്രസ്സ് ക്ലബ്ബിന്റെ സ്നേഹോപഹാരം ജില്ലാ പോലീസ് മേധാവി കൈമാറി. ഫിറോസ്-നൗറ സംഘത്തിന്റെ സംഗീതസന്ധ്യയും ചടങ്ങിന് മാറ്റുകൂട്ടി.\n\n📍 സ്ഥലം: മലപ്പുറം പ്രസ്സ് ക്ലബ്ബ്\n🗓️ തീയതി: 2027 ജനുവരി 1\nℹ️ പങ്കെടുപ്പുകാർ: എ.എസ്.പി. ഋഷഭ് ഭട്ട്, സുരേഷ് എടപ്പാൾ, ഗീതു തമ്പി, പി.വി. നജീബ്, എസ്. മഹേഷ് കുമാർ, സമീർ കല്ലായി, ആർ. ഹനീഷ് കുമാർ, സി. കൃപലാൽ, വി.പി. നിസാർ, ടി.പി. സുരേഷ് കുമാർ എന്നിവർ സംസാരിച്ചു.\n\nMalappuram Press Club New Year celebration and Diary release | Malappuram news\n📍 മലപ്പുറം | 02 ജനുവരി 2027\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #PressClub #NewYear #MalappuramNews",
-   "prompts": "A wide shot of the Malappuram Press Club building in the evening, decorated with simple festive lights and a banner for the New Year celebration, people gathered at the entrance. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nInside the Press Club hall, District Police Chief Chaitra Teresa John lighting a traditional Kerala lamp (nilavilakku) to inaugurate the event, other officials standing nearby in formal attire. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the new Malappuram Press Club calendar being held up, showing a vibrant nature photograph taken by a photojournalist, with the Press Club logo visible. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nDistrict Consumer Commission President Adv. K. Mohandas handing over the first copy of the new diary to a member, people clapping in the background. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA musical performance on a small stage inside the hall with singers Firoz and Noura, a modest sound system, and the audience watching from their seats. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.mangalam.com/news/detail/890638-details.html",
-   "published": "2027-01-02T06:50:00+05:30",
+   "reel_script": "പൂക്കോട്ടുംപാടത്ത് മുറ്റം നിറയെ മണിമുല്ല പൂത്തുലഞ്ഞു നിൽക്കുന്നു. അമരമ്പലം മേലെ കൂറ്റമ്പാറയിലെ ഒരു വീട്ടുമുറ്റത്താണ് ഈ മനോഹര കാഴ്ച. 2 വർഷം മുൻപ് വയനാട്ടിലെ അമ്പലവയലിൽ നിന്നാണ് ഈ ചെടി കൊണ്ടുവന്നത്. ഡിസംബർ, ജനുവരി മാസങ്ങളിലെ തണുപ്പുള്ള സമയത്ത് മാത്രമാണ് ഇത് പൂവിടുന്നത്. മഞ്ഞുകാലത്തെ പുലർവേളകളിൽ മുറ്റം മുഴുവൻ പൂക്കൾ നിറയുന്നത് കാണാൻ നല്ല ഭംഗിയാണ്. ഇപ്പോൾ ഈ കാഴ്ച കാണാനും ഫോട്ടോ എടുക്കാനും നിരവധി പേർ ഇവിടേക്ക് എത്തുന്നുണ്ട്. കൂടുതൽ വാർത്തകൾക്ക് മലപ്പുറം ത്രീ സിക്സ്റ്റി പേജ് ഫോളോ ചെയ്യൂ.",
+   "caption": "🌸 പൂക്കോട്ടുംപാടത്ത് മുറ്റം നിറയെ മണിമുല്ല പൂത്തുലഞ്ഞു; കൗതുക കാഴ്ചയൊരുക്കി കൂറ്റമ്പാറയിലെ വീട്\n\n📰 പൂർണ വിവരം:\nഅമരമ്പലം മേലെ കൂറ്റമ്പാറ നെല്ലിക്കുന്ന് ഭാഗത്തെ ഒരു വീട്ടുമുറ്റത്താണ് അപൂർവയിനം മണിമുല്ല പൂത്തുനിൽക്കുന്നത്. 2 വർഷം മുൻപ് വയനാട്ടിലെ അമ്പലവയലിൽ നിന്നാണ് ഈ ചെടി കൊണ്ടുവന്ന് നട്ടുപിടിപ്പിച്ചത്. സാധാരണ പൂച്ചെടികളിൽ നിന്ന് വ്യത്യസ്തമായി ഡിസംബർ, ജനുവരി മാസങ്ങളിലെ തണുപ്പുള്ള കാലാവസ്ഥയിൽ മാത്രമാണ് ഈ മണിമുല്ല പൂവിടുന്നത്. മഞ്ഞുകാലത്തെ പുലർവേളകളിൽ മുറ്റം മുഴുവൻ പൂക്കൾ നിറയുന്നത് കാണാൻ മനോഹരമാണ്. ഇപ്പോൾ ഈ കാഴ്ച കാണാനും ചിത്രങ്ങൾ പകർത്താനുമായി നിരവധി പേരാണ് ഇവിടേക്ക് എത്തുന്നത്.\n\n📍 സ്ഥലം: കൂറ്റമ്പാറ, പൂക്കോട്ടുംപാടം\n🗓️ തീയതി: 2027 ജനുവരി 1\nℹ️ ശ്രദ്ധിക്കുക: മഞ്ഞുകാലത്തെ തണുപ്പുള്ള സമയത്ത് മാത്രമാണ് ഈ ചെടി പൂവിടുന്നത്\n\nകാണാൻ ആഗ്രഹിക്കുന്നവർക്ക് Share ചെയ്യൂ\n\nPookkottumpadam Manimulla flowers blooming | Malappuram news\n📍 പൂക്കോട്ടുംപാടം, മലപ്പുറം | 02 ജനുവരി 2027\n\nപ്രാദേശിക വാർത്തകൾക്ക് Follow ചെയ്യൂ 🙏\n\n#Malappuram360 #Malappuram #Pookkottumpadam #Nature #MalappuramNews",
+   "prompts": "A wide shot of a traditional Kerala house courtyard in Pookkottumpadam, Malappuram, covered in small white Manimulla flowers like a carpet, soft morning mist in the background. Same soft morning light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the delicate white Manimulla flowers on the plant, dew drops visible on the petals, soft morning sunlight filtering through the leaves. Same soft morning light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA middle-aged man seen from behind tending to the flowering plant in his garden at Mele Koottambara, surrounded by lush greenery. Same soft morning light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA group of local people seen from behind standing in the courtyard, taking photos of the white flowers with their mobile phones. Same soft morning light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA low-angle shot of the white flowers scattered on the ground under the plant, green leaves and brown soil visible, creating a natural white carpet. Same soft morning light and natural green colour grade across this series. Photorealistic press photograph from Malappuram district, Kerala, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, shot on a full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.deepika.com/district-news/malappuram/courtyard-filled-with-mani-mulla-flowers/ramakrishna-bhavanam-presents-a-captivating-sight-with-its-courtyard-filled-with-mani-mulla-flowers-237015",
+   "published": "2027-01-01T03:46:00+05:30",
    "verification": "FREE-MODEL DRAFT (gemini/gemini-3-flash-preview) - not checked by Claude yet; validator problems: numbers not found in the article: 02",
    "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
-   "_score": 2.0,
+   "_score": 4.0,
    "auto_images": true
   }
  ]
