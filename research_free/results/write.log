@@ -1,5 +1,5 @@
-writing [N]: മലപ്പുറം ഫയർ സേ്റ്റഷൻ പരിധിയിൽ നാല് ഇടങ്ങളിൽ തീപിടിത്തം
 writing [N]: വിഷമയം കോൾ മേഖല; പരിശോധന വേണമെന്ന ആവശ്യം ശക്തം | എടപ്പാൾ കോൾ
+writing [N]: പാലിയേറ്റീവ് മരുന്ന് കൈമാറി | എടപ്പാളിൽ പാലിയേറ്റീവ് ക്ലിനിക
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
@@ -65,28 +65,27 @@ fail gemini/gemini-omni-1.1-flash: gemini gemini-omni-1.1-flash 429: {
     "message": "You exceeded your current quota, pleas
 dead for this round: gemini/gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 writing [N]: മുറ്റംനിറച്ച് മണിമുല്ല; കൗതുക കാഴ്ച്ചയൊരുക്കി രാമകൃഷ്ണ ഭവനം 
-free models unavailable: free models not efficient (14 failures in a row): using Claude
+free models unavailable: free models not efficient (13 failures in a row): using Claude
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV1XeApEZZMEfpb5U9x"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV9SaXzgG9kfY57XVHN"}
 fail cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast: cloudflare @cf/meta/llama-3.3-70b-instruct-fp8-fast 429: {"errors":[{"message":"AiError: AiError: you have used up your 
 dead for this round: cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-writing [N]: പാലിയേറ്റീവ് മരുന്ന് കൈമാറി | എടപ്പാളിൽ പാലിയേറ്റീവ് ക്ലിനിക
-free models unavailable: free models not efficient (16 failures in a row): using Claude
 fail cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct: cloudflare @cf/mistralai/mistral-small-3.1-24b-instruct 429: {"errors":[{"message":"AiError: AiError: you have used up y
 dead for this round: cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV1YaDwvV86cr6nZAMc"}
-writing [N]: പുതുവർഷാഘോഷവും ഡയറിപ്രകാശനവും
-free models unavailable: free models not efficient (17 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV1ZR5L4gMyXhAr5Fx2"}
 fail mistral/mistral-small-latest: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access this API.","type":"bill
 not available on this plan: mistral/mistral-small-latest
-free models unavailable: no free model answered: mistral mistral-small-latest 402: {"object":"error","message":"You need a subscription to access
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV1aYYBLoQu7m5g15UT"}
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
+prompt too large for the free models left - trying the compact prompt
+free models unavailable: free models not efficient (18 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV9VLERsKoesAiwvpyZ"}
+writing [N]: പുതുവർഷാഘോഷവും ഡയറിപ്രകാശനവും
+free models unavailable: free models not efficient (18 failures in a row): using Claude
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV9XHomotQLzzxi9rk6"}
+ok gemini/gemini-3-flash-preview (7s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
   numbers not found in the article: 02
+  caption misses facts of the article (put every one in 📰 പൂർണ വിവരം): എടപ്പാൾ ('പാലിയേറ്റീവ് മരുന്ന് കൈമാറി | എടപ്പാളിൽ പാലിയേറ്റീവ് ക്ലിനിക')
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
@@ -94,39 +93,37 @@ fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Requ
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 prompt too large for the free models left - trying the compact prompt
 free models unavailable: free models not efficient (3 failures in a row): using Claude
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV2K1BTSb5qVTZLC5mY"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidV9zjonF79PGDQwVNLh"}
 proofread skipped: free models not efficient (3 failures in a row): using Claude
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 image brief failed, using the writer's scenes: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 gemini models: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.7-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images NOT made for 'Fire breaks out at four locations in Mal': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-1638","first":"MP-1225"}
+images NOT made for 'Edappal Grama Panchayat distributes medi': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-1639","first":"MP-1226"}
 posting job started at once
 write_stories.yml started
 earlier stories still waiting for images: []
 instagram check: 100 recent posts read from all pages
-write round: 5 news waiting in the queue (written in priority order)
-candidate filter: collected=5
-to write: 0 Manjeri + 0 Kondotty + 5 other district candidates (max 200 + 200 + 200 stories)
-candidates waiting: 0 Manjeri, 0 Kondotty, 5 Malappuram; time left 29 min
-try (N) manual=False: മലപ്പുറം ഫയർ സേ്റ്റഷൻ പരിധിയിൽ നാല് ഇടങ്ങളിൽ തീപിടിത്തം
+write round: 4 news waiting in the queue (written in priority order)
+candidate filter: collected=4
+to write: 0 Manjeri + 0 Kondotty + 4 other district candidates (max 200 + 200 + 200 stories)
+candidates waiting: 0 Manjeri, 0 Kondotty, 4 Malappuram; time left 29 min
 try (N) manual=False: വിഷമയം കോൾ മേഖല; പരിശോധന വേണമെന്ന ആവശ്യം ശക്തം | എടപ്പാൾ കോൾ
 try (N) manual=False: മുറ്റംനിറച്ച് മണിമുല്ല; കൗതുക കാഴ്ച്ചയൊരുക്കി രാമകൃഷ്ണ ഭവനം 
-NOT filed (N) മുറ്റംനിറച്ച് മണിമുല്ല; കൗതുക കാഴ്ച്ചയൊരുക്കി രാമക: all free models failed: no usable answer from the models
 try (N) manual=False: പാലിയേറ്റീവ് മരുന്ന് കൈമാറി | എടപ്പാളിൽ പാലിയേറ്റീവ് ക്ലിനിക
-NOT filed (N) പാലിയേറ്റീവ് മരുന്ന് കൈമാറി | എടപ്പാളിൽ പാലിയേറ്റീ: all free models failed: no usable answer from the models
+NOT filed (N) മുറ്റംനിറച്ച് മണിമുല്ല; കൗതുക കാഴ്ച്ചയൊരുക്കി രാമക: all free models failed: no usable answer from the models
 try (N) manual=False: പുതുവർഷാഘോഷവും ഡയറിപ്രകാശനവും
-NOT filed (N) പുതുവർഷാഘോഷവും ഡയറിപ്രകാശനവും: all free models failed: no usable answer from the models
 NOT filed (N) വിഷമയം കോൾ മേഖല; പരിശോധന വേണമെന്ന ആവശ്യം ശക്തം | എ: all free models failed: no usable answer from the models
-auto images failed for 'Fire breaks out at four locations in Mal': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
+NOT filed (N) പുതുവർഷാഘോഷവും ഡയറിപ്രകാശനവും: all free models failed: no usable answer from the models
+auto images failed for 'Edappal Grama Panchayat distributes medi': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/v0qacyr7/image/upload -> images-needed email
 auto images: 0 of 1 stories ({'pollinations': 1})
 posting job started at once
-candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 5, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 28 min
+candidate loop ended: left R=0 K=0 N=0, tried={'R': 0, 'N': 4, 'K': 0}, done={'R': 0, 'N': 1, 'K': 0}, time left 29 min
 carousel for 0 of 1 stories, the rest reel only
 filed: 0 Manjeri + 0 Kondotty + 1 Malappuram (targets 200 + 200 + 200)
-queue: 4 news waiting to be written
+queue: 3 news waiting to be written
 write_stories.yml started
-All News sheet: {"ok":true,"added":0,"updated":5} 
+All News sheet: {"ok":true,"added":0,"updated":4} 
 stories: 1
